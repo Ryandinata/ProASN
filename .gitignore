@@ -1,0 +1,9 @@
+# Folder materi Zoom lokal (jangan di-push ke GitHub)
+hapus/
+
+# File sistem & editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/

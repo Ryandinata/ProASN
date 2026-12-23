@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ProASN Studio — Persiapan Asesmen ProASN 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <div class="brand" id="brandHome" role="button" tabindex="0" title="Kembali ke Dashboard">
+          <div class="brand-logo" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+              <path d="M2 17l10 5 10-5"/>
+              <path d="M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <span class="brand-title">ProASN Studio</span>
+          <span class="brand-version">2026</span>
+        </div>
+
+        <span class="topbar-divider" aria-hidden="true"></span>
+
+        <nav class="nav-tabs" aria-label="Navigasi Utama">
+          <button class="nav-tab active" data-view="dashboard">
+            <svg class="ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+            <span>Dashboard</span>
+          </button>
+          <button class="nav-tab" data-view="practice">
+            <svg class="ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            <span>Mode Latihan</span>
+          </button>
+          <button class="nav-tab" data-view="cheatsheet">
+            <svg class="ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            <span>Panduan</span>
+          </button>
+        </nav>
+      </div>
+
+      <div class="topbar-actions">
+        <span class="topbar-role">Pranata Komputer Ahli Pertama · Level 2</span>
+        <button class="icon-btn" id="themeToggle" title="Ganti Tema Terang/Gelap" aria-label="Ganti Tema">
+          <span id="themeIcon"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- DASHBOARD VIEW -->
+    <section id="view-dashboard" class="view active">
+      <div class="hero-card">
+        <div class="hero-left">
+          <div class="pill-badge">SE Kepala BKN No. 6/2026 · 621 Butir · 180 Menit</div>
+          <h1>Persiapan Asesmen ProASN</h1>
+          <p class="hero-desc">
+            200 item latihan terstruktur dengan pembahasan ringkas, analisis RIASEC, dan simulasi slider Talent DNA.
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" id="btnContinue">
+              <span>Lanjutkan Latihan</span>
+              <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+            <button class="btn btn-secondary" id="btnQuickMix">
+              <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>
+              <span>Latihan Campuran (20 Soal)</span>
+            </button>
+            <button class="btn btn-subtle" id="btnReviewWrong">
+              <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
+              <span>Perlu Diulang</span>
+              <span class="count-chip" id="wrongCountBadge">0</span>
+            </button>
+            <button class="btn btn-subtle" id="btnReviewBookmarks">
+              <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+              <span>Ditandai</span>
+              <span class="count-chip" id="bookmarkCountBadge">0</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="countdown-box">
+            <div class="countdown-head">
+              <div>
+                <div class="countdown-label">Target Hari Ujian</div>
+                <div class="countdown-days" id="countdownDays">H-6</div>
+              </div>
+              <div class="countdown-date-row">
+                <input type="date" id="examDateInput" aria-label="Tanggal Ujian ProASN" />
+              </div>
+            </div>
+            <div class="overall-progress">
+              <div class="progress-meta">
+                <span>Progres Total</span>
+                <strong id="overallProgressText">0 / 200 item</strong>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" id="overallProgressBar" style="width: 0%"></div>
+              </div>
+              <div class="overall-submeta">
+                <span>Akurasi Modul Ber-Skor: <strong id="overallAccuracyText">-</strong></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-header">
+        <div>
+          <h2>5 Komponen Resmi ProASN 2026</h2>
+          <p class="muted">16 subtes berurutan · progres tersimpan otomatis.</p>
+        </div>
+        <button class="btn btn-ghost btn-sm" id="btnResetAll">
+          <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/></svg>
+          <span>Reset Progres</span>
+        </button>
+      </div>
+
+      <div class="module-grid" id="moduleGrid"></div>
+
+      <div class="info-strip desktop-only-hint">
+        <svg class="ui-icon info-strip-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M6 8h.01M10 8h.01M14 8h.01M18 8h.01M8 12h.01M12 12h.01M16 12h.01M7 16h10"/></svg>
+        <div>
+          <strong>Pintasan Keyboard Mode Latihan:</strong> tekan <kbd>A</kbd>–<kbd>D</kbd> atau <kbd>1</kbd>–<kbd>4</kbd> untuk memilih jawaban, <kbd>←</kbd> / <kbd>→</kbd> untuk berpindah soal, dan <kbd>T</kbd> untuk menandai soal.
+        </div>
+      </div>
+    </section>
+
+    <!-- PRACTICE VIEW -->
+    <section id="view-practice" class="view">
+      <div class="practice-toolbar">
+        <div class="toolbar-group toolbar-selects">
+          <select id="moduleSelect" class="select-input select-module" aria-label="Pilih Modul">
+            <option value="potensi">01. Tes Potensi — Figural & 8 Aspek (60 Soal)</option>
+            <option value="mansoskul">02. Manajerial & Sosial Kultural (50 Soal)</option>
+            <option value="literasi">03. Literasi Digital Basic — 4×12 (48 Soal)</option>
+            <option value="tripatha">04. Tripatha Karier — RIASEC (24 Soal)</option>
+            <option value="talentdna">05. Simulasi Slider Talent DNA (18 Item)</option>
+            <option value="mixed">Latihan Campuran (20 Soal Acak)</option>
+          </select>
+
+          <select id="subtopicSelect" class="select-input" aria-label="Filter Subtopik">
+            <option value="all">Semua Subtopik</option>
+          </select>
+
+          <select id="filterSelect" class="select-input" aria-label="Filter Status Soal">
+            <option value="all">Semua Status</option>
+            <option value="unanswered">Belum Dijawab</option>
+            <option value="wrong">Pernah Salah / Belum Optimal</option>
+            <option value="bookmarked">Soal Ditandai</option>
+          </select>
+        </div>
+
+        <div class="toolbar-group toolbar-controls">
+          <div class="stopwatch-box" id="stopwatchBox" title="Stopwatch santai untuk melatih kecepatan membaca">
+            <span class="stopwatch-dot" id="stopwatchDot"></span>
+            <span class="stopwatch-time" id="stopwatchDisplay">00:00</span>
+            <button class="stopwatch-btn" id="btnStopwatchToggle" title="Mulai / Jeda Stopwatch">Mulai</button>
+            <button class="stopwatch-icon-btn" id="btnStopwatchReset" title="Reset Stopwatch" aria-label="Reset Stopwatch">
+              <svg class="ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
+            </button>
+          </div>
+          <button class="btn btn-secondary btn-sm" id="btnShuffle" title="Acak urutan tampilan soal">
+            <svg class="ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>
+            <span>Acak</span>
+          </button>
+          <button class="btn btn-ghost btn-sm" id="btnResetModule" title="Hapus jawaban di modul ini">Reset</button>
+        </div>
+      </div>
+
+      <!-- Tripatha / Talent DNA Live Summary -->
+      <div id="tripathaSummaryCard" class="tripatha-summary hidden"></div>
+
+      <div class="practice-layout">
+        <!-- Main Question Area -->
+        <div class="question-column">
+          <div id="questionCard" class="question-card"></div>
+
+          <div class="question-nav-footer">
+            <button class="btn btn-secondary nav-prev-btn" id="btnPrev">
+              <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+              <span>Sebelumnya</span>
+            </button>
+            <div class="footer-center-actions">
+              <button class="btn btn-ghost btn-sm retry-btn" id="btnRetryQuestion" title="Hapus jawaban soal ini agar bisa dicoba lagi" aria-label="Ulangi Soal Ini">
+                <svg class="ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
+                <span class="retry-label">Ulangi Soal Ini</span>
+              </button>
+            </div>
+            <button class="btn btn-primary nav-next-btn" id="btnNext">
+              <span>Selanjutnya</span>
+              <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- CAT-style Navigation Sidebar -->
+        <aside class="nav-sidebar">
+          <div class="sidebar-card">
+            <div class="sidebar-header">
+              <h3>Navigasi Soal</h3>
+              <div class="sidebar-header-right">
+                <span class="muted small tabular" id="sidebarCounter">0/0</span>
+                <button class="btn-grid-toggle" id="btnToggleGrid" type="button" aria-expanded="true">Tutup</button>
+              </div>
+            </div>
+
+            <div class="sidebar-collapsible" id="sidebarCollapsible">
+              <div class="number-grid" id="numberGrid"></div>
+
+              <div class="legend">
+                <div class="legend-item"><span class="dot dot-current"></span> Aktif</div>
+                <div class="legend-item"><span class="dot dot-correct"></span> Tepat / Skor 4</div>
+                <div class="legend-item"><span class="dot dot-partial"></span> Skor 3 (SJT)</div>
+                <div class="legend-item"><span class="dot dot-wrong"></span> Kurang Tepat</div>
+                <div class="legend-item"><span class="dot dot-unanswered"></span> Belum Dijawab</div>
+                <div class="legend-item"><span class="dot dot-bookmark"></span> Ditandai</div>
+              </div>
+            </div>
+
+            <div class="sidebar-stats" id="sidebarStats"></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- PANDUAN & CHEAT SHEET VIEW -->
+    <section id="view-cheatsheet" class="view">
+      <div class="section-header guide-header">
+        <div>
+          <h2>Panduan Resmi & Cheat Sheet ProASN 2026</h2>
+          <p class="muted">Lengkap sesuai materi Zoom Prov Bali (Kanreg X BKN Denpasar) khusus JF Pranata Komputer Ahli Pertama.</p>
+        </div>
+        <button class="btn btn-primary btn-sm" id="btnStartFromSheet">
+          <span>Mulai Latihan</span>
+          <svg class="ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </button>
+      </div>
+
+      <div class="guide-shell">
+        <nav class="guide-jump-bar" id="guideNav" aria-label="Daftar Bagian Panduan">
+          <button type="button" class="jump-pill active" data-guide-sec="sec-pacing">01. Alokasi Waktu (621 Butir)</button>
+          <button type="button" class="jump-pill" data-guide-sec="sec-catflow">02. Alur CAT & Hari H</button>
+          <button type="button" class="jump-pill" data-guide-sec="sec-weights">03. Bobot & Level 1–5</button>
+          <button type="button" class="jump-pill" data-guide-sec="sec-potensi">04. 8 Aspek Potensi</button>
+          <button type="button" class="jump-pill" data-guide-sec="sec-sjt">05. Matriks SJT Level 2</button>
+          <button type="button" class="jump-pill" data-guide-sec="sec-digital">06. Literasi Digital & SPBE</button>
+          <button type="button" class="jump-pill" data-guide-sec="sec-riasec">07. 6 Tipe RIASEC</button>
+          <button type="button" class="jump-pill" data-guide-sec="sec-plan">08. Jadwal Belajar H-6</button>
+        </nav>
+
+        <div id="cheatsheetContent" class="cheatsheet-stack"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="data/potensi.js"></script>
+  <script src="data/mansoskul.js"></script>
+  <script src="data/literasi.js"></script>
+  <script src="data/tripatha.js"></script>
+  <script src="data/talentdna.js"></script>
+  <script src="data/cheatsheet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
