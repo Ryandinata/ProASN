@@ -144,7 +144,6 @@
   // Runtime practice session state
   let currentView = "dashboard";
   let activeModuleId = state.lastModule || "mansoskul";
-  let activeSubtopic = "all";
   let activeFilter = "all";
   let activeDeck = [];
   let activeIndex = 0;
@@ -372,6 +371,8 @@
 
   // Navigation
   function switchView(viewName) {
+    closeFloatNav();
+    closeOptionsPanel();
     currentView = viewName;
     document.querySelectorAll(".view").forEach((el) => el.classList.remove("active"));
     document.querySelectorAll(".nav-tab").forEach((el) => {
@@ -387,6 +388,14 @@
       renderCheatSheet();
     }
     window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  function scrollQuestionToTop() {
+    const card = $("questionCard");
+    if (card) card.scrollTop = 0;
+    if (window.innerWidth < 1180) {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
   }
 
   // Countdown
@@ -740,46 +749,9 @@
     return (DATA[modId] || []).slice();
   }
 
-  function getSubtopicGroup(subtopic) {
-    if (!subtopic) return "Umum";
-    const dashIdx = subtopic.indexOf("—");
-    if (dashIdx > 0) return subtopic.slice(0, dashIdx).trim();
-    const parenIdx = subtopic.indexOf("(");
-    if (parenIdx > 0) return subtopic.slice(0, parenIdx).trim();
-    return subtopic.trim();
-  }
-
-  function populateSubtopicSelect() {
-    const sel = $("subtopicSelect");
-    const base = getBaseQuestionsForModule(activeModuleId);
-    const groups = [];
-    const seen = new Set();
-    base.forEach((q) => {
-      const g = getSubtopicGroup(q.subtopic);
-      if (!seen.has(g)) {
-        seen.add(g);
-        groups.push(g);
-      }
-    });
-    sel.innerHTML =
-      `<option value="all">Semua Subtopik (${base.length})</option>` +
-      groups
-        .map((g) => {
-          const cnt = base.filter((q) => getSubtopicGroup(q.subtopic) === g).length;
-          return `<option value="${escapeHtml(g)}">${escapeHtml(g)} (${cnt})</option>`;
-        })
-        .join("");
-    if (!seen.has(activeSubtopic)) activeSubtopic = "all";
-    sel.value = activeSubtopic;
-  }
-
   function applyDeckFilter(preserveCurrentId) {
     const prevId = preserveCurrentId && activeDeck[activeIndex] ? activeDeck[activeIndex].id : null;
-    let base = getBaseQuestionsForModule(activeModuleId);
-
-    if (activeSubtopic !== "all") {
-      base = base.filter((q) => getSubtopicGroup(q.subtopic) === activeSubtopic);
-    }
+    const base = getBaseQuestionsForModule(activeModuleId);
 
     if (activeFilter === "unanswered") {
       activeDeck = base.filter((q) => getQuestionStatus(q) === "unanswered");
@@ -807,7 +779,6 @@
 
   function openModule(modId, filterName = "all") {
     activeModuleId = modId;
-    activeSubtopic = "all";
     activeFilter = filterName;
 
     if (modId !== "mixed" && modId !== "all_review") {
@@ -819,22 +790,25 @@
     }
 
     const selectEl = $("moduleSelect");
-    // Ensure option exists for all_review if needed
+    // Ensure temporary review option exists if opened from Dashboard's "Soal Salah" / "Ditandai"
     let reviewOpt = selectEl.querySelector('option[value="all_review"]');
     if (modId === "all_review") {
       if (!reviewOpt) {
         reviewOpt = document.createElement("option");
         reviewOpt.value = "all_review";
-        reviewOpt.textContent = "Semua Modul (Review)";
         selectEl.appendChild(reviewOpt);
       }
+      reviewOpt.textContent =
+        filterName === "wrong"
+          ? "Review: Soal Salah"
+          : filterName === "bookmarked"
+          ? "Review: Ditandai"
+          : "Semua Modul";
     } else if (reviewOpt) {
       reviewOpt.remove();
     }
 
     selectEl.value = modId;
-    populateSubtopicSelect();
-    $("filterSelect").value = filterName;
 
     applyDeckFilter(false);
     switchView("practice");
@@ -842,9 +816,16 @@
 
   // Render Practice View
   function renderPractice() {
+    renderOptionsDot();
     renderTripathaSummary();
     renderQuestionCard();
     renderSidebar();
+  }
+
+  function renderOptionsDot() {
+    const dot = $("optionsActiveDot");
+    const isRunning = !!stopwatchTimer || stopwatchSeconds > 0;
+    if (dot) dot.classList.toggle("hidden", !isRunning);
   }
 
   function buildCareerModeSelectHtml() {
@@ -1072,20 +1053,15 @@
     if (activeDeck.length === 0) {
       card.innerHTML = `
         <div class="empty-state">
-          <h3>Tidak ada soal untuk filter ini</h3>
+          <h3>Belum ada soal di daftar ini</h3>
           <p class="muted" style="margin-bottom:16px;">
-            Coba ubah filter ke <strong>Semua Soal</strong> atau pilih modul lain.
+            Pilih salah satu modul di atas untuk mulai mengerjakan latihan.
           </p>
-          <button class="btn btn-primary btn-sm" id="btnShowAllFilter">Tampilkan Semua Soal</button>
+          <button class="btn btn-primary btn-sm" id="btnShowAllFilter">Buka Modul Latihan</button>
         </div>
       `;
       $("btnShowAllFilter").addEventListener("click", () => {
-        activeFilter = "all";
-        activeSubtopic = "all";
-        $("filterSelect").value = "all";
-        $("subtopicSelect").value = "all";
-        applyDeckFilter(false);
-        renderPractice();
+        openModule(state.lastModule || "mansoskul", "all");
       });
       $("btnPrev").disabled = true;
       $("btnNext").disabled = true;
@@ -1324,7 +1300,10 @@
 
   function renderSidebar() {
     const grid = $("numberGrid");
-    $("sidebarCounter").textContent = activeDeck.length ? `${activeIndex + 1} / ${activeDeck.length}` : "0 / 0";
+    const counterText = activeDeck.length ? `${activeIndex + 1}/${activeDeck.length}` : "0/0";
+    $("sidebarCounter").textContent = activeDeck.length ? `Soal ${activeIndex + 1} dari ${activeDeck.length}` : "0 soal";
+    const floatLbl = $("floatNavLabel");
+    if (floatLbl) floatLbl.textContent = counterText;
 
     grid.innerHTML = activeDeck
       .map((q, idx) => {
@@ -1344,7 +1323,9 @@
     grid.querySelectorAll("[data-q-idx]").forEach((btn) => {
       btn.addEventListener("click", () => {
         activeIndex = Number(btn.dataset.qIdx);
+        closeFloatNav();
         renderPractice();
+        scrollQuestionToTop();
       });
     });
 
@@ -1425,6 +1406,7 @@
       $("btnStopwatchToggle").textContent = "Jeda";
       $("stopwatchBox").classList.add("running");
     }
+    renderOptionsDot();
   }
 
   function resetStopwatch() {
@@ -1436,6 +1418,7 @@
     updateStopwatchDisplay();
     $("btnStopwatchToggle").textContent = "Mulai";
     $("stopwatchBox").classList.remove("running");
+    renderOptionsDot();
   }
 
   // Cheat Sheet & Panduan Rendering
@@ -1702,18 +1685,6 @@
     openModule(e.target.value, "all");
   });
 
-  $("subtopicSelect").addEventListener("change", (e) => {
-    activeSubtopic = e.target.value;
-    applyDeckFilter(false);
-    renderPractice();
-  });
-
-  $("filterSelect").addEventListener("change", (e) => {
-    activeFilter = e.target.value;
-    applyDeckFilter(false);
-    renderPractice();
-  });
-
   $("btnShuffle").addEventListener("click", () => {
     if (activeDeck.length > 1) {
       activeDeck = shuffleArray(activeDeck);
@@ -1736,6 +1707,7 @@
     if (activeIndex > 0) {
       activeIndex--;
       renderPractice();
+      scrollQuestionToTop();
     }
   });
 
@@ -1743,6 +1715,7 @@
     if (activeIndex < activeDeck.length - 1) {
       activeIndex++;
       renderPractice();
+      scrollQuestionToTop();
     }
   });
 
@@ -1750,34 +1723,77 @@
   $("btnStopwatchToggle").addEventListener("click", toggleStopwatch);
   $("btnStopwatchReset").addEventListener("click", resetStopwatch);
 
-  const toggleGridBtn = $("btnToggleGrid");
-  const collapsibleGrid = $("sidebarCollapsible");
-  if (toggleGridBtn && collapsibleGrid) {
-    // Default collapsed on narrow mobile screens so page stays super clean
-    if (window.innerWidth <= 680) {
-      collapsibleGrid.classList.add("is-collapsed");
-      toggleGridBtn.setAttribute("aria-expanded", "false");
-      toggleGridBtn.textContent = "Lihat Grid";
-    } else {
-      toggleGridBtn.setAttribute("aria-expanded", "true");
-      toggleGridBtn.textContent = "Tutup";
+  function openFloatNav() {
+    const nav = $("navSidebar");
+    const bd = $("floatNavBackdrop");
+    const btn = $("btnFloatNavToggle");
+    if (nav) nav.classList.add("is-open");
+    if (bd) bd.classList.add("is-open");
+    if (btn) {
+      btn.classList.add("active");
+      btn.setAttribute("aria-expanded", "true");
     }
-    toggleGridBtn.addEventListener("click", () => {
-      const collapsed = collapsibleGrid.classList.toggle("is-collapsed");
-      toggleGridBtn.setAttribute("aria-expanded", String(!collapsed));
-      toggleGridBtn.textContent = collapsed ? "Lihat Grid" : "Tutup";
-    });
+    closeOptionsPanel();
   }
 
-  const mobileToolsBtn = $("btnMobileTools");
-  const toolbarDrawer = $("toolbarDrawer");
-  if (mobileToolsBtn && toolbarDrawer) {
-    mobileToolsBtn.addEventListener("click", () => {
-      const open = toolbarDrawer.classList.toggle("is-open");
-      mobileToolsBtn.classList.toggle("active", open);
-      mobileToolsBtn.setAttribute("aria-expanded", String(open));
+  function closeFloatNav() {
+    const nav = $("navSidebar");
+    const bd = $("floatNavBackdrop");
+    const btn = $("btnFloatNavToggle");
+    if (nav) nav.classList.remove("is-open");
+    if (bd) bd.classList.remove("is-open");
+    if (btn) {
+      btn.classList.remove("active");
+      btn.setAttribute("aria-expanded", "false");
+    }
+  }
+
+  function toggleOptionsPanel() {
+    const panel = $("optionsPanel");
+    const btn = $("btnOptionsToggle");
+    if (!panel || !btn) return;
+    const willOpen = !panel.classList.contains("is-open");
+    if (willOpen) closeFloatNav();
+    panel.classList.toggle("is-open", willOpen);
+    btn.classList.toggle("active", willOpen);
+    btn.setAttribute("aria-expanded", String(willOpen));
+  }
+
+  function closeOptionsPanel() {
+    const panel = $("optionsPanel");
+    const btn = $("btnOptionsToggle");
+    if (panel) panel.classList.remove("is-open");
+    if (btn) {
+      btn.classList.remove("active");
+      btn.setAttribute("aria-expanded", "false");
+    }
+  }
+
+  const floatNavBtn = $("btnFloatNavToggle");
+  if (floatNavBtn) {
+    floatNavBtn.addEventListener("click", () => {
+      const nav = $("navSidebar");
+      if (nav && nav.classList.contains("is-open")) closeFloatNav();
+      else openFloatNav();
     });
   }
+  const closeNavBtn = $("btnCloseNav");
+  if (closeNavBtn) closeNavBtn.addEventListener("click", closeFloatNav);
+  const floatBackdrop = $("floatNavBackdrop");
+  if (floatBackdrop) floatBackdrop.addEventListener("click", closeFloatNav);
+
+  const optionsToggleBtn = $("btnOptionsToggle");
+  if (optionsToggleBtn) optionsToggleBtn.addEventListener("click", toggleOptionsPanel);
+  const closeOptionsBtn = $("btnCloseOptions");
+  if (closeOptionsBtn) closeOptionsBtn.addEventListener("click", closeOptionsPanel);
+
+  // Close popovers on Escape
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      closeFloatNav();
+      closeOptionsPanel();
+    }
+  });
 
   document.querySelectorAll("#guideNav [data-guide-sec]").forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -1799,9 +1815,11 @@
     if (key === "arrowleft" && activeIndex > 0) {
       activeIndex--;
       renderPractice();
+      scrollQuestionToTop();
     } else if (key === "arrowright" && activeIndex < activeDeck.length - 1) {
       activeIndex++;
       renderPractice();
+      scrollQuestionToTop();
     } else if (key === "t") {
       toggleBookmark();
     } else if (["a", "b", "c", "d", "1", "2", "3", "4"].includes(key)) {

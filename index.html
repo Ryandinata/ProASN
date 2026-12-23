@@ -12,7 +12,7 @@
 <body>
   <header class="topbar">
     <div class="topbar-inner">
-      <div class="topbar-left">
+      <div class="topbar-brand-row">
         <div class="brand" id="brandHome" role="button" tabindex="0" title="Kembali ke Dashboard">
           <div class="brand-logo" aria-hidden="true">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -27,28 +27,25 @@
 
         <span class="topbar-divider" aria-hidden="true"></span>
 
-        <nav class="nav-tabs" aria-label="Navigasi Utama">
-          <button class="nav-tab active" data-view="dashboard">
-            <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
-            <span>Dashboard</span>
-          </button>
-          <button class="nav-tab" data-view="practice">
-            <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
-            <span>Latihan</span>
-          </button>
-          <button class="nav-tab" data-view="cheatsheet">
-            <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
-            <span>Panduan</span>
-          </button>
+        <nav class="nav-tabs desktop-nav" aria-label="Navigasi Utama">
+          <button class="nav-tab active" data-view="dashboard">Dashboard</button>
+          <button class="nav-tab" data-view="practice">Mode Latihan</button>
+          <button class="nav-tab" data-view="cheatsheet">Panduan</button>
         </nav>
+
+        <div class="topbar-actions">
+          <span class="topbar-role">Pranata Komputer Ahli Pertama · Level 2</span>
+          <button class="icon-btn" id="themeToggle" title="Ganti Tema Terang/Gelap" aria-label="Ganti Tema">
+            <span id="themeIcon"></span>
+          </button>
+        </div>
       </div>
 
-      <div class="topbar-actions">
-        <span class="topbar-role">Pranata Komputer Ahli Pertama · Level 2</span>
-        <button class="icon-btn" id="themeToggle" title="Ganti Tema Terang/Gelap" aria-label="Ganti Tema">
-          <span id="themeIcon"></span>
-        </button>
-      </div>
+      <nav class="nav-tabs mobile-top-tabs" aria-label="Navigasi Mobile">
+        <button class="nav-tab active" data-view="dashboard">Dashboard</button>
+        <button class="nav-tab" data-view="practice">Mode Latihan</button>
+        <button class="nav-tab" data-view="cheatsheet">Panduan</button>
+      </nav>
     </div>
   </header>
 
@@ -63,24 +60,22 @@
             200 item latihan terstruktur dengan pembahasan ringkas, analisis RIASEC, dan simulasi slider Talent DNA.
           </p>
           <div class="hero-actions">
-            <button class="btn btn-primary hero-primary-cta" id="btnContinue">
+            <button class="btn btn-primary hero-btn-main" id="btnContinue">
               <span>Lanjutkan Latihan</span>
               <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
             </button>
-            <div class="hero-secondary-row">
-              <button class="btn btn-subtle hero-sub-btn" id="btnQuickMix">
-                <svg class="ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>
-                <span>Campuran</span>
-              </button>
-              <button class="btn btn-subtle hero-sub-btn" id="btnReviewWrong">
-                <span>Ulang Salah</span>
-                <span class="count-chip" id="wrongCountBadge">0</span>
-              </button>
-              <button class="btn btn-subtle hero-sub-btn" id="btnReviewBookmarks">
-                <span>Ditandai</span>
-                <span class="count-chip" id="bookmarkCountBadge">0</span>
-              </button>
-            </div>
+            <button class="btn btn-secondary hero-btn-mix" id="btnQuickMix">
+              <svg class="ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>
+              <span>Latihan Campuran (20 Soal)</span>
+            </button>
+            <button class="btn btn-subtle hero-btn-half" id="btnReviewWrong">
+              <span>Soal Salah</span>
+              <span class="count-chip" id="wrongCountBadge">0</span>
+            </button>
+            <button class="btn btn-subtle hero-btn-half" id="btnReviewBookmarks">
+              <span>Ditandai</span>
+              <span class="count-chip" id="bookmarkCountBadge">0</span>
+            </button>
           </div>
         </div>
 
@@ -135,50 +130,63 @@
     <!-- PRACTICE VIEW -->
     <section id="view-practice" class="view">
       <div class="practice-toolbar">
-        <div class="toolbar-primary-row">
-          <select id="moduleSelect" class="select-input select-module" aria-label="Pilih Modul">
-            <option value="potensi">01. Tes Potensi (60 Soal)</option>
-            <option value="mansoskul">02. Mansoskul SJT (50 Soal)</option>
-            <option value="literasi">03. Literasi Digital (48 Soal)</option>
-            <option value="tripatha">04. Tripatha RIASEC (24 Soal)</option>
-            <option value="talentdna">05. Talent DNA Slider (18 Item)</option>
-            <option value="mixed">Latihan Campuran (20 Soal)</option>
+        <div class="toolbar-main">
+          <select id="moduleSelect" class="select-input select-module" aria-label="Pilih Modul Latihan">
+            <option value="potensi">01. Tes Potensi</option>
+            <option value="mansoskul">02. Mansoskul SJT</option>
+            <option value="literasi">03. Literasi Digital</option>
+            <option value="tripatha">04. Tripatha RIASEC</option>
+            <option value="talentdna">05. Talent DNA</option>
+            <option value="mixed">Latihan Campuran</option>
           </select>
 
-          <button type="button" class="btn btn-subtle btn-sm mobile-tools-toggle" id="btnMobileTools" aria-expanded="false">
-            <svg class="ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
-            <span>Filter</span>
-          </button>
+          <div class="toolbar-actions-right">
+            <!-- Floating CAT Navigator trigger (shown on mobile/tablet) -->
+            <button type="button" class="btn btn-subtle btn-sm btn-nav-float-trigger" id="btnFloatNavToggle" aria-expanded="false" title="Buka Navigasi Nomor Soal">
+              <svg class="ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+              <span class="tabular" id="floatNavLabel">1/60</span>
+              <svg class="ui-icon-xs chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+
+            <!-- Clean Options/Settings popover trigger -->
+            <button type="button" class="btn btn-subtle btn-sm btn-options-trigger" id="btnOptionsToggle" aria-expanded="false" title="Pengaturan Latihan">
+              <svg class="ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
+              <span>Opsi</span>
+              <span class="options-dot hidden" id="optionsActiveDot" aria-hidden="true"></span>
+            </button>
+          </div>
         </div>
 
-        <div class="toolbar-drawer" id="toolbarDrawer">
-          <div class="toolbar-group toolbar-selects">
-            <select id="subtopicSelect" class="select-input" aria-label="Filter Subtopik">
-              <option value="all">Semua Subtopik</option>
-            </select>
-
-            <select id="filterSelect" class="select-input" aria-label="Filter Status Soal">
-              <option value="all">Semua Status</option>
-              <option value="unanswered">Belum Dijawab</option>
-              <option value="wrong">Pernah Salah / Belum Optimal</option>
-              <option value="bookmarked">Soal Ditandai</option>
-            </select>
+        <!-- Clean Labeled Settings Panel -->
+        <div class="options-panel" id="optionsPanel">
+          <div class="options-panel-header">
+            <span class="options-panel-title">Pengaturan Latihan</span>
+            <button type="button" class="btn-close-panel" id="btnCloseOptions" aria-label="Tutup Pengaturan">Tutup</button>
           </div>
 
-          <div class="toolbar-group toolbar-controls">
-            <div class="stopwatch-box" id="stopwatchBox" title="Stopwatch santai untuk melatih kecepatan membaca">
-              <span class="stopwatch-dot" id="stopwatchDot"></span>
-              <span class="stopwatch-time" id="stopwatchDisplay">00:00</span>
-              <button class="stopwatch-btn" id="btnStopwatchToggle" title="Mulai / Jeda Stopwatch">Mulai</button>
-              <button class="stopwatch-icon-btn" id="btnStopwatchReset" title="Reset Stopwatch" aria-label="Reset Stopwatch">
-                <svg class="ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
-              </button>
+          <div class="options-grid">
+            <div class="option-field">
+              <span class="field-label">Stopwatch Kecepatan</span>
+              <div class="stopwatch-box" id="stopwatchBox">
+                <span class="stopwatch-dot" id="stopwatchDot"></span>
+                <span class="stopwatch-time" id="stopwatchDisplay">00:00</span>
+                <button type="button" class="stopwatch-btn" id="btnStopwatchToggle">Mulai</button>
+                <button type="button" class="stopwatch-icon-btn" id="btnStopwatchReset" title="Reset Stopwatch" aria-label="Reset Stopwatch">
+                  <svg class="ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
+                </button>
+              </div>
             </div>
-            <button class="btn btn-secondary btn-sm" id="btnShuffle" title="Acak urutan tampilan soal">
-              <svg class="ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>
-              <span>Acak</span>
-            </button>
-            <button class="btn btn-ghost btn-sm" id="btnResetModule" title="Hapus jawaban di modul ini">Reset</button>
+
+            <div class="option-field">
+              <span class="field-label">Aksi Modul</span>
+              <div class="option-field-actions">
+                <button type="button" class="btn btn-secondary btn-sm" id="btnShuffle">
+                  <svg class="ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>
+                  <span>Acak Urutan</span>
+                </button>
+                <button type="button" class="btn btn-subtle btn-sm" id="btnResetModule">Reset Jawaban</button>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -209,28 +217,29 @@
           </div>
         </div>
 
-        <!-- CAT-style Navigation Sidebar -->
-        <aside class="nav-sidebar">
+        <!-- Floating Backdrop (Mobile/Tablet overlay for CAT Navigator) -->
+        <div class="float-nav-backdrop" id="floatNavBackdrop"></div>
+
+        <!-- CAT Navigation Panel (Right Sidebar on Desktop, Floating Top Popover on Mobile/Tablet) -->
+        <aside class="nav-sidebar" id="navSidebar">
           <div class="sidebar-card">
             <div class="sidebar-header">
-              <h3>Navigasi Soal</h3>
-              <div class="sidebar-header-right">
+              <div>
+                <h3>Navigasi Soal</h3>
                 <span class="muted small tabular" id="sidebarCounter">0/0</span>
-                <button class="btn-grid-toggle" id="btnToggleGrid" type="button" aria-expanded="false">Lihat Grid</button>
               </div>
+              <button type="button" class="btn-close-panel btn-close-nav" id="btnCloseNav" aria-label="Tutup Navigasi Soal">Tutup</button>
             </div>
 
-            <div class="sidebar-collapsible" id="sidebarCollapsible">
-              <div class="number-grid" id="numberGrid"></div>
+            <div class="number-grid" id="numberGrid"></div>
 
-              <div class="legend">
-                <div class="legend-item"><span class="dot dot-current"></span> Aktif</div>
-                <div class="legend-item"><span class="dot dot-correct"></span> Tepat / Skor 4</div>
-                <div class="legend-item"><span class="dot dot-partial"></span> Skor 3 (SJT)</div>
-                <div class="legend-item"><span class="dot dot-wrong"></span> Kurang Tepat</div>
-                <div class="legend-item"><span class="dot dot-unanswered"></span> Belum Dijawab</div>
-                <div class="legend-item"><span class="dot dot-bookmark"></span> Ditandai</div>
-              </div>
+            <div class="legend">
+              <div class="legend-item"><span class="dot dot-current"></span> Aktif</div>
+              <div class="legend-item"><span class="dot dot-correct"></span> Tepat / Skor 4</div>
+              <div class="legend-item"><span class="dot dot-partial"></span> Skor 3 (SJT)</div>
+              <div class="legend-item"><span class="dot dot-wrong"></span> Kurang Tepat</div>
+              <div class="legend-item"><span class="dot dot-unanswered"></span> Belum Dijawab</div>
+              <div class="legend-item"><span class="dot dot-bookmark"></span> Ditandai</div>
             </div>
 
             <div class="sidebar-stats" id="sidebarStats"></div>
@@ -268,22 +277,6 @@
       </div>
     </section>
   </main>
-
-  <!-- Native-style Fixed Bottom Navigation for Mobile -->
-  <nav class="mobile-bottom-nav" aria-label="Navigasi Mobile">
-    <button class="nav-tab active" data-view="dashboard">
-      <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
-      <span>Dashboard</span>
-    </button>
-    <button class="nav-tab" data-view="practice">
-      <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
-      <span>Latihan</span>
-    </button>
-    <button class="nav-tab" data-view="cheatsheet">
-      <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
-      <span>Panduan</span>
-    </button>
-  </nav>
 
   <script src="data/potensi.js"></script>
   <script src="data/mansoskul.js"></script>
