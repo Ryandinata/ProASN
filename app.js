@@ -933,7 +933,7 @@
           <div class="summary-top-actions">
             ${buildCareerModeSelectHtml()}
             <button type="button" class="btn-rec-toggle ${showAnalysisDetail ? "active" : ""}" id="btnToggleAnalysisDetail">
-              ${showAnalysisDetail ? "Tutup Analisis" : "Lihat Analisis & Grafik"}
+              ${showAnalysisDetail ? "Tutup" : "Analisis"}
             </button>
           </div>
         </div>
@@ -1031,7 +1031,7 @@
           <div class="summary-top-actions">
             ${buildCareerModeSelectHtml()}
             <button type="button" class="btn-rec-toggle ${showAnalysisDetail ? "active" : ""}" id="btnToggleAnalysisDetail">
-              ${showAnalysisDetail ? "Tutup Analisis" : "Lihat Analisis & Top Talenta"}
+              ${showAnalysisDetail ? "Tutup" : "Analisis"}
             </button>
           </div>
         </div>
@@ -1208,8 +1208,10 @@
           return `
             <button class="option-btn ${cls}" data-opt-index="${idx}" ${answered ? "disabled" : ""}>
               <span class="option-letter">${LETTERS[idx]}</span>
-              <span class="option-body">${escapeHtml(optText)}</span>
-              ${scoreBadge}
+              <span class="option-body">
+                <span class="option-text">${escapeHtml(optText)}</span>
+                ${scoreBadge}
+              </span>
             </button>
           `;
         })
@@ -1751,10 +1753,29 @@
   const toggleGridBtn = $("btnToggleGrid");
   const collapsibleGrid = $("sidebarCollapsible");
   if (toggleGridBtn && collapsibleGrid) {
+    // Default collapsed on narrow mobile screens so page stays super clean
+    if (window.innerWidth <= 680) {
+      collapsibleGrid.classList.add("is-collapsed");
+      toggleGridBtn.setAttribute("aria-expanded", "false");
+      toggleGridBtn.textContent = "Lihat Grid";
+    } else {
+      toggleGridBtn.setAttribute("aria-expanded", "true");
+      toggleGridBtn.textContent = "Tutup";
+    }
     toggleGridBtn.addEventListener("click", () => {
       const collapsed = collapsibleGrid.classList.toggle("is-collapsed");
       toggleGridBtn.setAttribute("aria-expanded", String(!collapsed));
       toggleGridBtn.textContent = collapsed ? "Lihat Grid" : "Tutup";
+    });
+  }
+
+  const mobileToolsBtn = $("btnMobileTools");
+  const toolbarDrawer = $("toolbarDrawer");
+  if (mobileToolsBtn && toolbarDrawer) {
+    mobileToolsBtn.addEventListener("click", () => {
+      const open = toolbarDrawer.classList.toggle("is-open");
+      mobileToolsBtn.classList.toggle("active", open);
+      mobileToolsBtn.setAttribute("aria-expanded", String(open));
     });
   }
 
