@@ -147,7 +147,10 @@
   let activeFilter = "all";
   let activeDeck = [];
   let activeIndex = 0;
-  let mixedDeckIds = [];
+  let mixedDeckItems = [];
+  let generatedPotensiDeck = [];
+  let sessionAnswers = {};
+  let optionOrderMap = {};
   let showAnalysisDetail = false;
   let activeGuideSection = "sec-pacing";
 
@@ -300,8 +303,49 @@
     $("themeIcon").innerHTML = state.theme === "dark" ? ICONS.sun : ICONS.moon;
   }
 
+  function getAnswer(q) {
+    if (!q) return undefined;
+    return q.isGenerated ? sessionAnswers[q.id] : state.answers[q.id];
+  }
+
+  function setAnswer(q, val) {
+    if (!q) return;
+    if (q.isGenerated) {
+      sessionAnswers[q.id] = val;
+    } else {
+      state.answers[q.id] = val;
+      saveState();
+    }
+  }
+
+  function deleteAnswer(q) {
+    if (!q) return;
+    if (q.isGenerated) {
+      delete sessionAnswers[q.id];
+    } else {
+      delete state.answers[q.id];
+      saveState();
+    }
+  }
+
+  function getOptionOrder(q) {
+    if (!q || !Array.isArray(q.options)) return [];
+    if (!optionOrderMap[q.id] || optionOrderMap[q.id].length !== q.options.length) {
+      const base = q.options.map((_, i) => i);
+      // Shuffle options for MCQ so answer letter positions stay fresh and never predictable
+      optionOrderMap[q.id] = q.type === "slider" ? base : shuffleArray(base);
+    }
+    return optionOrderMap[q.id];
+  }
+
+  function reshuffleOptionOrders(deck) {
+    (deck || []).forEach((q) => {
+      if (q && q.id) delete optionOrderMap[q.id];
+    });
+  }
+
   function getQuestionStatus(q) {
-    const ans = state.answers[q.id];
+    const ans = getAnswer(q);
     if (ans === undefined || ans === null) return "unanswered";
     if (q.type === "preference" || q.type === "slider") return "info";
     if (ans === q.answer) return "correct";
@@ -733,15 +777,53 @@
   }
 
   // Practice Deck Building
+  function buildGeneratedPotensiDeck(count = 30) {
+    sessionAnswers = {};
+    if (window.PROASN_GENERATOR && typeof window.PROASN_GENERATOR.generatePotensiBatch === "function") {
+      generatedPotensiDeck = window.PROASN_GENERATOR.generatePotensiBatch(count);
+    } else {
+      generatedPotensiDeck = shuffleArray(DATA.potensi || []).slice(0, count);
+    }
+    reshuffleOptionOrders(generatedPotensiDeck);
+  }
+
+  function pickFreshCuratedSlice(pool, count, tagPrefix) {
+    const unseen = shuffleArray(pool.filter((q) => getQuestionStatus(q) === "unanswered"));
+    const picked = unseen.slice(0, count);
+    if (picked.length < count) {
+      const usedIds = new Set(picked.map((q) => q.id));
+      const seenRest = shuffleArray(pool.filter((q) => !usedIds.has(q.id))).slice(0, count - picked.length);
+      seenRest.forEach((q, i) => {
+        picked.push({
+          ...q,
+          id: `${tagPrefix}-${Date.now().toString(36).slice(-3)}-${i}`,
+          isGenerated: true
+        });
+      });
+    }
+    return picked;
+  }
+
   function buildMixedDeck() {
-    const scoredPool = ALL_QUESTIONS.filter((q) => q.type !== "preference" && q.type !== "slider");
-    mixedDeckIds = shuffleArray(scoredPool).slice(0, 20).map((q) => q.id);
+    sessionAnswers = {};
+    const genPotensi =
+      window.PROASN_GENERATOR && typeof window.PROASN_GENERATOR.generatePotensiBatch === "function"
+        ? window.PROASN_GENERATOR.generatePotensiBatch(7)
+        : pickFreshCuratedSlice(DATA.potensi || [], 7, "MIX-POT");
+    const mskSlice = pickFreshCuratedSlice(DATA.mansoskul || [], 7, "MIX-MSK");
+    const digSlice = pickFreshCuratedSlice(DATA.literasi || [], 6, "MIX-DIG");
+    mixedDeckItems = shuffleArray([...genPotensi, ...mskSlice, ...digSlice]);
+    reshuffleOptionOrders(mixedDeckItems);
   }
 
   function getBaseQuestionsForModule(modId) {
+    if (modId === "potensi_gen") {
+      if (generatedPotensiDeck.length === 0) buildGeneratedPotensiDeck(30);
+      return generatedPotensiDeck.slice();
+    }
     if (modId === "mixed") {
-      if (mixedDeckIds.length === 0) buildMixedDeck();
-      return mixedDeckIds.map((id) => QUESTION_MAP[id]).filter(Boolean);
+      if (mixedDeckItems.length === 0) buildMixedDeck();
+      return mixedDeckItems.slice();
     }
     if (modId === "all_review") {
       return ALL_QUESTIONS.slice();
@@ -781,12 +863,14 @@
     activeModuleId = modId;
     activeFilter = filterName;
 
-    if (modId !== "mixed" && modId !== "all_review") {
+    if (modId !== "mixed" && modId !== "all_review" && modId !== "potensi_gen") {
       state.lastModule = modId;
       saveState();
     }
     if (modId === "mixed") {
       buildMixedDeck();
+    } else if (modId === "potensi_gen") {
+      buildGeneratedPotensiDeck(30);
     }
 
     const selectEl = $("moduleSelect");
@@ -809,6 +893,12 @@
     }
 
     selectEl.value = modId;
+
+    const shuffleLbl = $("btnShuffleLabel");
+    if (shuffleLbl) {
+      shuffleLbl.textContent =
+        modId === "potensi_gen" || modId === "mixed" ? "Buat Soal Baru" : "Acak Soal & Opsi";
+    }
 
     applyDeckFilter(false);
     switchView("practice");
@@ -1070,9 +1160,9 @@
     }
 
     const q = activeDeck[activeIndex];
-    const userAns = state.answers[q.id];
+    const userAns = getAnswer(q);
     const answered = userAns !== undefined && userAns !== null;
-    const isBookmarked = !!state.bookmarks[q.id];
+    const isBookmarked = !q.isGenerated && !!state.bookmarks[q.id];
 
     const figuralHtml = q.svg ? `<div class="figural-wrap">${q.svg}</div>` : "";
 
@@ -1147,43 +1237,56 @@
     } else {
       const mode = getActiveCareerMode();
       const triRec = q.type === "preference" ? getTripathaRecForMode(q) : null;
+      const optionOrder = getOptionOrder(q);
+      const isVisualOptions = Array.isArray(q.optionSvgs) && q.optionSvgs.length === q.options.length;
 
-      const optionsHtml = q.options
-        .map((optText, idx) => {
-          let cls = "";
+      const optionsHtml = optionOrder
+        .map((origIdx, displayIdx) => {
+          const optText = q.options[origIdx];
+          let cls = isVisualOptions ? "option-visual" : "";
           let scoreBadge = "";
-          const isTriRec = !!triRec && idx === triRec.index;
+          const isTriRec = !!triRec && origIdx === triRec.index;
 
           if (answered) {
             if (q.type === "preference") {
-              if (idx === userAns && isTriRec) cls = "is-correct";
-              else if (idx === userAns) cls = "is-selected-pref";
-              else if (isTriRec) cls = "is-rec-hint";
+              if (origIdx === userAns && isTriRec) cls += " is-correct";
+              else if (origIdx === userAns) cls += " is-selected-pref";
+              else if (isTriRec) cls += " is-rec-hint";
 
-              if (q.profiles && q.profiles[idx]) {
+              if (q.profiles && q.profiles[origIdx]) {
                 const recSuffix = isTriRec ? " · Rekomendasi" : "";
-                scoreBadge = `<span class="option-score-pill ${isTriRec ? "pill-rec" : ""}">${escapeHtml(q.profiles[idx] + recSuffix)}</span>`;
+                scoreBadge = `<span class="option-score-pill ${isTriRec ? "pill-rec" : ""}">${escapeHtml(q.profiles[origIdx] + recSuffix)}</span>`;
               }
             } else {
-              if (idx === q.answer) {
-                cls = "is-correct";
-              } else if (idx === userAns) {
-                cls = Array.isArray(q.scores) && q.scores[idx] === 3 ? "is-partial" : "is-wrong";
+              if (origIdx === q.answer) {
+                cls += " is-correct";
+              } else if (origIdx === userAns) {
+                cls += Array.isArray(q.scores) && q.scores[origIdx] === 3 ? " is-partial" : " is-wrong";
               }
               if (Array.isArray(q.scores)) {
-                scoreBadge = `<span class="option-score-pill">Skor ${q.scores[idx]}/4</span>`;
-              } else if (idx === q.answer) {
+                scoreBadge = `<span class="option-score-pill">Skor ${q.scores[origIdx]}/4</span>`;
+              } else if (origIdx === q.answer) {
                 scoreBadge = `<span class="option-score-pill">Kunci</span>`;
               }
             }
           } else if (isTriRec) {
-            cls = "is-rec-hint";
+            cls += " is-rec-hint";
             scoreBadge = `<span class="option-score-pill pill-rec">Rekomendasi ${escapeHtml(triRec.profile.charAt(0))}</span>`;
           }
 
+          if (isVisualOptions) {
+            return `
+              <button class="option-btn ${cls.trim()}" data-opt-index="${origIdx}" aria-label="Opsi ${LETTERS[displayIdx]}: ${escapeHtml(optText)}" ${answered ? "disabled" : ""}>
+                <span class="option-letter">${LETTERS[displayIdx]}</span>
+                ${scoreBadge}
+                <div class="option-visual-frame">${q.optionSvgs[origIdx]}</div>
+              </button>
+            `;
+          }
+
           return `
-            <button class="option-btn ${cls}" data-opt-index="${idx}" ${answered ? "disabled" : ""}>
-              <span class="option-letter">${LETTERS[idx]}</span>
+            <button class="option-btn ${cls.trim()}" data-opt-index="${origIdx}" ${answered ? "disabled" : ""}>
+              <span class="option-letter">${LETTERS[displayIdx]}</span>
               <span class="option-body">
                 <span class="option-text">${escapeHtml(optText)}</span>
                 ${scoreBadge}
@@ -1193,20 +1296,22 @@
         })
         .join("");
 
-      interactionHtml = `<div class="options-list">${optionsHtml}</div>`;
+      interactionHtml = `<div class="options-list ${isVisualOptions ? "options-list-visual" : ""}">${optionsHtml}</div>`;
 
       if (answered) {
         if (q.type === "preference") {
           const prof = q.profiles ? q.profiles[userAns] : "";
           const meaning = RIASEC_MEANING[prof] || "";
           const matchedRec = !!triRec && userAns === triRec.index;
+          const triDisplayIdx = triRec ? optionOrder.indexOf(triRec.index) : -1;
+          const triDisplayLetter = triDisplayIdx >= 0 ? LETTERS[triDisplayIdx] : "";
           const fbCls = triRec ? (matchedRec ? "correct" : "info") : "info";
           const fbIcon = triRec && matchedRec ? ICONS.checkCircle : ICONS.infoCircle;
           const fbTitle = !triRec
             ? `Tercatat (Eksplorasi Jujur) · Tipe Anda: ${prof}`
             : matchedRec
             ? `Sesuai Target ${mode.shortCode} · ${prof}`
-            : `Tercatat · Tipe Anda: ${prof} (Rekomendasi ${mode.shortCode}: ${LETTERS[triRec.index]} · ${triRec.profile})`;
+            : `Tercatat · Tipe Anda: ${prof} (Rekomendasi ${mode.shortCode}: ${triDisplayLetter} · ${triRec.profile})`;
 
           feedbackHtml = `
             <div class="feedback-box ${fbCls}">
@@ -1219,6 +1324,8 @@
         } else {
           const isCorrect = userAns === q.answer;
           const userScore = Array.isArray(q.scores) ? q.scores[userAns] : null;
+          const answerDisplayIdx = optionOrder.indexOf(q.answer);
+          const answerLetter = LETTERS[answerDisplayIdx >= 0 ? answerDisplayIdx : q.answer];
           let boxClass = isCorrect ? "correct" : userScore === 3 ? "partial" : "wrong";
           let titleIcon = isCorrect ? ICONS.checkCircle : userScore === 3 ? ICONS.alertTriangle : ICONS.xCircle;
           let titleText = "";
@@ -1226,11 +1333,11 @@
           if (isCorrect) {
             titleText = userScore ? "Jawaban Paling Optimal (Skor SJT 4/4)" : "Jawaban Tepat";
           } else if (userScore === 3) {
-            titleText = `Nyaris Tepat (Skor SJT 3/4) — Opsi Terbaik: ${LETTERS[q.answer]} (Skor 4/4)`;
+            titleText = `Nyaris Tepat (Skor SJT 3/4) — Opsi Terbaik: ${answerLetter} (Skor 4/4)`;
           } else {
             titleText = userScore
-              ? `Belum Optimal (Skor SJT ${userScore}/4) — Opsi Terbaik: ${LETTERS[q.answer]} (Skor 4/4)`
-              : `Kurang Tepat — Jawaban Benar: ${LETTERS[q.answer]}`;
+              ? `Belum Optimal (Skor SJT ${userScore}/4) — Opsi Terbaik: ${answerLetter} (Skor 4/4)`
+              : `Kurang Tepat — Jawaban Benar: ${answerLetter}`;
           }
 
           feedbackHtml = `
@@ -1245,17 +1352,19 @@
       }
     }
 
+    const bookmarkBtnHtml = q.isGenerated
+      ? ""
+      : `<button class="bookmark-btn ${isBookmarked ? "active" : ""}" id="btnBookmark">
+          ${isBookmarked ? ICONS.bookmarkFilled : ICONS.bookmark}
+          <span>${isBookmarked ? "Ditandai" : "Tandai"}</span>
+        </button>`;
+
     card.innerHTML = `
       <div class="question-meta">
         <div class="meta-badges">
-          <span class="tag">${escapeHtml(q.id)}</span>
-          <span class="tag tag-neutral">${escapeHtml(q.subtopic)}</span>
-          <span class="muted small tabular">Item ${activeIndex + 1} dari ${activeDeck.length}</span>
+          <span class="question-index-label tabular">Soal ${activeIndex + 1} dari ${activeDeck.length}</span>
         </div>
-        <button class="bookmark-btn ${isBookmarked ? "active" : ""}" id="btnBookmark">
-          ${isBookmarked ? ICONS.bookmarkFilled : ICONS.bookmark}
-          <span>${isBookmarked ? "Ditandai" : "Tandai"}</span>
-        </button>
+        ${bookmarkBtnHtml}
       </div>
       <div class="question-text">${escapeHtml(q.question)}</div>
       ${figuralHtml}
@@ -1279,8 +1388,7 @@
         });
       }
       $("btnDnaSave").addEventListener("click", () => {
-        state.answers[q.id] = Number(sliderEl.value);
-        saveState();
+        setAnswer(q, Number(sliderEl.value));
         renderPractice();
       });
     } else {
@@ -1291,10 +1399,20 @@
       });
     }
 
-    $("btnBookmark").addEventListener("click", toggleBookmark);
+    const bmBtn = $("btnBookmark");
+    if (bmBtn) bmBtn.addEventListener("click", toggleBookmark);
 
+    const isDynamicMode = activeModuleId === "mixed" || activeModuleId === "potensi_gen";
+    const isLast = activeIndex >= activeDeck.length - 1;
     $("btnPrev").disabled = activeIndex <= 0;
-    $("btnNext").disabled = activeIndex >= activeDeck.length - 1;
+    const nextBtn = $("btnNext");
+    if (isDynamicMode && isLast) {
+      nextBtn.disabled = false;
+      nextBtn.innerHTML = `<span>Soal Baru</span>${ICONS.arrowRight}`;
+    } else {
+      nextBtn.disabled = isLast;
+      nextBtn.innerHTML = `<span>Selanjutnya</span>${ICONS.arrowRight}`;
+    }
     $("btnRetryQuestion").disabled = !answered;
   }
 
@@ -1312,11 +1430,11 @@
           "num-btn",
           st !== "unanswered" ? st : "",
           idx === activeIndex ? "current" : "",
-          state.bookmarks[q.id] ? "bookmarked" : ""
+          !q.isGenerated && state.bookmarks[q.id] ? "bookmarked" : ""
         ]
           .filter(Boolean)
           .join(" ");
-        return `<button class="${cls}" data-q-idx="${idx}" title="${escapeHtml(q.id)} · ${escapeHtml(q.subtopic)}">${idx + 1}</button>`;
+        return `<button class="${cls}" data-q-idx="${idx}" title="Soal ${idx + 1}">${idx + 1}</button>`;
       })
       .join("");
 
@@ -1340,7 +1458,7 @@
         answered++;
         if (st === "correct") correct++;
         if (Array.isArray(q.scores)) {
-          sjtPoints += q.scores[state.answers[q.id]] || 0;
+          sjtPoints += q.scores[getAnswer(q)] || 0;
           sjtMax += 4;
         }
       }
@@ -1359,15 +1477,14 @@
 
   function selectAnswer(optIdx) {
     const q = activeDeck[activeIndex];
-    if (!q || state.answers[q.id] !== undefined) return;
-    state.answers[q.id] = optIdx;
-    saveState();
+    if (!q || getAnswer(q) !== undefined) return;
+    setAnswer(q, optIdx);
     renderPractice();
   }
 
   function toggleBookmark() {
     const q = activeDeck[activeIndex];
-    if (!q) return;
+    if (!q || q.isGenerated) return;
     if (state.bookmarks[q.id]) {
       delete state.bookmarks[q.id];
     } else {
@@ -1380,8 +1497,7 @@
   function retryCurrentQuestion() {
     const q = activeDeck[activeIndex];
     if (!q) return;
-    delete state.answers[q.id];
-    saveState();
+    deleteAnswer(q);
     renderPractice();
   }
 
@@ -1610,7 +1726,7 @@
       </div>
 
       <div class="sheet-card" id="sec-plan">
-        <h3>Rencana Belajar Kilat H-6 Menuju Hari Selasa (200 Item)</h3>
+        <h3>Rencana Belajar Kilat H-6 Menuju Hari Selasa (262 Item + Variasi Otomatis)</h3>
         <p class="muted">Santai tapi terarah — fokus membiasakan ritme waktu tiap subtes dan menjaga stamina 3 jam.</p>
         <div class="plan-grid">
           ${cs.studyPlan
@@ -1686,20 +1802,54 @@
   });
 
   $("btnShuffle").addEventListener("click", () => {
-    if (activeDeck.length > 1) {
-      activeDeck = shuffleArray(activeDeck);
+    if (activeModuleId === "potensi_gen") {
+      buildGeneratedPotensiDeck(30);
+      applyDeckFilter(false);
       activeIndex = 0;
+      closeOptionsPanel();
       renderPractice();
+      scrollQuestionToTop();
+      return;
+    }
+    if (activeModuleId === "mixed") {
+      buildMixedDeck();
+      applyDeckFilter(false);
+      activeIndex = 0;
+      closeOptionsPanel();
+      renderPractice();
+      scrollQuestionToTop();
+      return;
+    }
+    if (activeDeck.length > 1) {
+      // Prioritize unanswered items first in fresh random order, followed by shuffled answered items
+      const unseen = shuffleArray(activeDeck.filter((q) => getQuestionStatus(q) === "unanswered"));
+      const seen = shuffleArray(activeDeck.filter((q) => getQuestionStatus(q) !== "unanswered"));
+      activeDeck = [...unseen, ...seen];
+      reshuffleOptionOrders(activeDeck);
+      activeIndex = 0;
+      closeOptionsPanel();
+      renderPractice();
+      scrollQuestionToTop();
     }
   });
 
   $("btnResetModule").addEventListener("click", () => {
+    if (activeModuleId === "potensi_gen") {
+      sessionAnswers = {};
+      activeIndex = 0;
+      closeOptionsPanel();
+      renderPractice();
+      scrollQuestionToTop();
+      return;
+    }
     const base = getBaseQuestionsForModule(activeModuleId);
     if (confirm("Hapus semua jawaban pada modul yang sedang dibuka?")) {
-      base.forEach((q) => delete state.answers[q.id]);
-      saveState();
+      base.forEach((q) => deleteAnswer(q));
+      reshuffleOptionOrders(base);
       applyDeckFilter(false);
+      closeOptionsPanel();
       renderPractice();
+      scrollQuestionToTop();
     }
   });
 
@@ -1714,6 +1864,18 @@
   $("btnNext").addEventListener("click", () => {
     if (activeIndex < activeDeck.length - 1) {
       activeIndex++;
+      renderPractice();
+      scrollQuestionToTop();
+    } else if (activeModuleId === "potensi_gen") {
+      buildGeneratedPotensiDeck(30);
+      applyDeckFilter(false);
+      activeIndex = 0;
+      renderPractice();
+      scrollQuestionToTop();
+    } else if (activeModuleId === "mixed") {
+      buildMixedDeck();
+      applyDeckFilter(false);
+      activeIndex = 0;
       renderPractice();
       scrollQuestionToTop();
     }
@@ -1824,10 +1986,11 @@
       toggleBookmark();
     } else if (["a", "b", "c", "d", "1", "2", "3", "4"].includes(key)) {
       const idxMap = { a: 0, b: 1, c: 2, d: 3, "1": 0, "2": 1, "3": 2, "4": 3 };
-      const idx = idxMap[key];
+      const displayIdx = idxMap[key];
       const q = activeDeck[activeIndex];
-      if (q && q.type !== "slider" && q.options && idx < q.options.length && state.answers[q.id] === undefined) {
-        selectAnswer(idx);
+      if (q && q.type !== "slider" && q.options && displayIdx < q.options.length && getAnswer(q) === undefined) {
+        const order = getOptionOrder(q);
+        selectAnswer(order[displayIdx]);
       }
     }
   });

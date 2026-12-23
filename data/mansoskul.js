@@ -1,15 +1,14 @@
 window.PROASN_DATA = window.PROASN_DATA || {};
-
 window.PROASN_DATA.mansoskul = [
   {
     "id": "MSK-01",
     "subtopic": "Integritas (Level 2)",
     "question": "Anda ditugaskan sebagai anggota tim teknis pemeriksaan hasil pengadaan perangkat server baru. Saat pengecekan, Anda menemukan spesifikasi RAM lebih rendah dari kontrak, lalu perwakilan vendor menawarkan 'uang terima kasih' agar berita acara pemeriksaan tetap ditandatangani hari ini. Sikap Anda yang paling tepat adalah...",
     "options": [
-      "Menandatangani berita acara asalkan vendor berjanji mengganti RAM bulan depan tanpa perlu dicatat.",
-      "Menolak dengan tegas dan santun pemberian tersebut, mencatat ketidaksesuaian spesifikasi secara objektif dalam berita acara, serta melaporkannya kepada PPK/atasan sesuai prosedur.",
-      "Meminta rekan tim lain saja yang menandatangani berita acara supaya Anda tidak terlibat.",
-      "Menolak uang tersebut namun tidak melaporkan ketidaksesuaian spesifikasi agar proses pencairan anggaran unit tidak terhambat."
+      "Menandatangani berita acara demi kelancaran serapan anggaran, dengan syarat vendor berjanji lisan mengganti RAM bulan depan.",
+      "Menolak pemberian secara santun, mencatat kekurangan RAM apa adanya di berita acara, lalu melaporkannya kepada PPK.",
+      "Menolak uang dari vendor namun meminta rekan tim lain menandatangani berita acara agar Anda tidak menanggung konflik.",
+      "Menolak uang terima kasih secara tegas, tetapi tidak mencatat kekurangan RAM supaya pencairan anggaran unit tetap lancar."
     ],
     "answer": 1,
     "scores": [
@@ -26,10 +25,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Integritas (Level 2)",
     "question": "Anda melihat seorang rekan kerja senior sering menggunakan akses admin basis data untuk melihat data kepegawaian pegawai lain demi bahan obrolan pribadi di luar kepentingan dinas. Langkah yang paling tepat Anda lakukan adalah...",
     "options": [
-      "Ikut melihat data tersebut sesekali agar hubungan pertemanan tetap terjaga.",
-      "Mengingatkan rekan tersebut secara pribadi dan santun tentang aturan keamanan akses serta kode etik ASN, lalu mendorong penerapan audit log akses sesuai SOP.",
-      "Langsung menyebarkan perilakunya ke grup chat kantor agar ia merasa malu.",
-      "Membiarkannya karena ia pegawai senior dan tidak merusak data."
+      "Ikut melihat data kepegawaian tersebut saat diajak berbincang santai agar akrab dengan pegawai senior.",
+      "Mengingatkannya secara pribadi dan santun soal kode etik akses data, lalu mendorong penerapan audit log sesuai SOP.",
+      "Membagikan tangkapan layar aktivitas aksesnya ke grup obrolan kantor agar seluruh pegawai mewaspadai pelanggaran itu.",
+      "Tidak menegurnya karena ia senior dan hanya melihat data kepegawaian tanpa mengubah ataupun merusak isi basis data."
     ],
     "answer": 1,
     "scores": [
@@ -46,10 +45,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Integritas (Level 2)",
     "question": "Saat melakukan pembaruan konfigurasi aplikasi di jam kerja, Anda tidak sengaja menyebabkan layanan terhenti selama 15 menit karena melewatkan satu langkah pengujian. Tidak ada yang tahu pasti siapa penyebabnya. Tindakan Anda adalah...",
     "options": [
-      "Segera memulihkan sistem, melaporkan secara jujur penyebab insiden kepada atasan dan tim, serta menyusun checklist pencegahan agar tidak terulang.",
-      "Menunggu apakah atasan menanyakan penyebab gangguan tersebut terlebih dahulu.",
-      "Segera memulihkan sistem tanpa melaporkan penyebab pastinya agar reputasi kerja Anda tetap aman.",
-      "Menyalahkan kondisi jaringan server yang memang sedang tidak stabil akhir-akhir ini."
+      "Segera memulihkan sistem, mengakui penyebab gangguan secara jujur ke atasan dan tim, lalu menyusun checklist pencegahan.",
+      "Menunggu apakah atasan menanyakan penyebab insiden terlebih dahulu sebelum menyampaikan rincian kronologi teknis.",
+      "Segera memulihkan layanan hingga normal tanpa melaporkan kelalaian pribadi demi menjaga kepercayaan kinerja tim.",
+      "Menyampaikan ke tim bahwa gangguan singkat tadi kemungkinan besar dipicu kondisi jaringan server yang kurang stabil."
     ],
     "answer": 0,
     "scores": [
@@ -66,10 +65,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Kerja Sama (Level 2)",
     "question": "Anda tergabung dalam tim lintas bidang untuk membangun dashboard kinerja instansi. Bidang teknis TI dan bidang perencanaan saling menyalahkan soal keterlambatan format data. Sebagai Pranata Komputer Ahli Pertama, langkah terbaik Anda adalah...",
     "options": [
-      "Fokus menyelesaikan bagian kode aplikasi Anda saja sesuai tupoksi tanpa ikut campur urusan data.",
-      "Melaporkan ke pimpinan bahwa bidang perencanaan tidak kooperatif sehingga proyek tertunda.",
-      "Menunggu arahan tertulis dari pimpinan sebelum berkomunikasi lagi dengan bidang perencanaan.",
-      "Menginisiasi pertemuan singkat kedua pihak untuk menyepakati template data yang paling praktis dan membantu menyediakan contoh format agar pekerjaan kembali bergerak."
+      "Fokus menyelesaikan kode aplikasi sesuai uraian tugas tanpa mencampuri perdebatan format data antarbidang lain.",
+      "Melaporkan secara resmi kepada pimpinan bahwa bidang perencanaan kurang kooperatif sehingga jadwal proyek terhambat.",
+      "Menunggu diterbitkannya arahan tertulis dari pimpinan sebelum membuka kembali komunikasi dengan bidang perencanaan.",
+      "Mengajak kedua pihak bertemu singkat untuk menyepakati template data praktis disertai contoh format agar proyek lanjut."
     ],
     "answer": 3,
     "scores": [
@@ -86,10 +85,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Kerja Sama (Level 2)",
     "question": "Salah satu anggota tim proyek aplikasi Anda sedang kewalahan karena mendapat tugas mendadak dari pimpinan, padahal tenggat rilis modul tinggal 3 hari lagi. Sementara bagian tugas Anda sudah hampir selesai. Tindakan Anda adalah...",
     "options": [
-      "Menawarkan bantuan secara proaktif kepada rekan tersebut dan berkoordinasi dengan ketua tim untuk membagi ulang sisa pekerjaan agar target tim tercapai tepat waktu.",
-      "Mengambil alih seluruh pekerjaannya secara diam-diam tanpa memberitahu ketua tim.",
-      "Menyelesaikan bagian Anda lalu bersantai karena beban kerja sudah dibagi sejak awal.",
-      "Mengingatkannya agar lembur sampai malam supaya tidak menghambat pekerjaan Anda."
+      "Menawarkan bantuan secara proaktif dan berkoordinasi dengan ketua tim untuk membagi ulang sisa pekerjaan modulnya.",
+      "Langsung mengambil alih sebagian modul pekerjaannya tanpa melapor ke ketua tim agar target rilis tiga hari lagi tetap aman.",
+      "Tetap fokus merampungkan porsi tugas sendiri lalu beristirahat karena pembagian beban kerja telah disepakati sejak awal.",
+      "Mengingatkannya agar segera mengatur waktu lembur mandiri sampai malam supaya keterlambatannya tidak menghambat rilis."
     ],
     "answer": 0,
     "scores": [
@@ -106,10 +105,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Kerja Sama (Level 2)",
     "question": "Dalam rapat desain fitur aplikasi baru, ide rancangan antarmuka Anda ditolak mayoritas anggota tim karena dinilai terlalu rumit bagi pengguna non-TI, dan mereka memilih usulan rekan yang lebih sederhana. Respons Anda adalah...",
     "options": [
-      "Meminta pemungutan suara ulang di lain hari setelah melobi beberapa rekan.",
-      "Tetap mempertahankan desain Anda karena secara teknis lebih canggih.",
-      "Menerima keputusan tim dengan lapang dada, menanyakan poin masukan pengguna, dan membantu menyempurnakan desain terpilih agar mudah digunakan.",
-      "Menyetujui secara terpaksa lalu mengurangi antusiasme saat tahap implementasi."
+      "Mengusulkan pemungutan suara ulang di rapat berikutnya setelah berdiskusi informal untuk meyakinkan beberapa rekan.",
+      "Tetap mempertahankan rancangan antarmuka buatan Anda karena secara arsitektur teknis terbukti jauh lebih modern.",
+      "Menerima keputusan tim secara terbuka, menggali masukan pengguna non-TI, dan membantu menyempurnakan desain terpilih.",
+      "Menyetujui keputusan forum secara formal meskipun setelah itu menurunkan keterlibatan aktif saat tahap implementasi."
     ],
     "answer": 2,
     "scores": [
@@ -126,10 +125,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Komunikasi (Level 2)",
     "question": "Anda harus menjelaskan penyebab gangguan server dan kebutuhan peningkatan kapasitas penyimpanan kepada pejabat pimpinan yang berlatar belakang non-TI. Cara penyampaian yang paling efektif adalah...",
     "options": [
-      "Mengirimkan tangkapan layar terminal error melalui pesan singkat agar pimpinan melihat langsung masalahnya.",
-      "Menyusun ringkasan singkat menggunakan bahasa sederhana yang menekankan dampak layanan, opsi solusi, dan estimasi biaya/risiko, disertai lampiran teknis jika dibutuhkan.",
-      "Meminta atasan langsung saja yang menyampaikan karena Anda khawatir salah bicara.",
-      "Menjelaskan secara rinci menggunakan istilah teknis seperti IOPS, kernel panic, dan log daemon agar terlihat profesional."
+      "Mengirim tangkapan layar terminal error lewat pesan singkat agar pimpinan melihat langsung kondisi server terkini.",
+      "Menyusun ringkasan berbahasa sederhana berisi dampak layanan, opsi solusi, dan estimasi biaya/risiko dengan lampiran teknis.",
+      "Meminta atasan langsung mewakili penyampaian laporan ke pimpinan karena khawatir penjelasan Anda kurang tepat sasaran.",
+      "Memaparkan detail teknis seperti IOPS, kernel panic, dan log daemon secara lengkap agar laporan terlihat profesional."
     ],
     "answer": 1,
     "scores": [
@@ -146,10 +145,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Komunikasi (Level 2)",
     "question": "Saat menerima keluhan telepon dari pegawai unit daerah yang sedang emosi karena tidak bisa mengunggah laporan menjelang batas waktu, langkah komunikasi pertama yang paling tepat adalah...",
     "options": [
-      "Mendengarkan keluhannya dengan tenang dan empati tanpa memotong, memverifikasi kendala yang dialami, lalu memandunya langkah demi langkah hingga tuntas.",
-      "Menutup telepon sementara dan memintanya menghubungi kembali jika sudah tidak emosi.",
-      "Memintanya membaca buku panduan PDF yang sudah dibagikan bulan lalu.",
-      "Memotong pembicaraannya agar ia tenang dan langsung menyebutkan kode error di layar."
+      "Mendengarkan keluhannya dengan tenang dan empati, memverifikasi kendala, lalu memandunya langkah demi langkah.",
+      "Meminta izin menutup telepon sementara hingga emosinya mereda sebelum bantuan teknis dilanjutkan.",
+      "Mengarahkannya membaca ulang buku panduan PDF yang sudah dibagikan bulan lalu agar ia memahami prosedur unggah.",
+      "Memotong pembicaraannya secara tegas supaya ia tenang dan langsung menyebutkan kode error yang muncul di layar."
     ],
     "answer": 0,
     "scores": [
@@ -166,10 +165,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Orientasi pada Hasil (Level 2)",
     "question": "Tugas rutin bulanan Anda adalah membuat rekapitulasi performa jaringan secara manual yang memakan waktu 2 hari kerja setiap bulan. Anda melihat peluang membuat skrip otomatisasi agar rekap selesai dalam 15 menit dengan akurasi lebih tinggi. Langkah terbaik adalah...",
     "options": [
-      "Tetap mengerjakannya secara manual karena memang begitulah SOP yang berjalan selama ini.",
-      "Langsung memakai skrip baru secara diam-diam tanpa memvalidasi hasilnya agar cepat selesai.",
-      "Mengembangkan dan menguji skrip otomatisasi tersebut di luar jam sibuk layanan, memvalidasi akurasinya dengan data manual, lalu mengusulkannya ke atasan sebagai metode kerja baru.",
-      "Menunggu sampai ada perintah resmi dari pimpinan untuk melakukan otomatisasi."
+      "Tetap menyusun rekap jaringan secara manual setiap bulan demi kepatuhan penuh terhadap SOP lama yang masih berlaku.",
+      "Langsung memakai skrip otomatisasi diam-diam tanpa validasi silang agar laporan bulanan selesai jauh lebih cepat.",
+      "Menguji skrip otomatisasi di luar jam sibuk, memvalidasi akurasinya dengan data manual, lalu mengusulkannya ke atasan.",
+      "Menunggu diterbitkannya surat perintah resmi dari pimpinan unit sebelum mulai merancang inovasi otomatisasi laporan."
     ],
     "answer": 2,
     "scores": [
@@ -186,10 +185,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Orientasi pada Hasil (Level 2)",
     "question": "Anda mendapat dua tugas prioritas dengan tenggat waktu berdekatan: pemeliharaan keamanan aplikasi layanan publik dan penyusunan laporan dokumentasi teknis rutin. Keduanya penting, namun waktu kerja terbatas. Tindakan Anda adalah...",
     "options": [
-      "Mengerjakan dokumentasi dulu karena lebih mudah dan cepat selesai.",
-      "Meminta salah satu tugas dibatalkan karena beban kerja tidak masuk akal.",
-      "Membuat pemetaan prioritas berdasarkan urgensi dan dampak layanan, menyusun jadwal kerja realistis, serta mengomunikasikan rencana penyelesaiannya kepada atasan.",
-      "Mengerjakan keduanya secara bergantian tiap 30 menit tanpa rencana tertulis."
+      "Menyelesaikan dokumentasi teknis rutin terlebih dahulu karena materinya lebih sederhana sehingga satu target cepat gugur.",
+      "Meminta atasan membatalkan salah satu penugasan dengan alasan tenggat berdekatan tidak sesuai kapasitas kerja harian.",
+      "Memetakan prioritas berdasarkan urgensi dan dampak layanan, menyusun jadwal realistis, lalu melaporkannya ke atasan.",
+      "Mengerjakan kedua tugas bergantian setiap setengah jam tanpa jadwal tertulis agar keduanya berjalan."
     ],
     "answer": 2,
     "scores": [
@@ -206,10 +205,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Orientasi pada Hasil (Level 2)",
     "question": "Setelah meluncurkan fitur baru pada aplikasi internal, tidak ada keluhan yang masuk dalam minggu pertama. Sikap yang paling mencerminkan Orientasi pada Hasil adalah...",
     "options": [
-      "Langsung beralih membuat fitur baru lainnya tanpa mengevaluasi fitur yang baru rilis.",
-      "Menunggu laporan resmi triwulanan dari bagian evaluasi.",
-      "Secara proaktif memantau log performa aplikasi dan meminta umpan balik singkat dari beberapa pengguna untuk memastikan fitur benar-benar mempermudah pekerjaan mereka.",
-      "Menganggap pekerjaan sudah selesai 100% dan tidak perlu memantau lagi."
+      "Segera beralih mengembangkan fitur baru berikutnya agar capaian produktivitas tim bulan ini terlihat lebih menonjol.",
+      "Menunggu laporan evaluasi formal triwulanan dari bagian perencanaan untuk menilai efektivitas pemakaian fitur tersebut.",
+      "Proaktif memantau log performa aplikasi serta meminta umpan balik singkat pengguna untuk memastikan manfaat fiturnya.",
+      "Menyatakan tahap pengembangan telah tuntas seratus persen karena ketiadaan keluhan menandakan sistem berjalan lancar."
     ],
     "answer": 2,
     "scores": [
@@ -226,10 +225,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Pelayanan Publik (Level 2)",
     "question": "Banyak pengguna layanan daring instansi dari kalangan lansia mengeluhkan kesulitan mengisi formulir digital karena ukuran huruf kecil dan alur terlalu panjang. Sebagai Pranata Komputer pengelola aplikasi, tindakan Anda adalah...",
     "options": [
-      "Menyarankan pengguna lansia agar selalu meminta bantuan anggota keluarga yang lebih muda.",
-      "Menjelaskan bahwa aplikasi sudah sesuai spesifikasi awal saat pengadaan sehingga tidak perlu diubah.",
-      "Meminta loket layanan menutup layanan daring bagi pengguna lansia.",
-      "Mengumpulkan detail kendala pengguna, lalu merancang perbaikan antarmuka yang ramah aksesibilitas (huruf lebih jelas, panduan singkat, alur ringkas) dan mengusulkannya dalam pembaruan aplikasi."
+      "Mengimbau pemohon lansia melalui pengumuman portal agar selalu didampingi anggota keluarga muda saat mengisi formulir.",
+      "Menjelaskan secara normatif bahwa antarmuka sudah sesuai spesifikasi kontrak pengadaan awal sehingga tidak bisa diubah.",
+      "Mengusulkan penutupan akses formulir daring bagi lansia agar mereka cukup mengurus langsung di kantor.",
+      "Menghimpun kendala pengguna lalu merancang perbaikan antarmuka yang lebih jelas dan ringkas untuk pembaruan aplikasi."
     ],
     "answer": 3,
     "scores": [
@@ -246,10 +245,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Pelayanan Publik (Level 2)",
     "question": "Seorang pemohon layanan datang ke kantor di 10 menit sebelum jam istirahat siang dan meminta bantuan karena dokumen daringnya gagal terunggah. Padahal Anda sudah berjanji makan siang dengan rekan kerja. Sikap Anda adalah...",
     "options": [
-      "Menyuruhnya mencoba lagi besok pagi dari rumah.",
-      "Menerima berkasnya dengan wajah kesal agar ia tahu waktu Anda terganggu.",
-      "Mengecek kendala teknisnya terlebih dahulu secara cepat dan ramah; jika bisa selesai dalam beberapa menit langsung dibantu tuntas, atau jika perlu waktu lama berikan kejelasan antrean/solusi dan informasikan kepada rekan.",
-      "Memintanya menunggu sampai jam istirahat selesai pukul 13.00 tanpa melihat kendalanya terlebih dahulu."
+      "Menyampaikan bahwa jam pelayanan pagi segera berakhir sehingga ia disarankan mencoba mengunggah ulang esok dari rumah.",
+      "Menerima berkasnya sambil menunjukkan sikap tergesa agar ia menyadari jam istirahat segera dimulai.",
+      "Mengecek kendalanya secara cepat dan ramah; bantu tuntas jika singkat, atau beri kejelasan solusi dan kabari rekan.",
+      "Memintanya menunggu di ruang tunggu hingga pukul 13.00 tanpa memeriksa terlebih dahulu penyebab gagal unggah berkasnya."
     ],
     "answer": 2,
     "scores": [
@@ -266,10 +265,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Pelayanan Publik (Level 2)",
     "question": "Seorang kenalan dekat keluarga Anda meminta agar tiket permohonan layanan sistemnya diproses lebih dulu melewati antrean pemohon lain yang sudah menunggu sejak pagi. Sikap Anda adalah...",
     "options": [
-      "Langsung memarahinya karena mencoba melanggar aturan.",
-      "Memintanya mendaftar ulang dengan nama lain supaya tidak terlihat kenal.",
-      "Menolak secara halus dan sopan sambil menjelaskan bahwa seluruh permohonan diproses adil sesuai urutan antrean sistem, serta memastikan permohonannya tetap dipantau sesuai SLA.",
-      "Membantunya diam-diam karena prosesnya hanya butuh waktu 5 menit."
+      "Menegurnya dengan nada keras di tempat agar ia menyadari bahwa permintaan mendahului antrean melanggar aturan instansi.",
+      "Menyarankannya mendaftarkan ulang tiket permohonan memakai nama pemohon lain supaya tidak terdeteksi memiliki hubungan keluarga.",
+      "Menolak secara sopan, menjelaskan antrean sistem berlaku adil, dan memastikan tiketnya tetap dipantau sesuai SLA.",
+      "Membantu memproses tiketnya diam-diam di sela pekerjaan karena penanganannya hanya membutuhkan waktu sekitar lima menit."
     ],
     "answer": 2,
     "scores": [
@@ -286,10 +285,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Pengembangan Diri & Orang Lain (Level 2)",
     "question": "Instansi Anda berencana bermigrasi ke arsitektur aplikasi berbasis kontainer (containerization) tahun depan, sedangkan Anda belum pernah menerapkannya secara langsung. Langkah terbaik yang Anda ambil sekarang adalah...",
     "options": [
-      "Mengusulkan agar rencana migrasi ditunda sampai seluruh pegawai sudah mahir.",
-      "Mulai belajar mandiri dari dokumentasi resmi/kursus daring terpercaya, membuat prototipe uji coba kecil di lingkungan lab, dan berbagi hasil belajar dengan rekan satu tim.",
-      "Menunggu sampai kantor menyelenggarakan diklat resmi berbiaya penuh.",
-      "Menyerahkan bagian tersebut sepenuhnya kepada konsultan pihak ketiga."
+      "Mengusulkan penundaan jadwal migrasi sampai seluruh staf TI memiliki sertifikasi pelatihan resmi.",
+      "Belajar mandiri dari dokumentasi resmi, membuat prototipe kecil di lab, lalu berbagi hasilnya dengan rekan tim.",
+      "Menunggu hingga bagian kepegawaian menjadwalkan pelatihan resmi berbiaya penuh agar kompetensi diakui secara administratif.",
+      "Mengusulkan agar perancangan dan penerapan arsitektur kontainer diserahkan sepenuhnya kepada konsultan pihak ketiga."
     ],
     "answer": 1,
     "scores": [
@@ -306,10 +305,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Pengembangan Diri & Orang Lain (Level 2)",
     "question": "Seorang CPNS Pranata Komputer baru ditempatkan di tim Anda dan terlihat kesulitan memahami alur deployment aplikasi kantor sehingga beberapa kali membuat kesalahan kecil. Tindakan Anda yang paling tepat adalah...",
     "options": [
-      "Meluangkan waktu untuk membimbingnya langkah demi langkah, memberikan umpan balik yang konstruktif, dan menyiapkan catatan panduan praktis agar ia segera mandiri.",
-      "Mengambil alih seluruh tugas deployment darinya agar tidak terjadi kesalahan lagi.",
-      "Melaporkan ke atasan bahwa CPNS baru tersebut kurang kompeten.",
-      "Membiarkannya belajar sendiri dari kesalahan karena dulu Anda juga begitu."
+      "Membimbingnya langkah demi langkah dengan masukan membangun serta menyiapkan panduan praktis agar ia segera mandiri.",
+      "Mengambil alih sementara seluruh proses deployment darinya demi mencegah terulangnya kesalahan teknis pada sistem kantor.",
+      "Melaporkan secara tertulis kepada atasan bahwa pegawai baru tersebut belum siap menangani alur deployment aplikasi.",
+      "Membiarkannya belajar sendiri dari kesalahan di lapangan karena pegawai terdahulu juga beradaptasi dengan cara serupa."
     ],
     "answer": 0,
     "scores": [
@@ -326,10 +325,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Mengelola Perubahan (Level 2)",
     "question": "Instansi menerapkan aplikasi persuratan elektronik baru (SRIKANDI) secara penuh menggantikan surat kertas. Sebagian pegawai senior di unit lain mengeluh sistem baru merepotkan dan enggan menggunakannya. Sebagai Pranata Komputer, peran aktif Anda adalah...",
     "options": [
-      "Menegur mereka secara tegas bahwa siapa pun yang menolak akan dilaporkan ke inspektorat.",
-      "Mendengarkan kendala yang mereka rasakan, membuat panduan visual singkat/video tutorial sederhana, dan menawarkan sesi pendampingan langsung agar transisi terasa mudah.",
-      "Membiarkan mereka karena kepatuhan pemakaian aplikasi adalah tanggung jawab atasan mereka.",
-      "Membuat jalur pengecualian surat kertas khusus bagi pegawai senior."
+      "Menegaskan bahwa penggunaan SRIKANDI bersifat wajib dan pegawai yang menolak akan segera dilaporkan kepada inspektorat.",
+      "Mendengarkan kendala mereka, menyiapkan panduan visual ringkas, serta menawarkan sesi pendampingan langsung.",
+      "Tidak ikut campur karena pembinaan kepatuhan penggunaan aplikasi baru sepenuhnya menjadi tanggung jawab atasan unit mereka.",
+      "Mengusulkan jalur pengecualian surat kertas khusus bagi pegawai senior agar layanan persuratan harian tidak tersendat."
     ],
     "answer": 1,
     "scores": [
@@ -346,10 +345,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Mengelola Perubahan (Level 2)",
     "question": "Di tengah pengerjaan modul aplikasi, terbit peraturan baru dari kementerian pusat yang mengubah format laporan wajib sehingga sebagian struktur tabel yang sudah Anda buat harus disesuaikan ulang. Sikap Anda adalah...",
     "options": [
-      "Meninjau detail perubahan regulasi dengan tenang, memetakan dampak penyesuaian teknis, lalu menyusun rencana adaptasi dan estimasi waktu baru bersama tim.",
-      "Menolak perubahan karena spesifikasi awal sudah disetujui bersama.",
-      "Mengeluh kepada rekan kerja bahwa peraturan pemerintah selalu berubah-ubah dan menyulitkan tim TI.",
-      "Tetap menyelesaikan format lama terlebih dahulu agar target pribadi terlihat tercapai."
+      "Menelaah perubahan regulasi dengan tenang, memetakan dampak tabel, lalu menyusun jadwal penyesuaian bersama tim.",
+      "Menolak penyesuaian di tengah pengerjaan karena spesifikasi awal proyek sudah disetujui bersama.",
+      "Mengeluhkan kepada rekan kerja bahwa perubahan aturan pusat terlalu sering merepotkan tim TI.",
+      "Tetap menyelesaikan struktur tabel format lama dahulu agar target pribadi terlihat tercapai sesuai jadwal semula."
     ],
     "answer": 0,
     "scores": [
@@ -366,10 +365,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Pengambilan Keputusan (Level 2)",
     "question": "Server aplikasi layanan utama tiba-tiba mengalami lonjakan beban CPU 100% pada jam pelayanan puncak. Ada dua opsi cepat: melakukan restart layanan (downtime 2 menit, potensi memutus sesi aktif) atau menyelidiki proses penyebabnya lebih dulu selama 15–30 menit sementara sistem sangat lambat. Sebagai penanggung jawab teknis operasional, keputusan terbaik adalah...",
     "options": [
-      "Langsung melakukan restart mendadak tanpa memberi tahu siapa pun agar cepat selesai.",
-      "Mengecek cepat log/metrik krusial selama 1–2 menit untuk memastikan tidak ada korupsi data, lalu jika perlu restart, umumkan pemberitahuan singkat ke pengelola layanan/pengguna, eksekusi pemulihan, dan lakukan analisis akar masalah setelah layanan stabil.",
-      "Membiarkan sistem lambat sampai jam pulang kerja agar tidak perlu mengambil risiko keputusan.",
-      "Menunggu rapat lengkap pimpinan esok hari sebelum menyentuh server."
+      "Langsung melakukan restart layanan tanpa pemberitahuan agar beban CPU cepat turun dan antrean keluhan berhenti.",
+      "Mengecek cepat log 1–2 menit demi keamanan data, mengumumkan restart singkat, lalu menganalisis akar masalah saat stabil.",
+      "Membiarkan layanan berjalan lambat hingga jam pulang kantor agar tidak mengambil risiko memutus sesi pengguna aktif.",
+      "Menunggu jadwal rapat lengkap bersama pimpinan esok hari sebelum memutuskan tindakan teknis apa pun pada server."
     ],
     "answer": 1,
     "scores": [
@@ -386,10 +385,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Pengambilan Keputusan (Level 2)",
     "question": "Anda diminta merekomendasikan pilihan alat pemantauan jaringan (monitoring tool) antara produk komersial berbiaya tinggi dan solusi open-source yang sudah matang. Dasar pengambilan rekomendasi yang paling tepat adalah...",
     "options": [
-      "Memilih alat yang kebetulan paling disukai salah satu rekan kerja Anda.",
-      "Memilih open-source semata-mata karena gratis tanpa mempertimbangkan kesiapan SDM pemeliharaan.",
-      "Memilih produk komersial paling mahal karena biasanya paling bagus.",
-      "Menyusun matriks perbandingan objektif mencakup kebutuhan fitur, total biaya kepemilikan (TCO), keamanan, dukungan teknis, dan kesiapan SDM tim sebagai bahan keputusan pimpinan."
+      "Merekomendasikan perangkat pemantauan yang kebetulan paling familiar dan disukai salah satu rekan dekat di tim Anda.",
+      "Langsung memilih solusi open-source semata-mata karena bebas biaya lisensi tanpa menilai kesiapan SDM pemeliharaannya.",
+      "Mengusulkan produk komersial dengan harga paling tinggi karena biasanya memiliki jaminan kualitas fitur paling lengkap.",
+      "Menyusun matriks perbandingan objektif mencakup fitur, TCO, keamanan, dukungan, dan kesiapan SDM untuk keputusan pimpinan."
     ],
     "answer": 3,
     "scores": [
@@ -406,10 +405,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Sosial Kultural — Perekat Bangsa (Level 2)",
     "question": "Tim proyek Anda terdiri dari pegawai dengan beragam latar belakang suku, agama, dan generasi. Jadwal rapat evaluasi rutin bertepatan dengan waktu ibadah penting sebagian anggota tim. Sikap yang paling tepat adalah...",
     "options": [
-      "Menunda rapat tanpa batas waktu yang jelas.",
-      "Meminta anggota yang beribadah tidak usah ikut rapat dan cukup membaca notulen saja.",
-      "Tetap menjadwalkan rapat di jam tersebut karena mayoritas anggota tim bisa hadir.",
-      "Mengusulkan penyesuaian jam rapat di waktu yang dapat dihadiri seluruh anggota tim dengan nyaman tanpa mengganggu waktu ibadah siapa pun."
+      "Menunda pelaksanaan rapat evaluasi proyek tanpa kepastian jadwal baru sampai seluruh anggota menemukan waktu luang.",
+      "Mempersilakan anggota yang menjalankan ibadah untuk tidak menghadiri rapat dan cukup membaca ringkasan notulennya saja.",
+      "Tetap melangsungkan rapat sesuai jadwal semula karena mayoritas anggota tim menyatakan hadir agar target tidak mundur.",
+      "Mengusulkan penyesuaian jam rapat agar seluruh anggota tim dapat hadir nyaman tanpa mengganggu waktu ibadah."
     ],
     "answer": 3,
     "scores": [
@@ -426,10 +425,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Sosial Kultural — Perekat Bangsa (Level 2)",
     "question": "Anda ditugaskan mendampingi implementasi aplikasi ke sebuah daerah yang memiliki kebiasaan komunikasi yang lebih santai dan mengutamakan keakraban adat sebelum masuk ke pembahasan teknis. Sementara Anda terbiasa bekerja cepat dan langsung ke inti masalah. Sikap Anda adalah...",
     "options": [
-      "Mengeluh kepada panitia daerah agar menghilangkan sambutan adat yang dinilai membuang waktu.",
-      "Menyesuaikan diri dengan sopan santun dan kearifan lokal setempat untuk membangun kepercayaan terlebih dahulu, lalu mengarahkan diskusi ke target teknis secara hangat dan profesional.",
-      "Menyerahkan seluruh presentasi kepada staf daerah saja.",
-      "Langsung memaparkan agenda teknis secara kaku agar waktu dinas lebih efisien."
+      "Meminta panitia daerah menyingkat atau menghapus sesi sambutan adat karena dinilai menyita durasi efektif agenda teknis.",
+      "Menyesuaikan diri dengan kearifan lokal untuk membangun kepercayaan, lalu mengarahkan diskusi ke target teknis secara hangat.",
+      "Menyerahkan seluruh pemaparan implementasi aplikasi kepada staf daerah saja agar selaras dengan gaya komunikasi lokal.",
+      "Langsung memaparkan agenda teknis secara kaku sesuai susunan waktu demi efisiensi perjalanan dinas selama di daerah."
     ],
     "answer": 1,
     "scores": [
@@ -446,10 +445,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Sosial Kultural — Perekat Bangsa (Level 2)",
     "question": "Dua rekan kerja di ruangan Anda terlibat perdebatan panas soal perbedaan pilihan politik menjelang pemilu hingga suasana kerja menjadi tegang dan mengganggu pelayanan. Tindakan Anda sebagai ASN adalah...",
     "options": [
-      "Ikut berpendapat membela pihak yang argumennya lebih sesuai dengan pandangan Anda.",
-      "Pindah ke ruangan lain dan membiarkan perdebatan semakin memanas.",
-      "Menengahi secara tenang dan netral, mengingatkan tentang asas netralitas ASN serta pentingnya menjaga kenyamanan ruang kerja bersama, lalu mengalihkan fokus kembali ke pekerjaan.",
-      "Merekam perdebatan mereka untuk dibagikan ke grup lain."
+      "Ikut menyampaikan pendapat guna mendukung rekan yang argumen politiknya dinilai lebih logis dan sesuai pandangan Anda.",
+      "Memilih pindah sementara ke ruang kerja lain dan membiarkan perdebatan mereda sendiri agar Anda tidak ikut terseret.",
+      "Menengahi secara tenang dan netral, mengingatkan asas netralitas ASN, lalu mengajak fokus kembali ke pekerjaan.",
+      "Merekam perdebatan keduanya memakai ponsel untuk dibagikan ke grup lain sebagai bukti suasana kerja."
     ],
     "answer": 2,
     "scores": [
@@ -466,10 +465,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Sosial Kultural — Perekat Bangsa (Level 2)",
     "question": "Saat melaksanakan proyek integrasi data, muncul ketegangan karena beberapa pegawai senior merasa pendapat pegawai muda kurang menghargai pengalaman mereka, sementara pegawai muda merasa cara kerja senior terlalu lambat. Sebagai bagian dari tim, sikap Anda adalah...",
     "options": [
-      "Mendorong dialog kolaboratif yang mengapresiasi pengalaman kelembagaan pegawai senior sekaligus memadukannya dengan keterampilan teknologi pegawai muda demi tujuan bersama.",
-      "Meminta pimpinan memisahkan tim senior dan tim muda di proyek berbeda.",
-      "Membela pegawai muda karena pemahaman teknologi mereka memang lebih mutakhir.",
-      "Membela pegawai senior demi menjaga kesopanan di kantor."
+      "Mendorong dialog kolaboratif yang memadukan pengalaman kelembagaan pegawai senior dan kecakapan teknologi pegawai muda.",
+      "Mengusulkan pimpinan memisahkan pegawai senior dan pegawai muda ke dalam dua tim proyek berbeda.",
+      "Membela sudut pandang pegawai muda dalam diskusi proyek karena penguasaan teknologi terbaru mereka dinilai jauh lebih relevan.",
+      "Membela cara kerja pegawai senior di forum tim demi menjaga tata krama serta menghindari gesekan dengan senioritas."
     ],
     "answer": 0,
     "scores": [
@@ -486,10 +485,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Integritas (Umum Birokrasi · Level 2–3)",
     "question": "Saat menyusun laporan pertanggungjawaban perjalanan dinas tim, bendahara kegiatan menyarankan agar kuitansi hotel sedikit dinaikkan sesuai batas maksimal SBM agar sisa dananya bisa dipakai untuk 'uang kas kebersamaan tim'. Sikap Anda adalah...",
     "options": [
-      "Meminta nama Anda tidak dicantumkan dalam daftar penerimaan kas kebersamaan namun tetap membiarkan kuitansi dinaikkan.",
-      "Menolak secara tegas namun santun, menjelaskan bahwa pertanggungjawaban anggaran wajib sesuai biaya riil (at cost) dan mendorong agar seluruh kuitansi dilaporkan jujur sesuai ketentuan.",
-      "Mengikuti keputusan mayoritas anggota tim agar tidak dianggap sok suci.",
-      "Menyetujuinya karena tidak melebihi pagu SBM dan digunakan untuk kepentingan bersama tim, bukan pribadi."
+      "Meminta nama Anda dicoret dari penerima dana kas kebersamaan, tetapi tetap membiarkan kuitansi hotel disesuaikan pagu.",
+      "Menolak secara santun, menjelaskan laporan wajib sesuai biaya riil (at cost), dan mendorong pencatatan yang jujur.",
+      "Mengikuti kesepakatan mayoritas anggota tim dalam menyusun laporan agar tidak dicap kaku oleh rekan kerja lainnya.",
+      "Menyetujui usulan bendahara karena nominalnya masih di bawah batas SBM dan dipakai untuk kepentingan bersama tim."
     ],
     "answer": 1,
     "scores": [
@@ -506,10 +505,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Integritas (Konflik Kepentingan · Level 2–3)",
     "question": "Anda ditunjuk menjadi anggota panitia seleksi pengadaan jasa konsultansi di instansi Anda. Setelah dokumen penawaran dibuka, Anda menyadari salah satu perusahaan peserta dimiliki oleh kakak kandung Anda. Langkah paling tepat adalah...",
     "options": [
-      "Tetap menjadi panitia namun berjanji dalam hati akan menilai secara objektif.",
-      "Meminta kakak Anda mundur diam-diam tanpa melapor ke pimpinan.",
-      "Memberikan nilai lebih rendah kepada perusahaan kakak Anda agar tidak dicurigai.",
-      "Segera menyatakan adanya potensi konflik kepentingan secara tertulis kepada pimpinan/ketua panitia dan mengajukan pengunduran diri dari tim seleksi paket tersebut."
+      "Tetap bertahan di panitia seleksi sambil berkomitmen menjaga objektivitas penilaian di dalam hati.",
+      "Menghubungi kakak Anda secara pribadi agar perusahaannya mengundurkan diri diam-diam tanpa perlu melapor ke pimpinan.",
+      "Memberikan skor penilaian yang sengaja lebih rendah kepada perusahaan kakak Anda agar tidak memunculkan kecurigaan tim.",
+      "Melaporkan potensi konflik kepentingan secara tertulis ke pimpinan dan mengajukan mundur dari panitia paket itu."
     ],
     "answer": 3,
     "scores": [
@@ -526,10 +525,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Kerja Sama (Lintas Instansi · Level 2–3)",
     "question": "Instansi Anda dan Dinas Kependudukan setempat harus menjalankan program layanan terpadu, namun koordinasi sering macet karena masing-masing pihak merasa jadwal rapat dan format pelaporan pihak lain menyulitkan. Langkah terbaik Anda sebagai perwakilan tim adalah...",
     "options": [
-      "Mengusulkan penyusunan kesepakatan kerja bersama (SLA & format standar minimal) yang mempertimbangkan keterbatasan kedua instansi serta menetapkan titik kontak (PIC) tetap.",
-      "Menunda program sampai ada instruksi dari pemerintah pusat.",
-      "Menjalankan bagian instansi Anda sendiri tanpa menunggu kesiapan dinas mitra.",
-      "Meminta pimpinan instansi Anda bersurat resmi menegur dinas mitra agar mengikuti format instansi Anda."
+      "Mengusulkan kesepakatan kerja bersama berisi SLA, format standar minimal, dan penetapan PIC tetap kedua instansi.",
+      "Menunda seluruh tahapan program layanan terpadu hingga turun surat petunjuk teknis baru dari pemerintah pusat nanti.",
+      "Tetap menjalankan layanan khusus bagian instansi Anda sendiri tanpa menunggu kesiapan koordinasi dari dinas mitra.",
+      "Mengusulkan pimpinan bersurat resmi menegur dinas mitra agar menyesuaikan seluruh pelaporan dengan format instansi Anda."
     ],
     "answer": 0,
     "scores": [
@@ -546,10 +545,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Kerja Sama (Konflik Anggota Tim · Level 2)",
     "question": "Dua rekan dalam tim kerja Anda terlibat kesalahpahaman soal pembagian tugas hingga keduanya enggan saling berkomunikasi langsung, padahal pekerjaan mereka saling bergantung. Sebagai rekan satu tim, tindakan Anda adalah...",
     "options": [
-      "Menjadi perantara pesan di antara keduanya selamanya agar tidak perlu bertemu.",
-      "Memihak rekan yang menurut Anda paling banyak bekerja.",
-      "Memfasilitasi obrolan santai dan netral antara keduanya untuk meluruskan pembagian tugas secara tertulis agar alur komunikasi tim kembali sehat.",
-      "Membiarkan mereka menyelesaikan urusannya sendiri karena sudah dewasa."
+      "Bersedia terus menjadi perantara penyampai pesan di antara keduanya agar mereka tidak perlu berkomunikasi langsung.",
+      "Menyatakan dukungan kepada rekan yang porsi pekerjaannya menurut Anda jauh lebih berat agar konflik segera berhenti.",
+      "Memfasilitasi obrolan santai dan netral untuk meluruskan pembagian tugas tertulis agar komunikasi tim pulih.",
+      "Membiarkan keduanya menyelesaikan masalah sendiri karena komunikasi pribadi bukan urusan Anda."
     ],
     "answer": 2,
     "scores": [
@@ -566,10 +565,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Komunikasi (Persuasif Lintas Unit · Level 2–3)",
     "question": "Anda diminta memaparkan usulan perubahan alur kerja digital kepada rapat pejabat lintas bidang yang sebagian besar masih skeptis karena takut pekerjaan mereka bertambah rumit. Strategi komunikasi paling efektif adalah...",
     "options": [
-      "Menyampaikan presentasi secepat mungkin agar sesi tanya jawab singkat.",
-      "Membuka paparan dengan menampilkan manfaat konkret yang mengurangi beban kerja mereka, mendengarkan kekhawatiran tiap bidang, lalu menunjukkan simulasi singkat bahwa alur baru jauh lebih cepat.",
-      "Menekankan bahwa kebijakan ini bersifat wajib dari pusat sehingga semua pihak harus patuh tanpa banyak tanya.",
-      "Membagikan dokumen regulasi setebal 80 halaman sebelum rapat agar mereka membaca sendiri."
+      "Menyampaikan materi paparan secepat mungkin agar durasi sesi tanya jawab tidak berkembang menjadi perdebatan panjang.",
+      "Menampilkan manfaat pengurangan beban kerja, mendengarkan kekhawatiran tiap bidang, lalu memperagakan simulasi singkat.",
+      "Menekankan bahwa kebijakan digitalisasi merupakan mandat wajib pusat sehingga seluruh unit harus mematuhinya tanpa keberatan.",
+      "Membagikan naskah regulasi setebal delapan puluh halaman sebelum rapat agar tiap pejabat mempelajari detailnya sendiri."
     ],
     "answer": 1,
     "scores": [
@@ -586,10 +585,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Komunikasi (Klarifikasi Instruksi Ambigu · Level 2)",
     "question": "Atasan memberikan instruksi lisan yang cukup singkat melalui pesan instan menjelang sore untuk menyiapkan bahan paparan rapat besok pagi, namun ruang lingkup data yang diminta masih kurang jelas. Tindakan komunikasi terbaik adalah...",
     "options": [
-      "Menunggu sampai besok pagi saat bertemu langsung baru menanyakan kejelasannya.",
-      "Segera menghubungi atasan secara sopan dan ringkas untuk mengonfirmasi ruang lingkup, poin kunci yang diharapkan, serta menawarkan draf kerangka awal agar sesuai ekspektasi.",
-      "Langsung menebak saja maksud atasan dan mengerjakannya agar tidak terlihat banyak bertanya.",
-      "Membuat semua data yang ada di kantor menjadi 60 slide supaya pasti ada yang sesuai."
+      "Menunggu hingga esok pagi saat bertemu langsung di kantor sebelum menanyakan kembali rincian ruang lingkup data.",
+      "Segera mengonfirmasi singkat ruang lingkup dan poin kunci ke atasan sambil menawarkan draf kerangka awal paparan.",
+      "Langsung menafsirkan sendiri maksud instruksi atasan dan mengerjakannya agar tidak terkesan terlalu sering bertanya.",
+      "Mengumpulkan seluruh data unit kerja menjadi enam puluh slide presentasi supaya materi yang dicari atasan pasti tersedia."
     ],
     "answer": 1,
     "scores": [
@@ -606,10 +605,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Orientasi pada Hasil (Standar Mutu · Level 2–3)",
     "question": "Sebuah laporan kinerja triwulanan tim Anda sudah selesai 2 hari sebelum batas waktu, tetapi Anda menemukan beberapa inkonsistensi kecil pada angka lampiran yang kemungkinan besar tidak akan langsung disadari pembaca. Sikap Anda adalah...",
     "options": [
-      "Menunda pengiriman hingga melewati tenggat waktu demi merombak total desain sampul laporan.",
-      "Langsung mengirimkannya sekarang agar tim mendapat pujian selesai paling cepat.",
-      "Membiarkan angka lampiran apa adanya karena ringkasan eksekutifnya sudah benar.",
-      "Memanfaatkan sisa waktu 2 hari untuk memverifikasi dan memperbaiki inkonsistensi angka bersama penyusun data sehingga laporan terkirim tepat waktu dengan akurasi 100%."
+      "Menunda pengiriman laporan melewati tenggat waktu yang ditetapkan demi merombak total tampilan tata letak dan sampul.",
+      "Segera mengirim laporan tersebut hari ini juga agar kinerja tim dinilai paling cepat dan responsif oleh pimpinan.",
+      "Membiarkan angka lampiran tetap seperti semula karena ringkasan eksekutif utama sudah sesuai dan jarang diperiksa detail.",
+      "Memanfaatkan sisa dua hari untuk memverifikasi dan memperbaiki angka lampiran agar laporan akurat tepat waktu."
     ],
     "answer": 3,
     "scores": [
@@ -626,10 +625,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Orientasi pada Hasil (Efisiensi Sumber Daya · Level 2–3)",
     "question": "Anggaran operasional unit Anda tahun ini mengalami efisiensi 25% dari kebijakan pusat, sementara target capaian layanan publik tidak dikurangi. Pendekatan terbaik Anda bersama tim adalah...",
     "options": [
-      "Mengevaluasi ulang pos kegiatan, memangkas pengeluaran non-esensial (misal beralih ke rapat daring/digitalisasi dokumen), dan memfokuskan sumber daya pada kegiatan berdampak tertinggi agar target tetap tercapai.",
-      "Mengeluhkan kebijakan efisiensi anggaran tersebut kepada masyarakat pengguna layanan.",
-      "Mengajukan penurunan target kinerja sebesar 25% agar sebanding dengan anggaran.",
-      "Tetap menjalankan pola belanja lama sampai anggaran habis di bulan September."
+      "Mengevaluasi pos kegiatan, memangkas belanja non-esensial lewat rapat daring/digitalisasi, dan fokus pada program berdampak.",
+      "Menyampaikan keluhan terkait pemangkasan anggaran operasional tersebut secara terbuka kepada masyarakat pengguna layanan.",
+      "Mengusulkan pengurangan target kinerja layanan publik sebesar 25 persen agar sebanding dengan besaran anggaran tersisa.",
+      "Tetap menjalankan pola belanja rutin seperti tahun sebelumnya meskipun anggaran berisiko habis sebelum akhir tahun."
     ],
     "answer": 0,
     "scores": [
@@ -646,10 +645,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Pelayanan Publik (Disabilitas & Aksesibilitas · Level 2)",
     "question": "Seorang penyandang disabilitas tuli datang ke meja layanan untuk mengurus administrasi yang biasanya memerlukan wawancara lisan singkat. Petugas loket di sebelah Anda tampak bingung dan hampir memintanya pulang membawa pendamping. Tindakan Anda adalah...",
     "options": [
-      "Membiarkan petugas loket menanganinya sesuai cara biasa.",
-      "Berbicara lebih keras agar ia dapat membaca gerak bibir dengan jelas.",
-      "Memintanya mengirim email saja dari rumah agar lebih mudah bagi petugas.",
-      "Segera membantu melayani secara ramah dengan media komunikasi alternatif yang nyaman baginya (tulisan/aplikasi teks di tablet/layar) hingga urusannya selesai tuntas, lalu mengusulkan SOP panduan layanan ramah disabilitas di unit."
+      "Membiarkan petugas loket menangani pemohon tersebut dengan prosedur wawancara biasa agar tidak mencampuri tugasnya.",
+      "Berbicara dengan intonasi suara yang lebih keras di depan loket agar pemohon dapat membaca gerak bibir dengan jelas.",
+      "Menyarankan pemohon mengajukan kelengkapan berkas melalui surat elektronik dari rumah agar lebih mudah bagi petugas.",
+      "Segera membantu secara ramah memakai media tulisan/layar hingga tuntas, lalu mengusulkan SOP layanan ramah disabilitas."
     ],
     "answer": 3,
     "scores": [
@@ -666,10 +665,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Pelayanan Publik (Transparansi & Penanganan Keluhan · Level 2–3)",
     "question": "Masyarakat menyampaikan keluhan melalui kanal SP4N-LAPOR! mengenai lamanya proses verifikasi layanan di unit Anda yang melewati janji waktu (SLA) 3 hari kerja. Langkah tindak lanjut terbaik adalah...",
     "options": [
-      "Segera menelusuri penyebab keterlambatan, menuntaskan permohonan warga tersebut, memberikan jawaban transparan disertai estimasi pasti di kanal resmi, dan mengevaluasi titik macet internal agar SLA terjaga.",
-      "Mengabaikan keluhan tersebut karena masih banyak antrean lain yang menumpuk.",
-      "Menghubungi pelapor secara pribadi dan memintanya mencabut laporan dari SP4N-LAPOR!.",
-      "Menutup laporan di sistem dengan jawaban normatif 'sedang diproses' agar indeks kecepatan respon terlihat bagus."
+      "Menelusuri penyebab keterlambatan, menuntaskan berkas warga, menjawab transparan di kanal resmi, dan mengevaluasi antrean.",
+      "Mengabaikan sementara aduan daring tersebut karena petugas loket masih fokus menyelesaikan tumpukan berkas antrean harian.",
+      "Menghubungi pelapor secara pribadi dan memintanya mencabut aduan SP4N-LAPOR! agar citra pelayanan unit tetap terjaga.",
+      "Langsung menutup tiket aduan dengan balasan normatif 'sedang diproses' supaya indeks kecepatan respons unit terlihat tinggi."
     ],
     "answer": 0,
     "scores": [
@@ -686,10 +685,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Pengembangan Diri & Orang Lain (Knowledge Sharing · Level 2–3)",
     "question": "Anda baru saja mengikuti pelatihan nasional selama 5 hari tentang manajemen risiko dan tata kelola SPBE dengan biaya instansi. Setelah kembali ke kantor, langkah paling bernilai tambah yang Anda lakukan adalah...",
     "options": [
-      "Menyusun ringkasan materi praktis, mengusulkan sesi berbagi ilmu (sharing session) singkat bagi rekan satu unit, dan menerapkan poin-poin relevan pada pekerjaan tim.",
-      "Menyimpan modul pelatihan dengan rapi untuk persiapan ujian kenaikan pangkat Anda sendiri.",
-      "Menyerahkan fotokopi sertifikat ke bagian kepegawaian lalu kembali bekerja dengan cara lama.",
-      "Hanya membagikan materi kepada rekan yang secara khusus meminta."
+      "Merangkum materi praktis, mengusulkan sharing session singkat ke rekan unit, dan menerapkannya pada kerja tim.",
+      "Menyimpan seluruh modul pelatihan secara rapi sebagai bahan belajar pribadi untuk menghadapi ujian kenaikan pangkat.",
+      "Menyerahkan salinan sertifikat ke bagian kepegawaian demi kelengkapan administrasi lalu tetap bekerja dengan metode lama.",
+      "Menyimpan modul di folder pribadi dan hanya membagikannya jika ada rekan yang meminta langsung."
     ],
     "answer": 0,
     "scores": [
@@ -706,10 +705,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Pengembangan Diri & Orang Lain (Umpan Balik Konstruktif · Level 2)",
     "question": "Anda diminta meninjau draf dokumen analisis rekan junior Anda dan menemukan strukturnya masih berantakan serta banyak data belum bersumber jelas. Cara terbaik memberikan masukan adalah...",
     "options": [
-      "Mengapresiasi bagian yang sudah baik terlebih dahulu, menunjukkan secara spesifik bagian yang perlu diperbaiki beserta contoh/alasannya, lalu memberi kesempatan ia merevisi dengan pendampingan.",
-      "Langsung menulis ulang seluruh dokumen tersebut sendiri agar cepat beres tanpa perlu memberi tahu kesalahannya.",
-      "Membahas kekurangan dokumennya di grup tim agar yang lain tidak mengulangi kesalahan serupa.",
-      "Mengembalikan dokumen dengan catatan singkat 'kurang rapi, tolong perbaiki semua' tanpa penjelasan detail."
+      "Mengapresiasi bagian yang sudah baik, menunjukkan perbaikan spesifik beserta contohnya, lalu mendampinginya merevisi.",
+      "Langsung menuliskan ulang seluruh dokumen analisis tersebut seorang diri agar hasil cepat selesai sebelum batas waktu.",
+      "Membahas kekurangan dokumen rekan junior itu di grup tim agar pegawai lain tidak mengulangi hal sama.",
+      "Mengembalikan dokumen dengan catatan singkat 'masih kurang rapi, mohon diperbaiki semua' tanpa penjelasan bagian keliru."
     ],
     "answer": 0,
     "scores": [
@@ -726,10 +725,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Mengelola Perubahan (Inisiatif Perbaikan · Level 2–3)",
     "question": "Di unit Anda, proses persetujuan izin peminjaman ruang rapat dan aset masih memakai buku tulis manual sehingga sering terjadi jadwal bentrok. Meskipun bukan bagian dari KPI utama Anda, tindakan yang mencerminkan Mengelola Perubahan adalah...",
     "options": [
-      "Membuat aplikasi sendiri lalu mewajibkan semua orang memakainya tanpa koordinasi dengan pengelola aset.",
-      "Membiarkannya karena bagian rumah tangga yang bertanggung jawab mengelola ruang rapat.",
-      "Menyarankan agar pegawai datang lebih pagi supaya bisa menulis duluan di buku manual.",
-      "Mengusulkan solusi sederhana (misalnya formulir & kalender peminjaman digital terpadu), berdiskusi dengan pengelola aset agar sesuai kebutuhan mereka, dan membantu uji coba awalnya."
+      "Langsung membangun aplikasi peminjaman ruang sendiri lalu mewajibkan seluruh pegawai memakainya tanpa berdiskusi dengan pengelola aset.",
+      "Membiarkan pencatatan manual terus berjalan karena pengelolaan ruang rapat sepenuhnya merupakan kewenangan bagian rumah tangga.",
+      "Menyarankan para pegawai datang lebih pagi ke kantor agar bisa lebih dahulu mencatat jadwal di buku peminjaman ruang.",
+      "Mengusulkan kalender peminjaman digital sederhana, berdiskusi dengan pengelola aset, dan membantu uji coba awalnya."
     ],
     "answer": 3,
     "scores": [
@@ -746,10 +745,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Mengelola Perubahan (Restrukturisasi Organisasi · Level 2–3)",
     "question": "Instansi Anda melakukan penyederhanaan birokrasi sehingga beberapa tugas dan tim kerja digabung dengan pola kerja fleksibel (agile squad). Sebagian rekan Anda cemas kehilangan zona nyaman dan menyebarkan pesimisme. Sikap Anda adalah...",
     "options": [
-      "Bekerja seminimal mungkin sampai kebijakan baru terbukti berhasil.",
-      "Meminta mutasi ke instansi lain yang strukturnya belum berubah.",
-      "Mempelajari tujuan dan alur kerja baru secara objektif, bersikap optimistis, membantu menjelaskan manfaat pola kerja baru kepada rekan, serta aktif beradaptasi di squad yang ditugaskan.",
-      "Ikut mengeluhkan perubahan tersebut agar terlihat solid bersama rekan kerja."
+      "Menjalankan tugas sebatas standar minimal saja hingga pola kerja agile squad tersebut benar-benar terbukti efektif diterapkan.",
+      "Mengajukan permohonan mutasi ke unit atau instansi lain yang struktur organisasinya masih stabil dan belum berubah.",
+      "Mempelajari alur kerja baru secara objektif, bersikap optimistis, menjelaskan manfaatnya, dan aktif beradaptasi.",
+      "Ikut menyuarakan keluhan terhadap penyederhanaan birokrasi tersebut agar tetap terlihat kompak bersama rekan kerja."
     ],
     "answer": 2,
     "scores": [
@@ -766,10 +765,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Pengambilan Keputusan (Situasi Darurat & Risiko · Level 2–3)",
     "question": "Saat melaksanakan kegiatan sosialisasi resmi yang dihadiri 200 peserta daring, koneksi internet utama kantor mendadak putus total 10 menit sebelum acara dibuka dan narasumber utama sudah siap di ruangan. Keputusan cepat yang paling tepat adalah...",
     "options": [
-      "Segera mengaktifkan jalur cadangan (modem seluler/tethering berkecepatan stabil) untuk perangkat utama siaran, berkoordinasi dengan panitia membatasi perangkat lain yang tak perlu, sambil tim jaringan menelusuri gangguan utama.",
-      "Menunggu teknisi ISP datang ke kantor meski peserta menunggu hingga 1 jam tanpa kepastian.",
-      "Menyalahkan penyedia layanan internet di hadapan seluruh peserta.",
-      "Membatalkan acara secara mendadak karena jaringan utama mati."
+      "Mengaktifkan internet cadangan bagi perangkat siaran utama, membatasi perangkat lain, sambil tim jaringan menelusuri gangguan.",
+      "Menunggu kedatangan teknisi penyedia internet ke kantor meskipun ratusan peserta harus menunggu lama tanpa kepastian.",
+      "Menyampaikan keluhan dan menyalahkan penyedia layanan internet di hadapan peserta daring sebagai alasan keterlambatan.",
+      "Membatalkan acara sosialisasi secara sepihak di menit terakhir karena jaringan utama kantor mengalami putus total."
     ],
     "answer": 0,
     "scores": [
@@ -786,10 +785,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Pengambilan Keputusan (Etika vs Tekanan Atasan · Level 2–3)",
     "question": "Atasan langsung meminta Anda mempercepat penandatanganan dokumen kelayakan teknis sebuah proyek yang belum selesai diuji karena pimpinan puncak ingin segera mengumumkannya dalam konferensi pers besok. Keputusan terbaik Anda adalah...",
     "options": [
-      "Berpura-pura sakit dan tidak masuk kerja pada hari tersebut.",
-      "Menyampaikan secara sopan dan berbasis data mengenai risiko teknis/hukum jika disahkan sebelum uji selesai, serta mengusulkan opsi aman (misalnya meluncurkan versi pratinjau/soft-launch sambil merampungkan pengujian kunci malam ini).",
-      "Menolak dengan keras dan membentak atasan bahwa hal itu melanggar aturan.",
-      "Langsung menandatangani demi loyalitas kepada atasan."
+      "Mengajukan izin sakit mendadak agar tidak masuk kerja dan terhindar dari permintaan penandatanganan dokumen tersebut.",
+      "Menjelaskan risiko teknis dan hukum secara sopan berbasis data, lalu mengusulkan opsi aman soft-launch sambil merampungkan uji.",
+      "Menolak permintaan tersebut dengan nada tinggi serta membentak atasan karena dinilai memaksakan pelanggaran prosedur.",
+      "Langsung menandatangani dokumen kelayakan teknis tersebut sebagai bentuk loyalitas mendukung agenda konferensi pers."
     ],
     "answer": 1,
     "scores": [
@@ -806,10 +805,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Sosial Kultural — Perekat Bangsa (Pencegahan Intoleransi · Level 2–3)",
     "question": "Anda mengetahui seorang rekan kerja mulai sering membagikan materi bernuansa intoleransi dan ujaran kebencian terhadap kelompok agama/suku tertentu di grup obrolan nonformal pegawai. Tindakan paling tepat sebagai ASN Perekat Bangsa adalah...",
     "options": [
-      "Mengingatkannya secara santun dan tegas mengenai nilai Pancasila, Bhinneka Tunggal Ika, serta kode etik ASN; jika berlanjut dan mengarah pada paham anti-Pancasila/radikalisme, melaporkannya melalui jalur pembinaan kepegawaian resmi.",
-      "Membiarkannya karena grup tersebut adalah grup nonformal di luar jam kerja.",
-      "Meneruskan pesan tersebut ke grup lain untuk menanyakan pendapat teman.",
-      "Membalas dengan makian di grup agar ia langsung keluar dari grup."
+      "Mengingatkannya santun dan tegas soal nilai Pancasila dan kode etik ASN; jika berlanjut, laporkan lewat jalur pembinaan.",
+      "Tidak menanggapi unggahan tersebut karena obrolan berlangsung di grup nonformal di luar jam kerja.",
+      "Meneruskan pesan bernuansa intoleransi tersebut ke grup pegawai lain untuk menanyakan pendapat apakah kontennya melanggar aturan.",
+      "Langsung menegurnya dengan kata-kata keras di hadapan anggota grup supaya ia merasa jera dan segera keluar dari grup."
     ],
     "answer": 0,
     "scores": [
@@ -826,10 +825,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Sosial Kultural — Perekat Bangsa (Keadilan Sosial Layanan · Level 2)",
     "question": "Saat bertugas di daerah terpencil untuk sosialisasi layanan digital, Anda melihat sebagian warga belum memiliki ponsel pintar dan merasa khawatir tidak lagi bisa mengakses layanan pemerintah. Sikap Anda yang mencerminkan kepekaan sosial adalah...",
     "options": [
-      "Menjanjikan pembagian ponsel gratis dari kantor padahal tidak ada anggarannya.",
-      "Mengabaikan keluhan mereka karena target Anda hanya menyelesaikan paparan aplikasi.",
-      "Mendengarkan kekhawatiran warga dengan empati, menjelaskan bahwa jalur layanan pendampingan/loket tetap tersedia bagi yang belum memiliki perangkat, dan membawa masukan kondisi lapangan tersebut sebagai laporan perbaikan layanan ke instansi.",
-      "Menyampaikan bahwa di era modern semua warga wajib membeli ponsel pintar sendiri."
+      "Menjanjikan bantuan pembagian ponsel pintar gratis dari kantor agar warga tetap antusias mengikuti sosialisasi.",
+      "Melanjutkan materi paparan aplikasi tanpa menanggapi keluhan karena target dinas Anda hanya sosialisasi teknis.",
+      "Mendengarkan dengan empati, menjelaskan loket pendampingan tetap melayani warga, dan melaporkan kondisi lapangan ke instansi.",
+      "Menyampaikan bahwa di era pelayanan modern setiap warga perlu mengupayakan kepemilikan ponsel pintar secara mandiri."
     ],
     "answer": 2,
     "scores": [
@@ -846,10 +845,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Sosial Kultural — Perekat Bangsa (Netralitas di Tahun Politik · Level 2–3)",
     "question": "Seorang kerabat yang mencalonkan diri dalam pemilihan kepala daerah mengajak Anda berfoto bersama mengenakan atribut kampanye dan meminta Anda membagikan poster kampanyenya di status WhatsApp pribadi Anda. Sikap ASN yang benar adalah...",
     "options": [
-      "Tetap berfoto dengan atribut kampanye asalkan tidak mengenakan seragam dinas ASN.",
-      "Menolak secara santun dan kekeluargaan sambil menjelaskan bahwa berdasarkan UU ASN, pegawai negeri wajib menjaga netralitas dan dilarang terlibat kampanye termasuk di media sosial pribadi.",
-      "Menyuruh pasangan Anda mengunggah foto Anda bersama atribut kampanye tersebut.",
-      "Membagikannya hanya ke daftar kontak keluarga saja dengan pengaturan privasi."
+      "Tetap bersedia berfoto mengenakan atribut kampanye kerabat asalkan dilakukan di luar jam kantor tanpa seragam ASN.",
+      "Menolak secara santun dan kekeluargaan sambil menjelaskan larangan berkampanye bagi ASN sesuai UU, termasuk di medsos.",
+      "Meminta pasangan Anda saja yang mengunggah foto Anda bersama atribut kampanye tersebut agar tidak tercatat memakai akun Anda.",
+      "Membagikan poster kampanye di status WhatsApp dengan pengaturan privasi terbatas khusus bagi daftar kontak keluarga dekat."
     ],
     "answer": 1,
     "scores": [
@@ -866,10 +865,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Sosial Kultural — Perekat Bangsa (Menghargai Bahasa & Budaya · Level 2)",
     "question": "Dalam rapat koordinasi nasional yang diikuti perwakilan dari berbagai provinsi, beberapa peserta dari satu daerah sesekali berbicara menggunakan bahasa daerah mereka sendiri saat berdiskusi sehingga peserta dari provinsi lain merasa tersisih dan bingung. Langkah bijak Anda adalah...",
     "options": [
-      "Diam saja dan meninggalkan rapat lebih awal.",
-      "Membalas menggunakan bahasa daerah Anda sendiri bersama rekan sedaerah.",
-      "Menegur mereka dengan nada keras bahwa berbicara bahasa daerah di kantor itu tidak sopan.",
-      "Mengusulkan secara ramah dan hangat agar seluruh peserta menggunakan bahasa Indonesia selama forum rapat berlangsung agar semua perwakilan dapat mengikuti dan berkontribusi secara setara."
+      "Memilih diam sepanjang sesi dan meninggalkan ruang rapat lebih awal karena merasa diskusi sudah tidak berjalan inklusif.",
+      "Membalas berkomunikasi memakai bahasa daerah Anda sendiri bersama rekan sedaerah agar peserta lain merasakan hal serupa.",
+      "Menegur mereka secara langsung dengan nada keras bahwa memakai bahasa daerah di forum kedinasan mencerminkan sikap tidak sopan.",
+      "Mengusulkan secara ramah agar seluruh peserta memakai bahasa Indonesia supaya semua perwakilan dapat berdiskusi setara."
     ],
     "answer": 3,
     "scores": [
@@ -886,10 +885,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Integritas (Pengelolaan Aset & BMN · Level 2)",
     "question": "Seorang rekan meminta meminjam laptop inventaris kantor (BMN) yang sedang tidak dipakai selama akhir pekan untuk dipakai anaknya mengerjakan tugas kuliah di rumah tanpa pencatatan resmi. Sikap Anda sebagai pengelola perangkat TI unit adalah...",
     "options": [
-      "Menolak dengan nada ketus dan melaporkannya langsung sebagai pencurian aset.",
-      "Meminjamkannya setelah menghapus semua file kantor sementara waktu.",
-      "Meminjamkannya diam-diam asalkan dikembalikan Senin pagi dalam keadaan utuh.",
-      "Menolak secara sopan sambil menjelaskan bahwa aset BMN hanya untuk kepentingan dinas dan setiap peminjaman resmi wajib tercatat sesuai prosedur instansi."
+      "Menolak permintaan tersebut dengan nada ketus sekaligus langsung melaporkannya kepada pimpinan sebagai indikasi pencurian aset.",
+      "Meminjamkan laptop tersebut selama akhir pekan setelah memindahkan sementara seluruh berkas pekerjaan dinas ke penyimpanan lain.",
+      "Meminjamkannya diam-diam dengan syarat laptop dikembalikan Senin pagi dalam kondisi utuh tanpa kerusakan.",
+      "Menolak secara sopan sambil menjelaskan aset BMN khusus kedinasan dan setiap peminjaman wajib tercatat sesuai prosedur."
     ],
     "answer": 3,
     "scores": [
@@ -906,10 +905,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Kerja Sama (Sinergi Lintas Profesi · Level 2)",
     "question": "Anda diminta membantu tim humas dan tim hukum menyiapkan portal informasi peraturan daerah. Tim hukum mengirim naskah sangat panjang, sementara tim humas ingin tampilan super ringkas. Keduanya bersikeras pada versi masing-masing. Langkah terbaik Anda adalah...",
     "options": [
-      "Mengikuti keinginan tim humas saja karena mereka yang mengurus tampilan web.",
-      "Menunda pembuatan halaman sampai kedua tim berdamai sendiri.",
-      "Mengajak keduanya berdiskusi singkat untuk memadukan solusi: menampilkan ringkasan infografis ramah publik di halaman depan (kebutuhan humas) dengan tautan unduh naskah regulasi lengkap yang akurat (kebutuhan hukum).",
-      "Mengikuti keinginan tim hukum saja karena urusan regulasi lebih berisiko."
+      "Mengikuti usulan tim humas sepenuhnya karena mereka paling memahami preferensi tampilan antarmuka bagi pembaca publik.",
+      "Menunda pengerjaan portal peraturan daerah hingga tim humas dan tim hukum mencapai kesepakatan tertulis di luar rapat.",
+      "Mengajak keduanya berdiskusi memadukan ringkasan infografis ramah publik di depan dengan tautan unduh naskah regulasi lengkap.",
+      "Mengikuti usulan tim hukum sepenuhnya karena penyampaian teks regulasi daerah memiliki risiko kesalahan tafsir lebih tinggi."
     ],
     "answer": 2,
     "scores": [
@@ -926,10 +925,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Komunikasi (Menyampaikan Risiko Secara Jelas · Level 2)",
     "question": "Setelah mengecek sistem absensi kantor, Anda menemukan kapasitas penyimpanan tinggal 5% dan akan penuh dalam 4 hari bila tidak ditambah. Cara melapor paling efektif kepada kepala subbagian Anda adalah...",
     "options": [
-      "Mengirimkan pesan singkat 'Pak, storage hampir penuh' tanpa penjelasan dampak maupun solusi.",
-      "Menunggu sampai penyimpanan benar-benar 0% baru melapor supaya jelas urgensinya.",
-      "Mengirim laporan teknis 15 halaman penuh grafik server tanpa ringkasan di awal.",
-      "Segera melapor secara ringkas dengan menyebutkan fakta (sisa 5%, perkiraan penuh 4 hari), dampaknya (absensi bisa gagal tersimpan), serta 2 opsi solusi (bersihkan arsip lama sementara + ajukan tambah kapasitas) agar cepat diputuskan."
+      "Mengirim pesan singkat bahwa kapasitas penyimpanan hampir penuh tanpa menyertakan uraian dampak maupun rekomendasi langkah.",
+      "Menunggu hingga kapasitas penyimpanan benar-benar mencapai nol persen agar urgensi penambahan ruang terlihat jelas di sistem.",
+      "Mengirimkan berkas laporan teknis lima belas halaman berisi grafik pemakaian server tanpa ringkasan eksekutif di bagian awal.",
+      "Melapor ringkas berisi fakta sisa 5% (penuh 4 hari), dampak ke absensi, serta opsi bersihkan arsip dan tambah kapasitas."
     ],
     "answer": 3,
     "scores": [
@@ -946,10 +945,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Pelayanan Publik (Kejelasan Informasi Saat Gangguan · Level 2)",
     "question": "Aplikasi layanan pengajuan berkas warga mengalami pemeliharaan darurat selama 2 jam pada jam kerja sehingga masyarakat tidak bisa login. Langkah pelayanan publik paling bertanggung jawab adalah...",
     "options": [
-      "Menjawab keluhan hanya bagi warga yang datang langsung ke kantor.",
-      "Mematikan server tanpa pengumuman supaya warga mengira koneksi internet mereka yang bermasalah.",
-      "Segera memasang pengumuman resmi yang jelas di halaman depan aplikasi dan kanal medsos instansi berisi penyebab singkat, estimasi waktu selesai, serta kontak bantuan alternatif, lalu memperbarui info begitu layanan normal.",
-      "Membiarkan layar error begitu saja sampai perbaikan selesai agar tidak membuat heboh."
+      "Hanya memberikan penjelasan mengenai pemeliharaan sistem bagi pemohon yang datang langsung ke kantor layanan.",
+      "Mematikan server aplikasi tanpa pengumuman resmi supaya masyarakat mengira gangguan berasal dari koneksi internet masing-masing.",
+      "Memasang pengumuman resmi berisi penyebab singkat, estimasi selesai, dan kontak alternatif, lalu memperbaruinya saat normal.",
+      "Membiarkan halaman error tampil di layar hingga pemeliharaan selesai agar pemberitahuan tidak memicu kepanikan masyarakat."
     ],
     "answer": 2,
     "scores": [
@@ -966,10 +965,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Pengambilan Keputusan (Prioritas Permintaan Mendadak · Level 2)",
     "question": "Pada jam kerja yang sama, Anda menerima 3 permintaan sekaligus: (1) portal layanan publik down tidak bisa diakses warga, (2) printer ruangan staf macet, dan (3) permintaan desain spanduk acara minggu depan. Urutan prioritas keputusan yang paling tepat adalah...",
     "options": [
-      "Kerjakan desain spanduk dulu karena paling cepat selesai lalu baru cek portal.",
-      "Tangani portal layanan publik down terlebih dahulu (dampak luas & mendesak), lanjut bantu printer ruangan (operasional harian), lalu jadwalkan desain spanduk acara minggu depan — sambil mengabari estimasi waktu ke pemohon lain.",
-      "Kerjakan ketiganya bersamaan bolak-balik agar semua pihak melihat Anda sibuk.",
-      "Perbaiki printer dulu karena pemohonnya duduk paling dekat dengan meja Anda."
+      "Menyelesaikan desain spanduk terlebih dahulu karena paling cepat selesai sebelum mengecek gangguan portal.",
+      "Menangani portal layanan publik dahulu, lanjut perbaikan printer, lalu jadwalkan spanduk sambil mengabari estimasi ke pemohon.",
+      "Mengerjakan ketiga permintaan secara bergantian dalam jeda pendek supaya seluruh pemohon melihat keluhannya langsung direspons.",
+      "Memperbaiki printer ruangan staf lebih dulu karena pemohonnya duduk bersebelahan dan terus menanyakan penyelesaiannya langsung."
     ],
     "answer": 1,
     "scores": [
@@ -986,10 +985,10 @@ window.PROASN_DATA.mansoskul = [
     "subtopic": "Sosial Kultural — Perekat Bangsa (Menghargai Hari Raya & Tradisi · Level 2)",
     "question": "Menjelang hari raya keagamaan/adat besar di daerah tempat Anda bertugas, rekan-rekan yang merayakan perlu mempersiapkan rangkaian upacara adat, sementara operasional sistem pemantauan harian tetap harus dijaga. Sikap yang paling mencerminkan Perekat Bangsa adalah...",
     "options": [
-      "Menutup operasional pemantauan sistem sepenuhnya tanpa pemberitahuan.",
-      "Mengeluh karena merasa beban piket Anda bertambah saat rekan lain merayakan hari raya.",
-      "Meminta jadwal piket tetap diundi acak tanpa mempedulikan siapa yang sedang merayakan hari raya.",
-      "Berinisiatif berkoordinasi menyusun jadwal piket/dukungan yang adil dengan mengutamakan rekan yang tidak sedang merayakan untuk menjaga piket operasional, agar rekan yang merayakan dapat beribadah dengan tenang dan layanan tetap aman."
+      "Menghentikan operasional pemantauan sistem harian secara penuh selama masa hari raya tanpa menyampaikan pemberitahuan awal.",
+      "Mengeluhkan kebijakan jadwal piket di lingkungan kerja karena merasa beban pengawasan Anda bertambah saat rekan merayakan.",
+      "Mengusulkan penentuan jadwal piket dilakukan lewat undian acak demi asas kesetaraan tanpa melihat siapa yang sedang merayakan.",
+      "Berkoordinasi menyusun piket adil dengan mengutamakan rekan yang tidak merayakan agar ibadah tenang dan layanan tetap aman."
     ],
     "answer": 3,
     "scores": [
@@ -1000,5 +999,605 @@ window.PROASN_DATA.mansoskul = [
     ],
     "explanation": "Kenapa pilihan ini Skor 4:\n• Saling bergantian menjaga piket saat hari raya agama/adat lain adalah wujud nyata toleransi, solidaritas, dan gotong royong ASN di Indonesia.\n• Rekan bisa beribadah tenang, layanan masyarakat tetap terjaga, dan kelak saat hari raya Anda, rekan lain pun akan membantu dengan tulus.",
     "tip": "Perekat Bangsa dalam aksi nyata: saling bahu-membahu menjaga layanan saat rekan berbeda agama/adat sedang merayakan hari besarnya."
+  },
+  {
+    "id": "MSK-51",
+    "subtopic": "Integritas (Transparansi Pengadaan · Level 2–3)",
+    "question": "Saat menjadi anggota tim teknis evaluasi spesifikasi pengadaan komputer kantor, seorang penyedia barang yang pernah Anda kenal saat kuliah mengirim pesan pribadi menawarkan 'diskon khusus pribadi' jika spesifikasi diarahkan ke merek produknya. Langkah paling tepat adalah...",
+    "options": [
+      "Menyesuaikan sebagian spesifikasi agar produknya lebih berpeluang menang karena Anda mengenal kualitas barang tersebut cukup baik.",
+      "Memblokir nomor kontak penyedia lalu menyerahkan penyusunan spesifikasi sepenuhnya kepada rekan tanpa melapor ke ketua tim.",
+      "Menolak tegas di jalur pribadi, menyusun spesifikasi objektif tanpa merek tertentu, dan melaporkan potensi benturan ke PPK.",
+      "Tetap memenuhi ajakan bertemu santai sambil ngopi demi menjaga silaturahmi kuliah selama Anda tidak menerima imbalan uang."
+    ],
+    "scores": [
+      1,
+      2,
+      4,
+      1
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Dalam pengadaan pemerintah, spesifikasi wajib netral dan objektif sesuai kebutuhan kinerja, bukan mengarah ke merek kenalan.\n• Menolak secara tegas di jalur pribadi + melaporkan potensi benturan kepentingan menjaga integritas pribadi sekaligus melindungi tim pengadaan.",
+    "tip": "Konflik kepentingan pengadaan: Tolak tegas + Jaga objektivitas spesifikasi + Laporkan potensi benturan kepentingan ke atasan/PPK.",
+    "answer": 2
+  },
+  {
+    "id": "MSK-52",
+    "subtopic": "Integritas (Akurasi Laporan Kinerja · Level 2)",
+    "question": "Menjelang batas akhir input capaian triwulan, Anda menyadari salah satu indikator di draf laporan unit Anda tertulis 100%, padahal faktanya masih ada 1 kegiatan yang baru selesai 80%. Rekan tim menyarankan tetap menulis 100% dulu karena minggu depan pasti beres. Sikap Anda adalah...",
+    "options": [
+      "Menghapus sementara indikator yang belum rampung dari draf laporan agar capaian unit tampak bebas kendala.",
+      "Membiarkan laporan tetap dikirim sesuai draf tim tanpa mencantumkan paraf Anda supaya terhindar dari tanggung jawab administratif.",
+      "Menyetujui pencatatan angka 100 persen agar peringkat evaluasi kinerja unit tidak tertinggal dibandingkan bidang lainnya.",
+      "Mengoreksi angka sesuai fakta 80%, menambahkan catatan progres dan target pekan depan, lalu menuntaskan sisanya bersama tim."
+    ],
+    "scores": [
+      1,
+      2,
+      1,
+      4
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Memoles angka kinerja melebihi fakta melanggar integritas pelaporan akuntabilitas instansi (SAKIP).\n• Melaporkan angka jujur (80%) dilengkapi catatan progres dan rencana tuntas minggu depan justru membangun kepercayaan pimpinan.",
+    "tip": "Integritas data: Laporkan sesuai fakta lapangan + sertakan rencana penyelesaian yang jelas, jangan pernah memanipulasi angka!",
+    "answer": 3
+  },
+  {
+    "id": "MSK-53",
+    "subtopic": "Kerja Sama (Konflik Pembagian Beban · Level 2)",
+    "question": "Dalam tim persiapan pameran layanan publik, dua rekan kerja Anda mulai saling menyalahkan di grup proyek karena merasa pembagian tugas desain dan logistik tidak adil, sehingga progres persiapan terhenti. Tindakan paling konstruktif dari Anda adalah...",
+    "options": [
+      "Mengajak keduanya berdiskusi tenang, memetakan ulang daftar tugas secara terbuka, dan menyepakati pembagian seimbang.",
+      "Menegur keduanya keras-keras di grup proyek agar berhenti mengeluh dan segera melanjutkan pekerjaan.",
+      "Membela rekan yang beban pekerjaannya dinilai lebih berat agar perdebatan di grup proyek cepat berhenti.",
+      "Memilih diam dan tidak terlibat dalam perdebatan tersebut karena seluruh bagian tugas pribadi Anda telah selesai dikerjakan."
+    ],
+    "scores": [
+      4,
+      2,
+      1,
+      1
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Konflik beban kerja biasanya muncul karena daftar tugas tidak tertulis jelas siapa mengerjakan apa.\n• Mengajak diskusi tenang di luar debat grup, memetakan tugas secara objektif, dan menyepakati ulang pembagiannya langsung menyelesaikan akar masalah.",
+    "tip": "Saat rekan ribut soal pembagian tugas: Ajak ngobrol tenang + Petakan daftar tugas & bobotnya secara terbuka + Sepakati ulang bersama.",
+    "answer": 0
+  },
+  {
+    "id": "MSK-54",
+    "subtopic": "Kerja Sama (Bantu Unit Lain Saat Beban Puncak · Level 2–3)",
+    "question": "Saat pekerjaan rutin Anda di minggu ini sudah selesai lebih cepat dari jadwal, Anda melihat tim pelayanan loket di sebelah kewalahan menghadapi lonjakan antrean warga akibat satu petugas sedang cuti sakit. Langkah terbaik Anda adalah...",
+    "options": [
+      "Tetap menunggu di meja kerja sendiri hingga kepala bagian menerbitkan nota penugasan resmi untuk membantu pelayanan loket.",
+      "Menawarkan bantuan ke koordinator loket sesuai batas kewenangan, seperti cek kelengkapan berkas, seizin atasan langsung.",
+      "Langsung memakai akun komputer petugas loket yang sedang cuti tanpa izin terlebih dahulu supaya antrean warga cepat terurai.",
+      "Menyampaikan saran dari jauh agar tim loket menambah jam lembur sore supaya antrean warga tetap selesai."
+    ],
+    "scores": [
+      2,
+      4,
+      1,
+      1
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Inisiatif membantu unit lain yang kewalahan menunjukkan semangat kerja sama organisasi yang matang.\n• Tetap dilakukan dalam batas kewenangan dan sepengetahuan atasan (tanpa melanggar keamanan akun milik orang lain!).",
+    "tip": "Membantu tim lain = Skor 4 jika tetap koordinasi dengan atasan dan tidak melanggar batas kewenangan/keamanan akun.",
+    "answer": 1
+  },
+  {
+    "id": "MSK-55",
+    "subtopic": "Komunikasi (Menjelaskan Penolakan Berkas ke Warga · Level 2)",
+    "question": "Seorang warga datang marah-marah ke loket karena permohonan izinnya ditolak sistem padahal ia merasa sudah mengunggah semua dokumen. Setelah Anda cek, ternyata surat pengantarnya masih belum ditandatangani lurah. Cara berkomunikasi terbaik adalah...",
+    "options": [
+      "Menanggapi keluhannya dengan nada suara tinggi pula agar pemohon memahami bahwa petugas loket tidak pantas dimarahi begitu saja.",
+      "Menunjuk tampilan layar monitor lalu menyampaikan singkat bahwa ketentuan kelengkapan berkas dapat dibaca sendiri di laman resmi.",
+      "Mendengarkan dengan tenang dan empati, lalu menjelaskan kekurangan tanda tangan lurah serta cara termudah unggah ulang.",
+      "Memintanya pulang terlebih dahulu dan kembali esok hari setelah emosinya mereda tanpa menjelaskan bagian berkas yang masih kurang."
+    ],
+    "scores": [
+      1,
+      1,
+      4,
+      1
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Saat warga emosi, rumus de-eskalasi terbaik adalah: Dengarkan dulu → Akui ketidaknyamanannya → Jelaskan fakta dengan bahasa sederhana → Pandu solusi termudah.\n• Warga pulang dengan kejelasan langkah, bukan rasa direndahkan.",
+    "tip": "Rumus hadapi warga marah: Tenang & dengarkan → Empati → Tunjukkan kekurangan secara spesifik → Beri cara tercepat memperbaikinya.",
+    "answer": 2
+  },
+  {
+    "id": "MSK-56",
+    "subtopic": "Komunikasi (Miskomunikasi Instruksi Atasan · Level 2)",
+    "question": "Atasan mengirim pesan singkat di grup yang ambigu: 'Tolong rapikan data peserta hari ini ya.' Anda dan dua rekan memiliki penafsiran berbeda antara merapikan format Excel atau mengunggahnya ke portal pusat. Langkah komunikasi paling efektif adalah...",
+    "options": [
+      "Menunda pengerjaan data peserta sampai atasan memberikan teguran atau penjelasan tambahan mengenai maksud pesannya tersebut.",
+      "Mengerjakan kedua versi secara terpisah bersama masing-masing rekan tanpa menyamakan persepsi terlebih dahulu agar cepat.",
+      "Langsung merapikan data mengikuti tafsiran pribadi tanpa bertanya balik agar terlihat mampu mengambil inisiatif secara mandiri.",
+      "Mengonfirmasi singkat ke atasan dengan opsi jelas (cukup format Excel atau unggah portal), lalu membagikannya ke rekan tim."
+    ],
+    "scores": [
+      1,
+      2,
+      2,
+      4
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Klarifikasi cepat dengan pertanyaan tertutup (menawarkan opsi jelas) menghemat waktu atasan dan mencegah kerja dua kali.\n• Membagikan hasil konfirmasi ke rekan memastikan satu tim punya pemahaman yang seragam.",
+    "tip": "Jika instruksi kurang jelas, jangan menebak-nebak — konfirmasi singkat dengan menawarkan opsi jelas lalu selaraskan ke tim!",
+    "answer": 3
+  },
+  {
+    "id": "MSK-57",
+    "subtopic": "Orientasi pada Hasil (Standar Mutu vs Kecepatan · Level 2)",
+    "question": "Anda menyelesaikan penyusunan tabel rekap data 2 jam sebelum tenggat waktu. Saat melihat sekilas, Anda curiga ada beberapa baris rumus penjumlahan yang mungkin belum mencakup baris terbawah. Tindakan yang mencerminkan Orientasi pada Hasil adalah...",
+    "options": [
+      "Memanfaatkan sisa dua jam untuk memeriksa ulang rumus, uji silang sampel angka, memperbaiki galat, lalu mengirim tepat waktu.",
+      "Mengirimkan tabel tersebut disertai catatan kecil agar penerima memeriksa ulang rumus apabila terdapat baris belum terhitung.",
+      "Menunda pengiriman hingga melewati batas waktu yang ditetapkan demi memeriksa satu per satu setiap angka secara sangat lambat.",
+      "Langsung mengirimkan berkas rekap saat itu juga supaya atasan menilai Anda sebagai pegawai dengan penyelesaian tercepat."
+    ],
+    "scores": [
+      4,
+      1,
+      2,
+      1
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Orientasi pada hasil bukan sekadar cepat selesai, tapi cepat DAN akurat sesuai standar mutu.\n• Masih ada 2 jam sebelum tenggat — sangat cukup untuk quality check menyeluruh agar pimpinan menerima data yang bisa dipertanggungjawabkan.",
+    "tip": "Orientasi pada Hasil = Tepat waktu + Tepat mutu! Manfaatkan sisa waktu sebelum deadline untuk memeriksa ketelitian output.",
+    "answer": 0
+  },
+  {
+    "id": "MSK-58",
+    "subtopic": "Orientasi pada Hasil (Mengatasi Hambatan Ketergantungan Pihak Lain · Level 2–3)",
+    "question": "Penyusunan laporan evaluasi tahunan yang Anda pegang tertahan karena satu bidang belum menyerahkan data kinerja padahal tenggat tinggal 2 hari lagi dan pengingat lewat chat belum dibalas. Langkah proaktif terbaik adalah...",
+    "options": [
+      "Segera melaporkan kepala bidang terkait kepada inspektorat atas keterlambatan setor data sebelum menelusuri kendala mereka.",
+      "Menghubungi atau menemui PIC bidang tersebut, menawarkan bantuan format data, sambil menyiapkan bagian laporan lain paralel.",
+      "Menunggu secara pasif hingga data masuk karena keterlambatan penyerahan sepenuhnya menjadi tanggung jawab bidang penyedia data.",
+      "Mengisi sementara bagian data bidang tersebut memakai angka perkiraan capaian tahun lalu tanpa koordinasi agar laporan rampung."
+    ],
+    "scores": [
+      1,
+      4,
+      1,
+      1
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Ketika bergantung pada pihak lain, sikap proaktif adalah menjemput bola (telepon/temui langsung), cari tahu kendalanya, dan bantu permudah — bukan pasif menunggu atau mengarang angka.\n• Menyiapkan bagian laporan lain secara paralel menjaga jadwal tetap aman.",
+    "tip": "Jika input dari unit lain macet: Jemput bola secara ramah + Bantu permudah formatnya + Kerjakan bagian lain secara paralel!",
+    "answer": 1
+  },
+  {
+    "id": "MSK-59",
+    "subtopic": "Pelayanan Publik (Perlakuan Setara Tanpa Pilih Kasih · Level 2)",
+    "question": "Saat antrean loket layanan cukup panjang, seorang kenalan dekat atasan Anda datang langsung ke meja Anda meminta berkasnya didahulukan tanpa mengambil nomor antrean. Sikap paling tepat sesuai etika Pelayanan Publik adalah...",
+    "options": [
+      "Mengarahkannya menemui atasan secara langsung agar instruksi percepatan berkas turun resmi dari pimpinan unit layanan.",
+      "Memproses berkasnya diam-diam di sela antrean warga lain demi menjaga hubungan baik dan tidak menyinggung atasan Anda.",
+      "Menyambut ramah, menjelaskan antrean berlaku adil bagi semua warga, dan mengarahkannya mengambil nomor atau jalur prioritas resmi.",
+      "Memintanya keluar dari area meja layanan dengan suara lantang di depan umum agar warga melihat ketegasan petugas loket."
+    ],
+    "scores": [
+      1,
+      1,
+      4,
+      2
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Asas pelayanan publik adalah keadilan dan non-diskriminasi (setiap pemohon berhak dilayani sesuai antrean, kecuali kelompok rentan pada jalur prioritas resmi).\n• Penyampaian tetap ramah dan santun agar wibawa instansi dan hubungan interpersonal sama-sama terjaga.",
+    "tip": "Tolak jalur 'orang dalam' dengan sopan & hangat — tegaskan antrean adil untuk semua warga kecuali jalur prioritas resmi.",
+    "answer": 2
+  },
+  {
+    "id": "MSK-60",
+    "subtopic": "Pelayanan Publik (Inovasi Akses Informasi Warga · Level 2–3)",
+    "question": "Anda menyadari setiap hari puluhan warga menanyakan pertanyaan yang sama persis di loket (syarat berkas, estimasi biaya Rp0, dan alur pengurusan) sehingga antrean konsultasi selalu menumpuk. Inisiatif Pelayanan Publik terbaik adalah...",
+    "options": [
+      "Tetap menjawab pertanyaan warga secara lisan satu per satu setiap hari karena memberikan penjelasan merupakan tugas utama loket.",
+      "Mengimbau pemohon mencari sendiri informasi syarat dan alur pengurusan lewat internet sebelum datang langsung ke kantor layanan.",
+      "Mengusulkan pembatasan kuota warga yang boleh berkonsultasi setiap harinya agar petugas loket tidak mengalami kelelahan kerja.",
+      "Menyusun infografis panduan satu halaman beserta QR kode formulir untuk ruang tunggu dan kanal daring seizin atasan."
+    ],
+    "scores": [
+      2,
+      1,
+      1,
+      4
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Pertanyaan berulang adalah sinyal bahwa informasi awal belum tersampaikan secara jelas dan mudah dibaca.\n• Membuat infografis 1 halaman + QR kode formulir langsung memotong antrean, menghemat waktu warga, dan meningkatkan kepuasan layanan.",
+    "tip": "Lihat pola masalah berulang di layanan publik → ubah jadi panduan visual/FAQ sederhana agar warga makin mandiri dan antrean lancar!",
+    "answer": 3
+  },
+  {
+    "id": "MSK-61",
+    "subtopic": "Pengembangan Diri & Orang Lain (Belajar Teknologi Baru · Level 2)",
+    "question": "Instansi akan mulai menerapkan sistem pelaporan berbasis analitik data baru dalam 2 bulan ke depan, namun pelatihan formalnya baru diadakan bulan depan dan Anda belum pernah memakai perangkat tersebut. Sikap terbaik Anda adalah...",
+    "options": [
+      "Mempelajari dasarnya mandiri dari panduan resmi, berlatih memakai data simulasi, dan mencatat pertanyaan untuk pelatihan.",
+      "Berharap penugasan modul analitik data nantinya dapat dialihkan kepada rekan yang usianya lebih muda dan akrab dengan aplikasi.",
+      "Mengajukan surat keberatan kepada pimpinan agar unit kerja tetap diizinkan menggunakan format pelaporan lama yang sudah dikuasai.",
+      "Menunggu hingga jadwal pelatihan formal bulan depan tiba karena keterbatasan penguasaan perangkat sebelum diklat dianggap wajar."
+    ],
+    "scores": [
+      4,
+      1,
+      1,
+      2
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Pengembangan diri aktif (self-directed learning) membuat Anda selalu selangkah lebih siap menghadapi tuntutan kerja baru.\n• Memakai data simulasi (bukan data rahasia kantor!) untuk berlatih mandiri juga aman dan efektif.",
+    "tip": "Jangan tunggu disuruh diklat — belajar mandiri lebih awal dari sumber resmi membuat Anda siap jadi tumpuan tim saat implementasi!",
+    "answer": 0
+  },
+  {
+    "id": "MSK-62",
+    "subtopic": "Pengembangan Diri & Orang Lain (Membimbing Pegawai Baru · Level 2)",
+    "question": "Unit Anda menerima CPNS/PPPK baru yang tampak canggung dan sering ragu saat mengoperasikan aplikasi persuratan dinas sehingga beberapa surat sempat terlambat diproses. Langkah paling tepat Anda sebagai rekan kerja yang lebih berpengalaman adalah...",
+    "options": [
+      "Mengambil alih seluruh tugas penginputan persuratannya setiap hari agar tidak ada surat dinas yang terlambat didisposisikan.",
+      "Mendemonstrasikan alur aplikasi langkah demi langkah, memberi catatan ringkas, dan mendampinginya praktik hingga percaya diri.",
+      "Membiarkannya belajar langsung dari kesalahan yang terjadi di lapangan supaya ia cepat tangguh menghadapi ritme kerja birokrasi.",
+      "Segera menyampaikan keluhan mengenai lambatnya adaptasi pegawai baru tersebut kepada atasan pada minggu pertama ia bertugas."
+    ],
+    "scores": [
+      2,
+      4,
+      1,
+      1
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Mengambil alih tugasnya tidak menumbuhkan kemandirian; membiarkannya tanpa arahan memperlambat layanan.\n• Metode mentoring terbaik: Contohkan → Beri catatan ringkas → Dampingi praktik langsung sampai mandiri.",
+    "tip": "Bimbing pegawai baru dengan pola: Tunjukkan contoh + Beri panduan ringkas + Biarkan ia praktik dengan pendampingan!",
+    "answer": 1
+  },
+  {
+    "id": "MSK-63",
+    "subtopic": "Mengelola Perubahan (Resistensi Pegawai Senior · Level 2–3)",
+    "question": "Ketika unit mulai beralih dari disposisi surat kertas ke aplikasi e-Office, beberapa pegawai senior merasa kesulitan membaca tampilan layar dan lebih nyaman meminta versi cetak terus-menerus. Pendekatan terbaik Anda adalah...",
+    "options": [
+      "Menolak mencetak disposisi lagi dan meminta mereka berlatih sendiri karena aturan e-Office telah diberlakukan secara resmi.",
+      "Menghentikan penerapan e-Office lalu kembali memakai surat kertas bagi seluruh unit kerja agar tidak memicu keluhan pegawai.",
+      "Mendengarkan kendala mereka dengan hormat, membantu penyesuaian tampilan secara sabar, dan mengusulkan transisi bertahap.",
+      "Menyampaikan sindiran halus di grup kantor bahwa seluruh pegawai saat ini wajib melek teknologi tanpa memandang usia."
+    ],
+    "scores": [
+      2,
+      1,
+      4,
+      1
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Resistensi terhadap perubahan digital sering kali bukan karena menolak aturan, melainkan karena hambatan kenyamanan/kepercayaan diri.\n• Pendampingan personal yang hangat dan menghormati senior jauh lebih efektif mempercepat adopsi daripada pemaksaan kaku.",
+    "tip": "Hadapi resistensi perubahan dengan empati: dengarkan kendala nyatanya → dampingi sabar secara personal → jalankan transisi bertahap.",
+    "answer": 2
+  },
+  {
+    "id": "MSK-64",
+    "subtopic": "Mengelola Perubahan (Evaluasi Pasca-Inovasi · Level 2–3)",
+    "question": "Aplikasi antrean daring baru yang Anda bantu rancang ternyata pada minggu pertama justru mendapat keluhan dari sebagian warga karena langkah pendaftarannya dirasa terlalu panjang (7 halaman). Respons paling adaptif adalah...",
+    "options": [
+      "Menyimpulkan bahwa keluhan muncul semata karena sebagian warga kurang sabar membaca petunjuk pengisian yang sudah tertera.",
+      "Menonaktifkan kolom ulasan dan kotak saran pada aplikasi agar kritik pengguna tidak berkembang menjadi perhatian pimpinan.",
+      "Menghentikan operasional aplikasi antrean daring secara permanen lalu mengembalikan proses pendaftaran ke formulir kertas.",
+      "Menghimpun keluhan warga secara objektif, menguji ulang alur dari sisi awam, lalu mengusulkan penyederhanaan formulir."
+    ],
+    "scores": [
+      1,
+      1,
+      1,
+      4
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Inovasi yang baik selalu melalui siklus perbaikan berkelanjutan (iterasi) berdasarkan umpan balik pengguna nyata.\n• Terbuka terhadap kritik lalu menyederhanakan alur menunjukkan kematangan Mengelola Perubahan.",
+    "tip": "Keluhan pengguna terhadap sistem baru bukan kegagalan — jadikan bahan evaluasi untuk menyederhanakan proses!",
+    "answer": 3
+  },
+  {
+    "id": "MSK-65",
+    "subtopic": "Pengambilan Keputusan (Data Tidak Lengkap · Level 2–3)",
+    "question": "Anda diminta merekomendasikan lokasi pelaksanaan bimbingan teknis bagi 120 peserta daerah. Waktu pemesanan tempat tersisa 1 hari, namun 2 dari 3 gedung yang disurvei belum mengirim rincian harga resmi secara lengkap. Keputusan paling bijak adalah...",
+    "options": [
+      "Menelepon pengelola gedung meminta penawaran hari ini, membandingkan kriteria objektif, lalu menyajikan matriks rekomendasi ke atasan.",
+      "Langsung merekomendasikan gedung dengan tarif sewa paling tinggi agar fasilitas pasti memadai tanpa mengecek batas pagu anggaran.",
+      "Menunda pengajuan rekomendasi lokasi sampai pekan depan meskipun jadwal bimbingan teknis daerah berisiko terpaksa dibatalkan.",
+      "Memilih salah satu gedung secara acak saja hari ini agar proses pemesanan tempat cepat selesai sebelum tenggat waktu berakhir."
+    ],
+    "scores": [
+      4,
+      1,
+      1,
+      1
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Pengambilan keputusan profesional tidak menebak acak dan tidak lumpuh menunggu.\n• Lengkapi data kunci secara cepat lewat komunikasi aktif, bandingkan memakai kriteria objektif, lalu serahkan rekomendasi terstruktur sesuai kewenangan.",
+    "tip": "Saat data kurang tapi deadline mepet: Kejar data kunci secepatnya + Bandingkan dengan kriteria objektif + Sajikan rekomendasi jelas.",
+    "answer": 0
+  },
+  {
+    "id": "MSK-66",
+    "subtopic": "Pengambilan Keputusan (Efisiensi Anggaran Kegiatan · Level 2–3)",
+    "question": "Di tengah tahun anggaran, instansi menerapkan kebijakan efisiensi perjalanan dinas dan rapat luar kantor sebesar 30%, sementara target pendampingan teknis ke kabupaten/kota tetap harus tercapai 100%. Solusi keputusan terbaik adalah...",
+    "options": [
+      "Mengajukan pengurangan target jumlah kabupaten/kota yang didampingi sebesar 30 persen menyesuaikan pemotongan pagu anggaran.",
+      "Memadukan pendampingan daring untuk materi rutin dan kunjungan lapangan khusus daerah berkendala berat agar target 100% tercapai.",
+      "Tetap melaksanakan seluruh agenda perjalanan dinas sesuai rencana awal sekalipun anggaran berpotensi habis di pertengahan tahun.",
+      "Menghentikan sementara seluruh kegiatan pendampingan teknis daerah sampai usulan pengembalian pagu anggaran disetujui pusat."
+    ],
+    "scores": [
+      2,
+      4,
+      1,
+      1
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Efisiensi anggaran menuntut kreativitas strategi, bukan menurunkan target layanan.\n• Pola hybrid (daring untuk rutin + tatap muka terfokus untuk daerah bermasalah) menjaga kualitas capaian 100% sekaligus patuh pada efisiensi.",
+    "tip": "Saat anggaran diefisienkan: pertahankan target output dengan cara kerja lebih cerdas (hybrid/prioritas dampak), jangan langsung pangkas target!",
+    "answer": 1
+  },
+  {
+    "id": "MSK-67",
+    "subtopic": "Sosial Kultural — Perekat Bangsa (Kolaborasi Lintas Generasi · Level 2)",
+    "question": "Dalam sebuah rapat penyusunan program kerja, terjadi ketegangan halus antara pegawai muda yang mengusulkan kampanye cepat lewat media sosial kekinian dengan pegawai senior yang menekankan kehati-hatian tata naskah resmi dan risiko salah tafsir publik. Peran Anda sebagai penengah yang baik adalah...",
+    "options": [
+      "Mengabaikan kedua pandangan yang saling bertentangan tersebut lalu menyusun sendiri rancangan program kerja secara sepihak.",
+      "Memberikan dukungan penuh hanya kepada usulan kelompok pegawai yang usianya sepantaran dengan Anda demi kesamaan sudut pandang.",
+      "Mengapresiasi kedua pihak, lalu mengusulkan sinergi: tim muda mengemas konten kreatif sementara senior meninjau akurasi regulasinya.",
+      "Meminta salah satu kelompok mengalah sepenuhnya dalam rapat kali ini agar perdebatan tidak berlarut dan agenda cepat ditutup."
+    ],
+    "scores": [
+      1,
+      1,
+      4,
+      2
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Keberagaman generasi di birokrasi adalah kekuatan bila disinergikan: kreativitas + kehati-hatian regulasi menghasilkan konten publik yang menarik sekaligus aman secara hukum.\n• Mengapresiasi kedua pihak meredakan ketegangan dan membangun rasa saling menghormati.",
+    "tip": "Perbedaan gaya lintas generasi bukan konflik untuk dimenangkan, tapi potensi sinergi (kreativitas + ketelitian pengalaman).",
+    "answer": 2
+  },
+  {
+    "id": "MSK-68",
+    "subtopic": "Sosial Kultural — Perekat Bangsa (Empati Terhadap Perbedaan Latar Belakang · Level 2)",
+    "question": "Saat jamuan makan siang rapat lintas instansi yang Anda koordinasikan, Anda baru menyadari beberapa peserta memiliki pantangan makanan tertentu terkait keyakinan agama dan kondisi kesehatan, padahal menu yang dipesan sebelumnya seragam. Langkah tanggap terbaik adalah...",
+    "options": [
+      "Mempersilakan peserta tetap mencicipi hidangan tersedia sedikit saja sebagai bentuk penghargaan kepada panitia tuan rumah.",
+      "Membiarkan situasi tersebut berlalu tanpa penanganan khusus karena seluruh paket katering rapat sudah telanjur dibayar penuh.",
+      "Menyarankan peserta yang memiliki pantangan makanan tertentu untuk membeli sendiri menu pengganti di rumah makan sekitar kantor.",
+      "Memohon maaf secara ramah, segera mencarikan hidangan alternatif sesuai kebutuhan, dan menjadikan pendataan pantangan standar cek."
+    ],
+    "scores": [
+      1,
+      1,
+      1,
+      4
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Kepekaan sosial kultural tampak dari hal-hal nyata sehari-hari seperti menghormati aturan makanan terkait keyakinan dan kesehatan peserta.\n• Segera memberi solusi alternatif yang pantas + memperbaiki checklist kegiatan berikutnya menunjukkan profesionalisme dan empati tinggi.",
+    "tip": "Hargai keyakinan & kebutuhan khusus setiap orang tanpa memaksa — segera cari solusi alternatif dan jadikan standar cek ke depan!",
+    "answer": 3
+  },
+  {
+    "id": "MSK-69",
+    "subtopic": "Integritas (Menolak Penggunaan Fasilitas Dinas untuk Urusan Pribadi · Level 2)",
+    "question": "Anda memegang akses mencetak dokumen warna berbiaya tinggi milik unit kerja. Seorang teman akrab di luar kantor meminta tolong dicetakkan 80 lembar brosur usaha pribadinya menggunakan kertas dan tinta kantor saat jam istirahat. Sikap Anda adalah...",
+    "options": [
+      "Menolak secara kekeluargaan karena fasilitas kantor khusus dinas, lalu mengarahkannya ke percetakan umum terdekat.",
+      "Bersedia mencetakkan brosur tersebut asalkan teman Anda mengganti biaya tinta dan kertas secara langsung kepada Anda.",
+      "Membantu mencetak seluruh brosur usaha pribadinya karena dilakukan pada jam istirahat sehingga tidak mengganggu waktu dinas.",
+      "Mencetakkan separuh jumlah brosur yang diminta saja supaya pemakaian tinta dan kertas kantor tidak terlalu mencolok."
+    ],
+    "scores": [
+      4,
+      1,
+      1,
+      1
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Menggunakan tinta/kertas/printer kantor untuk bisnis pribadi melanggar disiplin dan integritas pengelolaan barang milik negara, meskipun dilakukan saat jam istirahat.\n• Menolak secara santun menjaga aturan negara sekaligus tetap menghormati pertemanan.",
+    "tip": "Fasilitas kantor (printer, kendaraan, ATK) dibiayai APBN/APBD — tolak halus pemakaian untuk bisnis pribadi kapan pun waktunya.",
+    "answer": 0
+  },
+  {
+    "id": "MSK-70",
+    "subtopic": "Integritas (Mengakui Kekeliruan Sendiri · Level 2)",
+    "question": "Anda baru menyadari bahwa lampiran surat edaran yang kemarin Anda kirimkan ke 15 unit kerja ternyata masih versi draf lama yang memiliki kesalahan tanggal batas pengumpulan. Tindakan paling berintegritas adalah...",
+    "options": [
+      "Menghubungi secara informal beberapa unit kerja yang akrab dengan Anda saja untuk memberitahukan revisi tanggal batas pengumpulan.",
+      "Mengakui kelalaian ke atasan, mengirim ralat resmi berlampiran benar ke semua 15 unit, dan menerapkan penamaan versi file.",
+      "Memilih diam sambil berharap unit penerima tidak menyadari kesalahan tanggal pada lampiran draf lama itu.",
+      "Mengganti diam-diam berkas di folder bersama lalu menyalahkan kesalahan teknis staf lain apabila ada unit yang melayangkan protes."
+    ],
+    "scores": [
+      2,
+      4,
+      1,
+      1
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Menutupi kesalahan kecil pada surat resmi bisa menyebabkan 15 unit kerja salah jadwal secara massal.\n• Mengakui cepat, langsung meralat ke seluruh penerima secara merata, dan memperbaiki sistem penamaan file adalah ciri integritas sejati.",
+    "tip": "Kalau berbuat salah: Akui cepat + Perbaiki dampaknya ke SEMUA pihak terdampak + Buat langkah pencegahan!",
+    "answer": 1
+  },
+  {
+    "id": "MSK-71",
+    "subtopic": "Kerja Sama (Membangun Sinergi Lintas Instansi · Level 2–3)",
+    "question": "Anda ditugaskan mewakili instansi dalam tim kerja gabungan bersama dua kementerian/dinas lain untuk menyinkronkan data penerima bantuan. Di awal rapat, masing-masing instansi tampak menjaga ego sektoral dan enggan berbagi format data. Langkah konstruktif Anda adalah...",
+    "options": [
+      "Langsung menyetujui seluruh permintaan format dari instansi mitra tanpa mengkaji terlebih dahulu dampaknya terhadap sistem unit Anda.",
+      "Tetap mempertahankan format data instansi sendiri sambil menunggu kementerian atau dinas lain mengalah dulu.",
+      "Mengajak fokus pada manfaat warga, memakai standar Satu Data Indonesia, dan memulai berbagi struktur metadata yang aman.",
+      "Melaporkan kepada pimpinan bahwa instansi mitra terlalu kaku diajak bekerja sama sehingga proyek sinkronisasi sebaiknya dibatalkan."
+    ],
+    "scores": [
+      2,
+      1,
+      4,
+      1
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Cara terbaik meruntuhkan ego sektoral adalah mengingatkan tujuan bersama bagi warga, memakai standar netral (Satu Data Indonesia), dan memberi langkah awal kolaboratif yang aman.\n• Ini mencerminkan kematangan kerja sama lintas instansi Level 2–3.",
+    "tip": "Redam ego sektoral lintas instansi dengan: Fokus tujuan bersama warga + Pakai standar nasional netral + Mulai kolaborasi konkret.",
+    "answer": 2
+  },
+  {
+    "id": "MSK-72",
+    "subtopic": "Komunikasi (Rapat Efektif & Notulensi Jelas · Level 2)",
+    "question": "Rapat koordinasi persiapan acara sudah berjalan 1,5 jam namun diskusi mulai melebar ke topik di luar agenda dan belum menghasilkan pembagian tugas yang jelas. Sebagai peserta/notulis rapat, langkah komunikasi terbaik adalah...",
+    "options": [
+      "Meninggalkan ruang rapat secara diam-diam tanpa pamit karena menilai diskusi bertele-tele dan sudah tidak lagi produktif.",
+      "Membiarkan pembahasan terus melebar hingga jadwal penggunaan ruang rapat habis sekalipun belum menghasilkan satu pun keputusan.",
+      "Memotong pembicaraan pimpinan rapat secara langsung dengan nada tegas agar diskusi segera dihentikan dan agenda cepat ditutup.",
+      "Meminta izin berbicara sopan, merangkum poin sepakat, mengingatkan sisa agenda, dan mengusulkan daftar PIC beserta tenggatnya."
+    ],
+    "scores": [
+      1,
+      1,
+      1,
+      4
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Mengarahkan kembali rapat yang melebar dengan cara merangkum kesepakatan dan menawarkan daftar tindak lanjut (PIC + deadline) sangat membantu pimpinan tanpa terkesan menggurui.",
+    "tip": "Saat rapat melebar: Minta izin sopan → Rangkum poin sepakat → Fokuskan pada PIC & tenggat waktu!",
+    "answer": 3
+  },
+  {
+    "id": "MSK-73",
+    "subtopic": "Orientasi pada Hasil (Menjaga Kualitas Saat Beban Tugas Tinggi · Level 2)",
+    "question": "Dalam satu minggu yang sama, Anda mendapat dua tugas penting dengan tenggat berdekatan: penyiapan bahan paparan pimpinan dan pemeliharaan berkala aplikasi unit. Cara mengelola beban kerja paling efektif adalah...",
+    "options": [
+      "Menyusun jadwal prioritas berdasarkan tenggat dan risiko, mengomunikasikan opsi ke atasan, lalu mengeksekusinya secara fokus.",
+      "Menunda pengerjaan kedua tugas tersebut lalu menyelesaikannya secara terburu-buru melalui lembur di malam terakhir sebelum batas waktu.",
+      "Menolak salah satu penugasan secara emosional di hadapan atasan karena menilai pembagian beban kerja minggu ini tidak manusiawi.",
+      "Hanya menyelesaikan bahan paparan pimpinan lalu membiarkan jadwal pemeliharaan aplikasi terlewati tanpa kabar."
+    ],
+    "scores": [
+      4,
+      1,
+      1,
+      1
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Manajemen beban kerja yang matang selalu dimulai dengan perencanaan prioritas, komunikasi transparan ke atasan lebih awal, dan eksekusi disiplin — bukan lembur panik di menit terakhir.",
+    "tip": "Beban kerja menumpuk? Petakan prioritas & jadwal + Komunikasikan sejak awal ke atasan + Eksekusi terukur!",
+    "answer": 0
+  },
+  {
+    "id": "MSK-74",
+    "subtopic": "Pelayanan Publik (Menjaga Kerahasiaan Konsultasi Warga · Level 2)",
+    "question": "Seorang warga berkonsultasi dengan Anda mengenai kendala administrasi kependudukan keluarganya yang bersifat sensitif dan pribadi. Di sekitar meja Anda ada beberapa pemohon lain yang mengantre cukup dekat. Tindakan pelayanan terbaik adalah...",
+    "options": [
+      "Tetap menanggapi konsultasi dengan suara lantang di meja terbuka agar pemohon lain di antrean ikut memahami prosedur kasus serupa.",
+      "Mengarahkannya ke sudut konsultasi lebih privat, menjaga kerahasiaan dokumennya, dan membantu solusi sesuai prosedur.",
+      "Menolak melayani konsultasi secara langsung di loket dengan alasan persoalan administrasi keluarganya terlalu rumit dan bersifat pribadi.",
+      "Meminta warga menuliskan seluruh kronologi permasalahan keluarganya di selembar kertas lalu meletakkannya di atas meja antrean terbuka."
+    ],
+    "scores": [
+      1,
+      4,
+      1,
+      1
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Pelayanan publik yang bermartabat menjaga privasi, kenyamanan psikologis, dan kerahasiaan data pribadi pemohon layanan.\n• Mengarahkan ke area konsultasi yang lebih tenang sambil menuntaskan solusinya memenuhi standar pelayanan prima sekaligus prinsip perlindungan data.",
+    "tip": "Hormati privasi warga: jaga kerahasiaan data & arahkan kasus sensitif ke ruang/sudut konsultasi yang tenang.",
+    "answer": 1
+  },
+  {
+    "id": "MSK-75",
+    "subtopic": "Pengembangan Diri & Orang Lain (Menerima Kritik Terbuka · Level 2)",
+    "question": "Setelah Anda selesai mempresentasikan rancangan perbaikan alur kerja di rapat unit, seorang rekan menyampaikan kritik cukup tajam bahwa rancangan Anda kurang mempertimbangkan kondisi lapangan di kecamatan. Respons paling dewasa adalah...",
+    "options": [
+      "Segera membela diri di hadapan peserta rapat bahwa rekan tersebut belum memahami kompleksitas teknis di balik rancangan alur Anda.",
+      "Merasa tersinggung atas kritik tajam tersebut lalu menarik seluruh draf usulan perbaikan agar tidak lagi menjadi sasaran evaluasi forum.",
+      "Berterima kasih atas masukannya, menggali detail kondisi lapangan di kecamatan, lalu mencatatnya untuk perbaikan rancangan.",
+      "Mengangguk menyetujui seluruh saran rekan di ruang rapat demi meredam debat, tetapi tetap tidak mengubah apa pun pada dokumen akhir."
+    ],
+    "scores": [
+      1,
+      1,
+      4,
+      1
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Sikap tidak defensif terhadap kritik dan rasa ingin tahu terhadap realitas lapangan membuat hasil kerja Anda naik kelas sekaligus membangun budaya diskusi yang sehat di tim.",
+    "tip": "Saat dikritik di rapat: Jangan defensif — ucapkan terima kasih, gali detail faktanya, dan pakai untuk menyempurnakan solusi!",
+    "answer": 2
+  },
+  {
+    "id": "MSK-76",
+    "subtopic": "Mengelola Perubahan (Evaluasi Prosedur Kerja Berbelit · Level 2–3)",
+    "question": "Anda melihat prosedur permintaan perbaikan peralatan kantor di instansi saat ini mengharuskan tanda tangan basah 4 pejabat berbeda sehingga perbaikan mouse atau kabel jaringan sederhana bisa memakan waktu 2 minggu. Langkah perbaikan yang paling tepat adalah...",
+    "options": [
+      "Mengeluhkan berbelitnya prosedur pengajuan perbaikan peralatan kantor melalui media sosial pribadi agar segera mendapat perhatian pimpinan.",
+      "Membiarkan prosedur tanda tangan berjenjang tetap berjalan karena aturan itu sudah berlaku bertahun-tahun.",
+      "Langsung memperbaiki sendiri setiap kerusakan ringan yang dilaporkan rekan tanpa pencatatan agar layanan cepat.",
+      "Menghimpun data waktu tunggu aktual lalu mengusulkan penyederhanaan prosedur berbasis risiko (tiket digital untuk perbaikan ringan)."
+    ],
+    "scores": [
+      1,
+      1,
+      2,
+      4
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Mengelola perubahan secara cerdas berarti membedakan risiko ringan vs risiko besar dengan bukti data, bukan melanggar prosedur atau mengeluh di media sosial.\n• Usulan perbaikan yang terukur sangat mudah disetujui pimpinan.",
+    "tip": "Ingin ubah birokrasi lambat? Bawa data waktu tunggu + ajukan penyederhanaan berbasis tingkat risiko secara resmi!",
+    "answer": 3
+  },
+  {
+    "id": "MSK-77",
+    "subtopic": "Pengambilan Keputusan (Menghadapi Informasi Tidak Resmi/Rumor · Level 2)",
+    "question": "Beredar kabar burung di grup chat tidak resmi bahwa mulai minggu depan jam layanan kantor akan berubah drastis, sehingga beberapa staf mulai bingung dan ingin langsung mengumumkannya ke masyarakat. Keputusan paling tepat Anda adalah...",
+    "options": [
+      "Mengimbau rekan menahan diri tidak menyebar rumor, memverifikasi ke kepegawaian, dan tetap mengikuti jadwal layanan resmi.",
+      "Langsung menyesuaikan jadwal hadir pribadi mulai besok mengikuti kabar perubahan jam layanan di grup chat.",
+      "Membiarkan rekan lain menyebarkan kabar perubahan jadwal kepada masyarakat agar nanti pimpinan sendiri yang mengeluarkan surat ralat resmi.",
+      "Ikut segera mengumumkan rencana perubahan jam layanan di media sosial resmi instansi supaya unit dinilai cepat tanggap oleh masyarakat."
+    ],
+    "scores": [
+      4,
+      1,
+      1,
+      1
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Keputusan operasional pemerintahan harus selalu berbasis surat edaran/ketetapan resmi, bukan rumor grup chat.\n• Mencegah rekan menyebarkan informasi mentah menyelamatkan masyarakat dari kebingungan.",
+    "tip": "Aturan emas birokrasi: Verifikasi ke sumber/surat resmi dulu — jangan pernah mengubah layanan publik berdasarkan rumor chat!",
+    "answer": 0
+  },
+  {
+    "id": "MSK-78",
+    "subtopic": "Sosial Kultural — Perekat Bangsa (Menjaga Etika Bermedia Sosial · Level 2)",
+    "question": "Sebuah unggahan viral di media sosial mengkritik pedas pelayanan instansi pemerintah dengan bahasa kasar, dan beberapa warganet mulai menyinggung isu suku/daerah tertentu di kolom komentar. Sebagai ASN yang melihat unggahan tersebut di luar jam kerja, sikap terbaik Anda adalah...",
+    "options": [
+      "Mengambil tangkapan layar komentar kasar warganet lalu menyebarkannya ke berbagai grup pegawai agar seluruh rekan mengetahui kasus viral itu.",
+      "Menahan diri dari emosi dan narasi SARA, melaporkan konten kebencian bila perlu, serta meneruskan keluhan relevan ke humas resmi.",
+      "Memakai akun media sosial anonim untuk membalas kritik pedas pengunggah agar nama baik instansi tetap terbela.",
+      "Ikut berdebat keras di kolom komentar menggunakan akun pribadi guna membela instansi sekaligus membalas sindiran tajam dari warganet."
+    ],
+    "scores": [
+      1,
+      4,
+      1,
+      1
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• ASN wajib menjaga kesejukan ruang publik digital dan tidak ikut memanas-manasi sentimen SARA atau berdebat emosional dengan warga (termasuk memakai akun anonim!).\n• Menyalurkan substansi keluhannya ke tim humas/pengaduan resmi mengubah kritik menjadi perbaikan nyata.",
+    "tip": "Di medsos, ASN harus jadi penyejuk: jangan debat emosional, jauhi isu SARA, salurkan keluhan substantif ke tim pengaduan resmi.",
+    "answer": 1
+  },
+  {
+    "id": "MSK-79",
+    "subtopic": "Orientasi pada Hasil (Keberlanjutan & Dokumentasi · Level 2–3)",
+    "question": "Anda mendapat penugasan mutasi/rotasi ke unit kerja baru mulai bulan depan, sementara saat ini Anda memegang pengelolaan beberapa aplikasi dan proses rutin yang krusial di unit lama. Sikap profesional terbaik selama masa transisi 1 bulan adalah...",
+    "options": [
+      "Menghapus seluruh catatan kerja serta panduan pribadi Anda di komputer dinas supaya pegawai pengganti dapat mempelajari alur kerja dari nol.",
+      "Menyerahkan seluruh akses aplikasi dan daftar pekerjaan rutin begitu saja pada hari kerja terakhir tanpa penjelasan ataupun pendampingan.",
+      "Menyusun dokumen serah terima lengkap, melakukan transfer ilmu ke pengganti, dan memastikan tidak ada tugas terbengkalai.",
+      "Mulai menurunkan ritme penyelesaian tugas rutin selama sebulan terakhir karena penilaian kinerja periode berikutnya sudah berada di unit baru."
+    ],
+    "scores": [
+      1,
+      1,
+      4,
+      1
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Keberhasilan organisasi harus tetap berjalan mulus siapapun personelnya (prinsip keberlanjutan institusi).\n• Serah terima rapi dan transfer ilmu yang tulus mencerminkan etos kerja ASN profesional kelas atas.",
+    "tip": "Saat rotasi/mutasi: tinggalkan dokumentasi lengkap + lakukan transfer ilmu ke pengganti agar layanan unit tetap mulus!",
+    "answer": 2
+  },
+  {
+    "id": "MSK-80",
+    "subtopic": "Sosial Kultural — Perekat Bangsa (Akses Layanan bagi Warga Lansia · Level 2)",
+    "question": "Saat pendampingan layanan publik berbasis aplikasi di kantor kecamatan, seorang warga lanjut usia terlihat bingung dan ragu mengoperasikan layar ponselnya untuk mendaftar antrean daring, sementara beberapa pengantre muda di belakang mulai bergumam tidak sabar. Sikap paling tepat Anda adalah...",
+    "options": [
+      "Menjelaskan secara singkat memakai istilah teknis seperti klik OTP dan verifikasi captcha tanpa membantu langsung pengoperasian ponselnya.",
+      "Menyarankan warga lansia tersebut pulang terlebih dahulu agar meminta bantuan cucunya mendaftarkan nomor antrean daring dari rumah saja.",
+      "Meminta warga lansia itu bergeser ke samping sementara waktu agar barisan pengantre muda di belakang bisa masuk lebih cepat.",
+      "Menghampiri dengan ramah untuk membantunya mendaftar (atau mengarahkannya ke loket prioritas) sambil menenangkan antrean di belakang."
+    ],
+    "scores": [
+      1,
+      1,
+      1,
+      4
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Kelompok rentan (lansia, disabilitas, ibu hamil) berhak atas pelayanan yang ramah, sabar, dan bermartabat tanpa merasa direpotkan.\n• Membantu langsung secara cekatan sambil menenangkan antrean belakang menyelesaikan dua kebutuhan sekaligus.",
+    "tip": "Layani lansia & kelompok rentan dengan empati + bantuan praktis langsung, bukan istilah teknis yang membingungkan!",
+    "answer": 3
   }
 ];

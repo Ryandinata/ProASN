@@ -936,12 +936,19 @@ kbd {
 .question-meta {
   display: flex;
   flex-wrap: nowrap;
-  align-items: flex-start;
+  align-items: center;
   justify-content: space-between;
   gap: 10px;
   margin-bottom: 18px;
   padding-bottom: 12px;
   border-bottom: 1px solid var(--border);
+}
+
+.question-index-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-muted);
+  letter-spacing: -0.01em;
 }
 
 .meta-badges {
@@ -1006,6 +1013,7 @@ kbd {
   margin: 0 0 22px;
   line-height: 1.7;
   color: var(--text);
+  white-space: pre-line;
 }
 
 /* Answer Options */
@@ -1013,6 +1021,49 @@ kbd {
   display: grid;
   grid-template-columns: 1fr;
   gap: 10px;
+}
+
+.options-list.options-list-visual {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.option-btn.option-visual {
+  position: relative;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 36px 10px 14px;
+  min-height: 136px;
+  gap: 0;
+}
+
+.option-btn.option-visual .option-letter {
+  position: absolute;
+  top: 9px;
+  left: 9px;
+  margin-top: 0;
+}
+
+.option-btn.option-visual .option-score-pill {
+  position: absolute;
+  top: 10px;
+  right: 9px;
+}
+
+.option-visual-frame {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text);
+}
+
+.option-figural-svg {
+  width: 88px;
+  height: 88px;
+  max-width: 100%;
+  display: block;
 }
 
 .option-btn {
@@ -2222,6 +2273,11 @@ kbd {
     gap: 11px;
   }
 
+  .options-list.options-list-visual {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+  }
+
   .option-btn {
     padding: 15px 17px;
   }
@@ -2575,6 +2631,21 @@ kbd {
 
   .options-list {
     gap: 10px;
+  }
+
+  .options-list.options-list-visual {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .option-btn.option-visual {
+    padding: 34px 8px 12px;
+    min-height: 126px;
+  }
+
+  .option-figural-svg {
+    width: 84px;
+    height: 84px;
   }
 
   .option-btn {
