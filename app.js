@@ -149,22 +149,24 @@
   let activeIndex = 0;
   let mixedDeckItems = [];
   let generatedPotensiDeck = [];
+  let randomizedModuleDecks = {};
   let sessionAnswers = {};
   let optionOrderMap = {};
   let showAnalysisDetail = false;
   let activeGuideSection = "sec-pacing";
+  let pendingSwipeAnim = null;
 
   const CAREER_MODES = {
     honest: {
       id: "honest",
-      label: "Eksplorasi Jujur (Tanpa Rekomendasi)",
+      label: "Eksplorasi Jujur",
       shortCode: "Bebas / Jujur",
       targetCodes: [],
       desc: "Jawab 100% sesuai minat & kondisi nyata Anda tanpa panduan rekomendasi untuk melihat potret alami diri Anda."
     },
     strategic: {
       id: "strategic",
-      label: "Kepemimpinan & Strategis Pusat (E-I-C)",
+      label: "Strategis Pusat (E-I-C)",
       shortCode: "E - I - C",
       targetCodes: ["E", "I", "C"],
       priority: { E: 6, I: 5, C: 4, S: 3, A: 2, R: 1 },
@@ -195,7 +197,7 @@
     },
     service: {
       id: "service",
-      label: "Pelayanan & Koordinator Program (S-E-C)",
+      label: "Pelayanan & Program (S-E-C)",
       shortCode: "S - E - C",
       targetCodes: ["S", "E", "C"],
       priority: { S: 6, E: 5, C: 4, I: 3, A: 2, R: 1 },
@@ -226,7 +228,7 @@
     },
     technical: {
       id: "technical",
-      label: "Spesialis Teknis / Pranata Komputer (I-R-C)",
+      label: "Teknis / Prakom (I-R-C)",
       shortCode: "I - R - C",
       targetCodes: ["I", "R", "C"],
       priority: { I: 6, R: 5, C: 4, E: 3, A: 2, S: 1 },
@@ -816,6 +818,17 @@
     reshuffleOptionOrders(mixedDeckItems);
   }
 
+  function buildRandomizedStaticDeck(modId) {
+    const base = (DATA[modId] || []).slice();
+    // Always present unseen/unanswered questions first in fresh random order, then seen items in random order
+    const unseen = shuffleArray(base.filter((q) => getQuestionStatus(q) === "unanswered"));
+    const seen = shuffleArray(base.filter((q) => getQuestionStatus(q) !== "unanswered"));
+    const ordered = [...unseen, ...seen];
+    randomizedModuleDecks[modId] = ordered;
+    reshuffleOptionOrders(ordered);
+    return ordered;
+  }
+
   function getBaseQuestionsForModule(modId) {
     if (modId === "potensi_gen") {
       if (generatedPotensiDeck.length === 0) buildGeneratedPotensiDeck(30);
@@ -826,7 +839,13 @@
       return mixedDeckItems.slice();
     }
     if (modId === "all_review") {
-      return ALL_QUESTIONS.slice();
+      return shuffleArray(ALL_QUESTIONS.slice());
+    }
+    if (["potensi", "mansoskul", "literasi"].includes(modId)) {
+      if (!randomizedModuleDecks[modId]) {
+        return buildRandomizedStaticDeck(modId).slice();
+      }
+      return randomizedModuleDecks[modId].slice();
     }
     return (DATA[modId] || []).slice();
   }
@@ -849,8 +868,8 @@
       const foundIdx = activeDeck.findIndex((q) => q.id === prevId);
       activeIndex = foundIdx >= 0 ? foundIdx : 0;
     } else {
-      // Start at first unanswered question for convenience if viewing "all"
-      if (activeFilter === "all") {
+      // Because unanswered items are already placed first in randomized decks, start cleanly at index 0
+      if (activeFilter === "all" && !["potensi", "mansoskul", "literasi"].includes(activeModuleId)) {
         const firstUn = activeDeck.findIndex((q) => getQuestionStatus(q) === "unanswered");
         activeIndex = firstUn >= 0 ? firstUn : 0;
       } else {
@@ -871,6 +890,9 @@
       buildMixedDeck();
     } else if (modId === "potensi_gen") {
       buildGeneratedPotensiDeck(30);
+    } else if (["potensi", "mansoskul", "literasi"].includes(modId)) {
+      // Every time the user opens Potensi / Mansoskul / Literasi, deal a fresh random question & option order!
+      buildRandomizedStaticDeck(modId);
     }
 
     const selectEl = $("moduleSelect");
@@ -1138,6 +1160,105 @@
     card.classList.add("hidden");
   }
 
+  const MODULE_SEQUENCE = [
+    { id: "potensi", shortLabel: "Bagian 01", fullTitle: "01. Tes Potensi" },
+    { id: "mansoskul", shortLabel: "Bagian 02", fullTitle: "02. Mansoskul (SJT)" },
+    { id: "literasi", shortLabel: "Bagian 03", fullTitle: "03. Literasi Digital" },
+    { id: "tripatha", shortLabel: "Bagian 04", fullTitle: "04. Tripatha Karier" },
+    { id: "talentdna", shortLabel: "Bagian 05", fullTitle: "05. Talent DNA" }
+  ];
+
+  function getNextModuleInfo(modId) {
+    const idx = MODULE_SEQUENCE.findIndex((m) => m.id === modId);
+    if (idx < 0) return null;
+    if (idx < MODULE_SEQUENCE.length - 1) return MODULE_SEQUENCE[idx + 1];
+    return { id: "__dashboard__", shortLabel: "Dashboard", fullTitle: "Dashboard" };
+  }
+
+  function getNextRecommendedModule() {
+    const last = state.lastModule;
+    if (last && DATA[last] && DATA[last].some((q) => getQuestionStatus(q) === "unanswered")) {
+      return last;
+    }
+    for (const m of MODULE_SEQUENCE) {
+      const qs = DATA[m.id] || [];
+      if (qs.some((q) => getQuestionStatus(q) === "unanswered")) {
+        return m.id;
+      }
+    }
+    return "mixed";
+  }
+
+  function buildModuleCompleteBannerHtml() {
+    if (activeDeck.length === 0) return "";
+    const isLast = activeIndex === activeDeck.length - 1;
+    const allAnswered = activeDeck.every((q) => getQuestionStatus(q) !== "unanswered");
+    if (!isLast || !allAnswered) return "";
+
+    let answered = 0;
+    let optimal = 0;
+    let wrongCount = 0;
+    let sjtPoints = 0;
+    let sjtMax = 0;
+    activeDeck.forEach((q) => {
+      const st = getQuestionStatus(q);
+      if (st !== "unanswered") {
+        answered++;
+        if (st === "correct") optimal++;
+        if (st === "wrong" || st === "partial") wrongCount++;
+        if (Array.isArray(q.scores)) {
+          sjtPoints += q.scores[getAnswer(q)] || 0;
+          sjtMax += 4;
+        }
+      }
+    });
+
+    let summaryLine = `Semua ${answered} item pada bagian ini sudah selesai dijawab.`;
+    if (activeModuleId === "tripatha") {
+      const top3 = getTripathaTop3Codes();
+      summaryLine = `Profil 3 kode RIASEC Anda saat ini: ${top3 || "-"}. Lanjut ke bagian terakhir (Talent DNA).`;
+    } else if (activeModuleId === "talentdna") {
+      const dna = getTalentDnaSummary();
+      summaryLine = dna.variationText;
+    } else if (sjtMax > 0) {
+      const pct = Math.round((sjtPoints / sjtMax) * 100);
+      const badge = pct >= 90 ? "Target Optimal (≥ 90%) tercapai" : "Lanjutkan review soal belum optimal untuk tembus ≥ 90%";
+      summaryLine = `Skor SJT: ${sjtPoints}/${sjtMax} (${pct}%) · Optimal ${optimal}/${answered} soal — ${badge}.`;
+    } else {
+      const pct = answered ? Math.round((optimal / answered) * 100) : 0;
+      summaryLine = `Akurasi: ${optimal}/${answered} tepat (${pct}%).`;
+    }
+
+    const nextMod = getNextModuleInfo(activeModuleId);
+    let primaryBtnHtml = "";
+    let secondaryBtnHtml = "";
+
+    if (activeModuleId === "potensi_gen" || activeModuleId === "mixed") {
+      primaryBtnHtml = `<button type="button" class="btn btn-primary btn-sm" id="btnCompletePrimary">Buat Paket Soal Baru ${ICONS.arrowRight}</button>`;
+    } else if (nextMod && nextMod.id !== "__dashboard__") {
+      primaryBtnHtml = `<button type="button" class="btn btn-primary btn-sm" id="btnCompletePrimary">Lanjut ke ${escapeHtml(nextMod.fullTitle)} ${ICONS.arrowRight}</button>`;
+    } else {
+      primaryBtnHtml = `<button type="button" class="btn btn-primary btn-sm" id="btnCompletePrimary">Kembali ke Dashboard ${ICONS.arrowRight}</button>`;
+    }
+
+    if (activeModuleId === "potensi") {
+      secondaryBtnHtml = `<button type="button" class="btn btn-secondary btn-sm" id="btnCompleteSecondary">Latih Variasi Potensi Baru</button>`;
+    } else if (wrongCount > 0 && activeModuleId !== "potensi_gen" && activeModuleId !== "mixed") {
+      secondaryBtnHtml = `<button type="button" class="btn btn-secondary btn-sm" id="btnCompleteSecondary">Ulangi ${wrongCount} Soal Belum Tepat</button>`;
+    }
+
+    return `
+      <div class="module-complete-box">
+        <div class="module-complete-title">${ICONS.checkCircle}<span>Bagian Ini Selesai</span></div>
+        <p class="module-complete-desc">${escapeHtml(summaryLine)}</p>
+        <div class="module-complete-actions">
+          ${primaryBtnHtml}
+          ${secondaryBtnHtml}
+        </div>
+      </div>
+    `;
+  }
+
   function renderQuestionCard() {
     const card = $("questionCard");
     if (activeDeck.length === 0) {
@@ -1359,6 +1480,8 @@
           <span>${isBookmarked ? "Ditandai" : "Tandai"}</span>
         </button>`;
 
+    const completeBannerHtml = buildModuleCompleteBannerHtml();
+
     card.innerHTML = `
       <div class="question-meta">
         <div class="meta-badges">
@@ -1370,7 +1493,15 @@
       ${figuralHtml}
       ${interactionHtml}
       ${feedbackHtml}
+      ${completeBannerHtml}
     `;
+
+    if (pendingSwipeAnim) {
+      card.classList.remove("swipe-enter-left", "swipe-enter-right");
+      void card.offsetWidth;
+      card.classList.add(pendingSwipeAnim === "left" ? "swipe-enter-left" : "swipe-enter-right");
+      pendingSwipeAnim = null;
+    }
 
     if (q.type === "slider") {
       const sliderEl = $("dnaSliderInput");
@@ -1402,18 +1533,64 @@
     const bmBtn = $("btnBookmark");
     if (bmBtn) bmBtn.addEventListener("click", toggleBookmark);
 
+    const completePrimaryBtn = $("btnCompletePrimary");
+    if (completePrimaryBtn) {
+      completePrimaryBtn.addEventListener("click", advancePastLastQuestion);
+    }
+    const completeSecondaryBtn = $("btnCompleteSecondary");
+    if (completeSecondaryBtn) {
+      completeSecondaryBtn.addEventListener("click", () => {
+        if (activeModuleId === "potensi") {
+          openModule("potensi_gen", "all");
+        } else {
+          openModule("all_review", "wrong");
+        }
+      });
+    }
+
     const isDynamicMode = activeModuleId === "mixed" || activeModuleId === "potensi_gen";
+    const nextMod = getNextModuleInfo(activeModuleId);
     const isLast = activeIndex >= activeDeck.length - 1;
     $("btnPrev").disabled = activeIndex <= 0;
     const nextBtn = $("btnNext");
     if (isDynamicMode && isLast) {
       nextBtn.disabled = false;
       nextBtn.innerHTML = `<span>Soal Baru</span>${ICONS.arrowRight}`;
+    } else if (isLast && nextMod) {
+      nextBtn.disabled = false;
+      const lbl = nextMod.id === "__dashboard__" ? "Selesai" : `Ke ${nextMod.shortLabel}`;
+      nextBtn.innerHTML = `<span>${escapeHtml(lbl)}</span>${ICONS.arrowRight}`;
     } else {
       nextBtn.disabled = isLast;
       nextBtn.innerHTML = `<span>Selanjutnya</span>${ICONS.arrowRight}`;
     }
     $("btnRetryQuestion").disabled = !answered;
+  }
+
+  function advancePastLastQuestion() {
+    if (activeModuleId === "potensi_gen") {
+      buildGeneratedPotensiDeck(30);
+      applyDeckFilter(false);
+      activeIndex = 0;
+      renderPractice();
+      scrollQuestionToTop();
+      return;
+    }
+    if (activeModuleId === "mixed") {
+      buildMixedDeck();
+      applyDeckFilter(false);
+      activeIndex = 0;
+      renderPractice();
+      scrollQuestionToTop();
+      return;
+    }
+    const nextMod = getNextModuleInfo(activeModuleId);
+    if (!nextMod) return;
+    if (nextMod.id === "__dashboard__") {
+      switchView("dashboard");
+    } else {
+      openModule(nextMod.id, "all");
+    }
   }
 
   function renderSidebar() {
@@ -1726,7 +1903,7 @@
       </div>
 
       <div class="sheet-card" id="sec-plan">
-        <h3>Rencana Belajar Kilat H-6 Menuju Hari Selasa (262 Item + Variasi Otomatis)</h3>
+        <h3>Rencana Belajar Kilat H-6 Menuju Hari Selasa (352 Item + Variasi Otomatis)</h3>
         <p class="muted">Santai tapi terarah — fokus membiasakan ritme waktu tiap subtes dan menjaga stamina 3 jam.</p>
         <div class="plan-grid">
           ${cs.studyPlan
@@ -1782,11 +1959,11 @@
     renderCountdown();
   });
 
-  $("btnContinue").addEventListener("click", () => openModule(state.lastModule || "mansoskul", "all"));
+  $("btnContinue").addEventListener("click", () => openModule(getNextRecommendedModule(), "all"));
   $("btnQuickMix").addEventListener("click", () => openModule("mixed", "all"));
   $("btnReviewWrong").addEventListener("click", () => openModule("all_review", "wrong"));
   $("btnReviewBookmarks").addEventListener("click", () => openModule("all_review", "bookmarked"));
-  $("btnStartFromSheet").addEventListener("click", () => openModule(state.lastModule || "mansoskul", "all"));
+  $("btnStartFromSheet").addEventListener("click", () => openModule(getNextRecommendedModule(), "all"));
 
   $("btnResetAll").addEventListener("click", () => {
     if (confirm("Reset semua progres jawaban dan tanda soal di seluruh modul?")) {
@@ -1821,11 +1998,15 @@
       return;
     }
     if (activeDeck.length > 1) {
-      // Prioritize unanswered items first in fresh random order, followed by shuffled answered items
-      const unseen = shuffleArray(activeDeck.filter((q) => getQuestionStatus(q) === "unanswered"));
-      const seen = shuffleArray(activeDeck.filter((q) => getQuestionStatus(q) !== "unanswered"));
-      activeDeck = [...unseen, ...seen];
-      reshuffleOptionOrders(activeDeck);
+      if (["potensi", "mansoskul", "literasi"].includes(activeModuleId)) {
+        buildRandomizedStaticDeck(activeModuleId);
+        applyDeckFilter(false);
+      } else {
+        const unseen = shuffleArray(activeDeck.filter((q) => getQuestionStatus(q) === "unanswered"));
+        const seen = shuffleArray(activeDeck.filter((q) => getQuestionStatus(q) !== "unanswered"));
+        activeDeck = [...unseen, ...seen];
+        reshuffleOptionOrders(activeDeck);
+      }
       activeIndex = 0;
       closeOptionsPanel();
       renderPractice();
@@ -1845,7 +2026,11 @@
     const base = getBaseQuestionsForModule(activeModuleId);
     if (confirm("Hapus semua jawaban pada modul yang sedang dibuka?")) {
       base.forEach((q) => deleteAnswer(q));
-      reshuffleOptionOrders(base);
+      if (["potensi", "mansoskul", "literasi"].includes(activeModuleId)) {
+        buildRandomizedStaticDeck(activeModuleId);
+      } else {
+        reshuffleOptionOrders(base);
+      }
       applyDeckFilter(false);
       closeOptionsPanel();
       renderPractice();
@@ -1866,18 +2051,8 @@
       activeIndex++;
       renderPractice();
       scrollQuestionToTop();
-    } else if (activeModuleId === "potensi_gen") {
-      buildGeneratedPotensiDeck(30);
-      applyDeckFilter(false);
-      activeIndex = 0;
-      renderPractice();
-      scrollQuestionToTop();
-    } else if (activeModuleId === "mixed") {
-      buildMixedDeck();
-      applyDeckFilter(false);
-      activeIndex = 0;
-      renderPractice();
-      scrollQuestionToTop();
+    } else {
+      advancePastLastQuestion();
     }
   });
 
@@ -1994,6 +2169,80 @@
       }
     }
   });
+
+  // Mobile Touch Swipe Navigation (Swipe Left = Next / Next Section, Swipe Right = Previous)
+  (function initPracticeTouchSwipe() {
+    const practiceEl = $("view-practice");
+    if (!practiceEl) return;
+    let startX = 0;
+    let startY = 0;
+    let startTime = 0;
+    let tracking = false;
+
+    practiceEl.addEventListener(
+      "touchstart",
+      (e) => {
+        if (currentView !== "practice" || e.touches.length !== 1) return;
+        const navOpen = $("navSidebar") && $("navSidebar").classList.contains("is-open");
+        const optsOpen = $("optionsPanel") && $("optionsPanel").classList.contains("is-open");
+        if (navOpen || optsOpen) return;
+        // Never hijack range slider drags (Talent DNA) or interactive form controls
+        if (e.target.closest("input, select, textarea, .slider-panel, .nav-sidebar, .options-panel")) return;
+        startX = e.touches[0].clientX;
+        startY = e.touches[0].clientY;
+        startTime = Date.now();
+        tracking = true;
+      },
+      { passive: true }
+    );
+
+    practiceEl.addEventListener(
+      "touchcancel",
+      () => {
+        tracking = false;
+      },
+      { passive: true }
+    );
+
+    practiceEl.addEventListener(
+      "touchend",
+      (e) => {
+        if (!tracking || !e.changedTouches || e.changedTouches.length !== 1) return;
+        tracking = false;
+        const dx = e.changedTouches[0].clientX - startX;
+        const dy = e.changedTouches[0].clientY - startY;
+        const dt = Date.now() - startTime;
+        const absX = Math.abs(dx);
+        const absY = Math.abs(dy);
+
+        // Require clear horizontal intent so normal vertical scrolling never misfires
+        if (absX < 55 || absX < absY * 1.45) return;
+        if (dt > 700 && absX < 90) return;
+
+        if (dx < 0) {
+          // Swipe Left -> Next question (or next module / new batch on last item)
+          if (activeIndex < activeDeck.length - 1) {
+            pendingSwipeAnim = "left";
+            activeIndex++;
+            renderPractice();
+            scrollQuestionToTop();
+          } else {
+            pendingSwipeAnim = "left";
+            advancePastLastQuestion();
+          }
+        } else {
+          // Swipe Right -> Previous question
+          if (activeIndex > 0) {
+            pendingSwipeAnim = "right";
+            activeIndex--;
+            renderPractice();
+            scrollQuestionToTop();
+          }
+        }
+      },
+      { passive: true }
+    );
+  })();
 
   // Initial boot
   applyTheme();

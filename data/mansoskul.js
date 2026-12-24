@@ -1599,5 +1599,905 @@ window.PROASN_DATA.mansoskul = [
     "explanation": "Kenapa pilihan ini Skor 4:\n• Kelompok rentan (lansia, disabilitas, ibu hamil) berhak atas pelayanan yang ramah, sabar, dan bermartabat tanpa merasa direpotkan.\n• Membantu langsung secara cekatan sambil menenangkan antrean belakang menyelesaikan dua kebutuhan sekaligus.",
     "tip": "Layani lansia & kelompok rentan dengan empati + bantuan praktis langsung, bukan istilah teknis yang membingungkan!",
     "answer": 3
+  },
+  {
+    "id": "MSK-81",
+    "subtopic": "Integritas (Gratifikasi Terselubung · Level 2–3)",
+    "question": "Menjelang hari raya setelah masa kontrak pemeliharaan jaringan gedung selesai, kurir dari mitra penyedia barang mengantar parsel mewah berisi voucer belanja elektronik bernilai jutaan rupiah ke meja Anda dengan kartu ucapan 'apresiasi kerja sama'. Sikap paling berintegritas adalah...",
+    "options": [
+      "Menerima titipan parsel agar tidak menyinggung mitra, lalu menyumbangkan seluruh isinya ke panti asuhan.",
+      "Menolak voucer belanja elektronik di tempat, namun tetap menyimpan kue bingkisan untuk dibagikan di ruangan.",
+      "Menolak secara sopan, mengembalikannya lewat kurir dengan berita acara, lalu melapor ke UPG instansi.",
+      "Menyimpan bingkisan beserta voucer belanja itu sebagai bentuk penghargaan wajar karena kontrak sudah selesai."
+    ],
+    "answer": 2,
+    "scores": [
+      2,
+      3,
+      4,
+      1
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Bingkisan mewah dan voucer belanja dari mitra kerja termasuk gratifikasi yang berhubungan dengan jabatan, meskipun kontrak sudah selesai.\n• Menolak secara santun, mendokumentasikan pengembalian, dan melaporkannya ke Unit Pengendalian Gratifikasi (UPG) menjaga integritas pribadi sekaligus akuntabilitas instansi.\n• Memecah isi bingkisan atau menyumbangkannya tanpa melapor tetap tidak memutus potensi konflik kepentingan.",
+    "tip": "Parsel atau voucer dari vendor tetap gratifikasi meski kontrak selesai: tolak sopan, catat pengembalian, dan lapor ke UPG!"
+  },
+  {
+    "id": "MSK-82",
+    "subtopic": "Integritas (Kejujuran Daftar Hadir & Lembur · Level 2)",
+    "question": "Saat unit menyusun laporan kegiatan lembur persiapan audit akhir tahun, seorang koordinator meminta Anda tetap mencantumkan nama tiga rekan yang sebenarnya pulang tepat waktu dalam daftar hadir lembur agar kuota honor kegiatan terserap penuh. Tindakan Anda yang paling tepat adalah...",
+    "options": [
+      "Menolak permintaan tersebut secara sopan dan hanya mencatat pegawai yang benar-benar lembur sesuai bukti kehadiran.",
+      "Mengonfirmasi dulu kepada atasan langsung secara tertutup sebelum menandatangani rekap daftar hadir lembur yang diajukan koordinator.",
+      "Mengikuti arahan koordinator agar target serapan anggaran kegiatan audit akhir tahun tetap tercapai.",
+      "Mencantumkan nama ketiga rekan itu dengan syarat mereka mengganti jam lembur pada pekan depan nanti."
+    ],
+    "answer": 0,
+    "scores": [
+      4,
+      3,
+      1,
+      2
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Daftar hadir lembur adalah dokumen pertanggungjawaban keuangan negara yang wajib mencerminkan fakta kehadiran sebenarnya.\n• Menolak secara santun dan tetap mencatat sesuai bukti riil mencegah temuan audit serta menjaga budaya kerja jujur.\n• Mencari serapan anggaran dengan data fiktif adalah pelanggaran disiplin dan integritas.",
+    "tip": "Target serapan anggaran tidak boleh mengorbankan kejujuran data hadir: catat hanya sesuai bukti kerja nyata!"
+  },
+  {
+    "id": "MSK-83",
+    "subtopic": "Integritas (Kerahasiaan Data Seleksi · Level 2–3)",
+    "question": "Anda bertugas mengelola berkas digital untuk uji kompetensi internal perpindahan jabatan di instansi. Dua hari sebelum ujian, seorang teman satu angkatan menghubungi Anda secara pribadi dan meminta bocoran draf soal agar peluang kelulusannya lebih besar. Respons paling tepat Anda adalah...",
+    "options": [
+      "Mengirimkan sebagian contoh soal mirip draf asli karena ia rekan akrab yang sedang membutuhkan promosi jabatan.",
+      "Menolak permintaan bocoran draf soal dengan sopan sambil mengingatkan bahwa materi ujian bersifat rahasia negara.",
+      "Tidak memberikan draf soal ujian, tetapi memberi gambaran topik tersulit secara lisan agar ia tidak terlalu cemas.",
+      "Menolak tegas secara santun, menjaga kerahasiaan berkas, mengarahkannya ke kisi-kisi resmi, dan memperketat akses file ujian."
+    ],
+    "answer": 3,
+    "scores": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Kredibilitas seleksi internal bergantung pada kerahasiaan penuh bahan ujian tanpa pengecualian bagi teman dekat.\n• Selain menolak tegas dengan santun dan mengarahkan ke kisi-kisi resmi yang adil untuk semua peserta, Anda juga memastikan keamanan akses berkas tetap terjaga.\n• Memberi petunjuk lisan tentang soal tersulit tetap merusak asas keadilan seleksi.",
+    "tip": "Data seleksi bersifat rahasia mutlak: tolak halus, arahkan ke kisi-kisi resmi yang terbuka untuk semua, dan jaga keamanan berkas."
+  },
+  {
+    "id": "MSK-84",
+    "subtopic": "Integritas (Konflik Kepentingan Penilaian · Level 2–3)",
+    "question": "Anda ditunjuk masuk tim penilai nominasi 'Pegawai Teladan Tahun Ini' tingkat instansi. Saat daftar kandidat final diterima, salah satu finalis adalah sahabat akrab Anda yang juga menjadi mitra usaha keluarga di luar kantor. Langkah paling tepat adalah...",
+    "options": [
+      "Tetap bertahan menilai seluruh finalis sambil berusaha keras memisahkan kedekatan pribadi dari rubrik penilaian resmi.",
+      "Melaporkan hubungan dekat tersebut tertulis kepada ketua tim dan mengajukan mundur dari penilaian kandidat itu.",
+      "Tetap ikut menilai seluruh kandidat lain secara objektif, namun meminta ketua tim mengambil alih skor khusus untuk sahabat Anda.",
+      "Memberikan skor sedikit lebih rendah kepada sahabat Anda agar rekan penilai lain tidak menaruh curiga."
+    ],
+    "answer": 1,
+    "scores": [
+      2,
+      4,
+      3,
+      1
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Adanya hubungan sahabat dekat sekaligus mitra usaha keluarga menimbulkan konflik kepentingan nyata dalam penilaian.\n• Melapor secara transparan dan tertulis lalu mengundurkan diri dari penilaian kandidat tersebut menjaga kepercayaan semua pihak terhadap hasil seleksi.\n• Menurunkan skor secara sengaja justru sama tidak objektifnya dengan menaikkan skor.",
+    "tip": "Konflik kepentingan tidak diselesaikan dengan janji 'saya pasti objektif': laporkan tertulis dan tarik diri dari penilaian terkait!"
+  },
+  {
+    "id": "MSK-85",
+    "subtopic": "Integritas (Verifikasi SPJ Perjalanan Dinas · Level 2)",
+    "question": "Saat memeriksa berkas pertanggungjawaban (SPJ) perjalanan dinas luar kota sebelum diserahkan ke bagian keuangan, Anda menemukan tiket pulang seorang anggota tim tertera kelas lebih mahal daripada bukti pemesanan asli yang sempat ia kirim di grup koordinasi. Tindakan Anda adalah...",
+    "options": [
+      "Menahan pengajuan berkas SPJ seluruh tim sementara waktu dan langsung melaporkan dugaan penggelembungan tiket ke inspektorat.",
+      "Tetap meloloskan dokumen tiket yang nominalnya lebih tinggi agar proses pencairan biaya perjalanan dinas tim tidak tertunda.",
+      "Mengonfirmasi selisih tiket ke rekan terkait secara pribadi dan meminta perbaikan SPJ sesuai biaya riil.",
+      "Menyerahkan berkas SPJ apa adanya ke bagian keuangan karena pemeriksaan keabsahan tiket menjadi kewenangan verifikator keuangan."
+    ],
+    "answer": 2,
+    "scores": [
+      3,
+      1,
+      4,
+      2
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Prinsip SPJ perjalanan dinas adalah bukti pengeluaran riil (at cost) dan akuntabel.\n• Mengklarifikasi secara pribadi terlebih dahulu memberi ruang cek fakta (bisa jadi ada perubahan jadwal resmi atau kesalahan lampiran) sekaligus memastikan berkas diperbaiki sesuai biaya nyata sebelum diajukan.\n• Langsung membiarkannya lolos demi kecepatan pencairan berisiko menjadi temuan audit.",
+    "tip": "Temukan selisih di SPJ? Cek fakta langsung dengan sopan dan pastikan dokumen diperbaiki sesuai bukti pengeluaran riil."
+  },
+  {
+    "id": "MSK-86",
+    "subtopic": "Kerja Sama (Anggota Tim Pasif · Level 2)",
+    "question": "Dalam tim penyusunan profil kinerja instansi beranggotakan lima orang, satu rekan terus menunda bagian tugasnya tanpa kabar jelas dan jarang berkontribusi di diskusi rapat, sehingga beban penyusunan mulai menumpuk pada anggota lain menjelang tenggat minggu depan. Langkah terbaik Anda adalah...",
+    "options": [
+      "Membiarkan bagian tugasnya kosong hingga hari pengumpulan agar pimpinan melihat langsung siapa yang kurang berkontribusi.",
+      "Mengajaknya berdiskusi pribadi menggali kendala, menyepakati target harian yang jelas, dan melaporkan progres ke ketua tim.",
+      "Mengingatkannya secara terbuka di grup proyek mengenai jadwal tenggat agar ia segera menuntaskan porsi tugasnya.",
+      "Langsung membagi ulang sisa tugasnya kepada tiga anggota tim yang paling aktif supaya tenggat minggu depan tetap aman."
+    ],
+    "answer": 1,
+    "scores": [
+      1,
+      4,
+      3,
+      2
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Mengajak bicara empat mata terlebih dahulu membantu mencari tahu apakah ia menghadapi kendala teknis, beban lain, atau kurang paham arahan.\n• Menyepakati target harian yang terukur lalu melaporkan perkembangan ke ketua tim menyelesaikan masalah tanpa merusak kekompakan.\n• Membiarkan bagiannya kosong merugikan hasil bersama, sedangkan mengambil alih diam-diam membuat pola pasif berulang.",
+    "tip": "Hadapi rekan tim pasif: ajak bicara pribadi untuk cek kendala, sepakati target kecil yang jelas, dan koordinasikan ke ketua tim."
+  },
+  {
+    "id": "MSK-87",
+    "subtopic": "Kerja Sama (Bentrok Jadwal Antar-Subbagian · Level 2–3)",
+    "question": "Subbagian Anda dan Subbagian Umum sama-sama membutuhkan ruang aula utama serta operator multimedia pada hari yang sama—satu untuk bimbingan teknis aplikasi bagi kecamatan, satunya untuk sosialisasi pengelolaan aset daerah yang juga berjadwal ketat. Langkah kolaboratif terbaik adalah...",
+    "options": [
+      "Mengajukan penjadwalan ulang kegiatan bimbingan teknis subbagian Anda ke pekan depan tanpa berunding agar tidak terjadi konflik.",
+      "Meminta bantuan kepala bagian menentukan subbagian mana yang berhak memakai aula utama berdasarkan urutan pengajuan surat peminjaman.",
+      "Mempertahankan hak pakai aula utama karena kegiatan Anda menyangkut layanan digital seluruh kecamatan.",
+      "Berdiskusi cepat dengan PIC subbagian lain untuk mengatur pembagian sesi waktu atau opsi ruang cadangan bersama."
+    ],
+    "answer": 3,
+    "scores": [
+      3,
+      2,
+      1,
+      4
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Ego subbagian hanya memperpanjang bentrokan jadwal dan menghambat dua agenda penting instansi sekaligus.\n• Duduk bersama PIC subbagian lain untuk mencari solusi berbagi sesi (misalnya pagi dan siang) atau memanfaatkan ruang cadangan plus operator bergantian menghasilkan kesepakatan win-win.\n• Kedua kegiatan tetap terlaksana tepat waktu dengan semangat satu instansi.",
+    "tip": "Jadwal dan fasilitas bentrok antar-unit? Cari skema berbagi sesi atau alternatif ruang bersama PIC terkait, bukan adu kepentingan!"
+  },
+  {
+    "id": "MSK-88",
+    "subtopic": "Kerja Sama (Mitigasi Rekan Inti Sakit · Level 2)",
+    "question": "Sehari sebelum paparan evaluasi program prioritas di hadapan pimpinan eselon II, rekan inti yang memegang seluruh analisis data dan dijadwalkan menjadi penyaji utama mendadak dirawat di rumah sakit sehingga tidak bisa hadir besok pagi. Tindakan tim paling tepat adalah...",
+    "options": [
+      "Berkoordinasi dengan ketua tim membagi peran pengganti, memelajari bahan paparannya, dan latihan singkat.",
+      "Mengajukan permohonan penundaan jadwal paparan evaluasi ke sekretariat pimpinan sampai kondisi kesehatan rekan tersebut pulih kembali.",
+      "Menghubungi rekan yang sedang dirawat untuk meminta penjelasan singkat poin kunci sebelum Anda mengambil alih seluruh presentasi sendiri.",
+      "Tetap hadir di ruang rapat besok pagi hanya membacakan salindia seadanya sambil menjelaskan bahwa penyaji utama mendadak sakit."
+    ],
+    "answer": 0,
+    "scores": [
+      4,
+      2,
+      3,
+      1
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Di situasi darurat tim, rasa tanggung jawab kolektif terlihat dari kesigapan membagi peran pengganti bersama ketua tim.\n• Mempelajari bahan analisis secara teliti lalu melakukan simulasi singkat menjaga mutu paparan tanpa perlu mengganggu rekan yang sedang dirawat.\n• Membaca seadanya atau langsung minta tunda tanpa ikhtiar menunjukkan rendahnya kesiapan kolaborasi.",
+    "tip": "Rekan inti mendadak berhalangan? Cepat koordinasi bagi peran pengganti, kuasai materinya bersama, dan pastikan agenda tetap mulus."
+  },
+  {
+    "id": "MSK-89",
+    "subtopic": "Kerja Sama (Sinergi Gaya Kerja Lintas Generasi · Level 2)",
+    "question": "Dalam satu tim pembaruan SOP layanan, rekan senior terbiasa menyusun revisi lewat dokumen cetak bercatatan tangan saat rapat tatap muka, sedangkan rekan junior ingin langsung memakai dokumen kolaboratif daring; perdebatan cara kerja ini membuat draf tersendat. Langkah Anda adalah...",
+    "options": [
+      "Mendukung dokumen kolaboratif daring secara penuh karena cara cetak dinilai tidak sesuai perkembangan zaman.",
+      "Membuat panduan penggunaan dokumen daring lalu mendampingi rekan senior secara bertahap agar seluruh tim memakai satu alat.",
+      "Mengusulkan alur hibrida: catatan rapat direkap ke dokumen daring bersama dengan ringkasan cetak sebelum pembahasan.",
+      "Membagi penyusunan draf menjadi dua berkas terpisah lalu menggabungkan keduanya menjelang akhir pekan."
+    ],
+    "answer": 2,
+    "scores": [
+      1,
+      3,
+      4,
+      2
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Fokus utama tim adalah selesainya pembaruan SOP secara berkualitas, bukan memaksakan satu gaya kerja semata.\n• Menggabungkan kekuatan keduanya—dokumen induk tetap daring agar rapi dan cepat dilacak, sambil menyediakan ringkasan cetak bagi rekan senior saat rapat—membuat semua anggota berkontribusi nyaman.\n• Memisahkan draf justru berisiko menimbulkan versi ganda yang membingungkan.",
+    "tip": "Beda gaya kerja senior vs junior? Rancang alur jembatan yang nyaman bagi semua pihak tanpa mengorbankan kecepatan tim."
+  },
+  {
+    "id": "MSK-90",
+    "subtopic": "Kerja Sama (Berbagi Apresiasi Tim · Level 2)",
+    "question": "Setelah proyek pembenahan basis data arsip selesai lebih cepat dari jadwal, pimpinan memuji Anda secara terbuka di rapat besar seolah seluruh keberhasilan berasal dari kerja Anda sendiri, padahal ada tiga rekan tim lain yang berkontribusi besar di balik layar. Sikap Anda adalah...",
+    "options": [
+      "Menghampiri pimpinan seusai rapat untuk menyampaikan bahwa keberhasilan proyek turut dibantu beberapa rekan.",
+      "Tersenyum menerima seluruh pujian pimpinan karena sebagai koordinator harian Anda paling sering melapor.",
+      "Menerima pujian pimpinan di rapat, lalu mentraktir makan siang ketiga rekan tim sebagai tanda terima kasih.",
+      "Berterima kasih atas apresiasi pimpinan, lalu langsung menyebutkan peran penting ketiga rekan tim secara terbuka di forum."
+    ],
+    "answer": 3,
+    "scores": [
+      2,
+      1,
+      3,
+      4
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Mengakui kontribusi rekan secara terbuka di hadapan pimpinan dan peserta rapat membangun kepercayaan serta loyalitas tim yang kuat.\n• Sikap ini menunjukkan kematangan kolaborasi: keberhasilan proyek adalah milik tim, bukan klaim pribadi.\n• Hanya mengucapkan terima kasih di belakang layar membuat kontribusi nyata rekan tidak terlihat oleh organisasi.",
+    "tip": "Saat dipuji atas kerja tim, selalu kembalikan apresiasi secara terbuka dengan menyebut peran rekan-rekan Anda!"
+  },
+  {
+    "id": "MSK-91",
+    "subtopic": "Komunikasi (Klarifikasi Informasi Keliru · Level 2–3)",
+    "question": "Beredar poster tidak resmi di media sosial lokal yang menyebut layanan pengurusan surat rekomendasi di instansi Anda kini dikenakan biaya administrasi tambahan, sehingga sejumlah warga di ruang tunggu mulai gaduh dan mempertanyakannya ke loket. Langkah komunikasi paling tepat adalah...",
+    "options": [
+      "Menenangkan warga dengan bukti tarif resmi Rp0 di loket dan segera berkoordinasi dengan humas merilis klarifikasi.",
+      "Menjelaskan langsung kepada warga di ruang tunggu bahwa poster itu tidak benar sambil memasang pengumuman cetak di pintu masuk.",
+      "Meminta warga mengabaikan kabar media sosial dan menunggu terbitnya surat edaran resmi pimpinan mengenai standar biaya layanan.",
+      "Menegaskan warga seharusnya memeriksa keaslian sumber terlebih dahulu sebelum mempercayai unggahan daring."
+    ],
+    "answer": 0,
+    "scores": [
+      4,
+      3,
+      2,
+      1
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Informasi keliru soal biaya layanan bisa langsung menurunkan kepercayaan publik dan memicu keresahan di loket.\n• Menenangkan warga di tempat memakai bukti resmi (standar biaya Rp0) menyelesaikan kegaduhan seketika, sementara koordinasi dengan humas untuk merilis klarifikasi memutus penyebaran hoaks di media sosial.\n• Menyalahkan warga karena termakan hoaks justru memperkeruh suasana.",
+    "tip": "Luruskan informasi salah dua arah: tenangkan warga di loket dengan bukti resmi + rilis klarifikasi cepat lewat humas."
+  },
+  {
+    "id": "MSK-92",
+    "subtopic": "Komunikasi (Menyampaikan Penundaan Jujur · Level 2–3)",
+    "question": "Integrasi modul laporan keuangan yang Anda koordinasikan dipastikan mundur empat hari kerja dari jadwal awal karena perubahan antarmuka sistem dari instansi pusat yang baru diumumkan kemarin, sementara pimpinan berharap sistem tayang pekan ini. Cara komunikasi paling efektif adalah...",
+    "options": [
+      "Menunggu dua hari lagi sambil mengebut penyesuaian teknis, baru melapor bila integrasi benar-benar gagal tayang.",
+      "Tetap meluncurkan modul sesuai jadwal pekan ini meski pengiriman data ke sistem pusat belum tersambung penuh.",
+      "Segera melapor jujur ke pimpinan disertai kronologi kendala pusat, opsi mitigasi sementara, dan jadwal tayang baru yang realistis.",
+      "Menyampaikan kabar penundaan secara terbuka ke pimpinan lewat laporan singkat begitu jadwal pusat dipastikan."
+    ],
+    "answer": 2,
+    "scores": [
+      2,
+      1,
+      4,
+      3
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Pimpinan membutuhkan peringatan dini yang jujur agar dapat menyesuaikan komunikasi ke pemangku kepentingan lain.\n• Menyampaikan kabar penundaan secara transparan sekaligus membawa solusi sementara dan jadwal baru yang realistis menunjukkan profesionalisme komunikasi.\n• Menunda laporan hingga menit terakhir membuat pimpinan kehilangan ruang antisipasi.",
+    "tip": "Kabar buruk jangan ditunda: lapor cepat dengan fakta objektif + opsi mitigasi + usulan jadwal baru yang realistis!"
+  },
+  {
+    "id": "MSK-93",
+    "subtopic": "Komunikasi (Menengahi Debat Teknis Panas · Level 2–3)",
+    "question": "Saat rapat koordinasi lintas unit membahas standar pencadangan data harian, dua perwakilan teknis berdebat keras dengan nada meninggi mengenai metode enkripsi dan jadwal pencadangan hingga peserta rapat lain terdiam dan diskusi menemui jalan buntu. Tindakan komunikasi terbaik Anda adalah...",
+    "options": [
+      "Meminta jeda istirahat lima menit agar emosi kedua perwakilan mereda sebelum forum melanjutkan pembahasan agenda berikutnya.",
+      "Menengahi dengan tenang, merangkum inti usulan keduanya di papan, lalu mengajak menyepakati kriteria uji.",
+      "Memotong pembicaraan keduanya secara tegas dan langsung menyatakan dukungan kepada usulan yang terdengar paling aman secara teknis.",
+      "Mengalihkan pembicaraan sementara ke agenda rapat lain lalu menunda keputusan standar pencadangan data ke pertemuan pekan depan."
+    ],
+    "answer": 1,
+    "scores": [
+      3,
+      4,
+      1,
+      2
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Ketika debat teknis memanas, merangkum poin penting dari kedua belah pihak secara netral membuat mereka merasa didengar dan menurunkan ketegangan.\n• Mengajak forum menyepakati kriteria penilaian objektif (misalnya keamanan, waktu henti, dan kapasitas) mengembalikan diskusi dari adu gengsi ke pencarian solusi.\n• Memihak salah satu secara sepihak justru mempertajam kubu.",
+    "tip": "Tengahi debat panas: tenang & netral, rangkum inti kedua argumen, lalu arahkan ke kriteria evaluasi objektif."
+  },
+  {
+    "id": "MSK-94",
+    "subtopic": "Komunikasi (Bahasa Sederhana Tanpa Jargon · Level 2)",
+    "question": "Seorang pelaku usaha mikro dari desa datang ke meja konsultasi untuk menanyakan syarat pemenuhan perizinan berusaha berbasis risiko yang di dalam peraturan resmi dipenuhi istilah hukum dan kode klasifikasi baku yang sulit ia pahami. Cara menjelaskan paling efektif adalah...",
+    "options": [
+      "Menyarankannya membuka portal perizinan daring atau meminta bantuan pendamping desa yang lebih paham istilahnya.",
+      "Membacakan pasal-pasal peraturan relevan secara perlahan agar informasi tetap sesuai bunyi resmi aturan.",
+      "Menjelaskan alur pengurusan secara pelan memakai bahasa sederhana lalu memberinya brosur ringkas syarat perizinan untuk dibawa pulang.",
+      "Menerjemahkan syarat ke bahasa sehari-hari dengan contoh jenis usahanya, menuliskan daftar cek, lalu mengecek pemahamannya."
+    ],
+    "answer": 3,
+    "scores": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Komunikasi efektif diukur dari seberapa jelas penerima pesan memahaminya, bukan seberapa fasih petugas mengutip istilah hukum.\n• Menggunakan contoh konkret sesuai usaha warga, menuliskan daftar cek sederhana, dan memastikan kembali apakah ada bagian yang masih membingungkan menjamin warga pulang dengan langkah jelas.\n• Hanya membacakan pasal aturan membuat warga awam tetap kebingungan.",
+    "tip": "Jelaskan aturan rumit ke warga awam: hindari jargon, pakai contoh nyata usahanya, tuliskan daftar cek, dan cek ulang pemahamannya!"
+  },
+  {
+    "id": "MSK-95",
+    "subtopic": "Komunikasi (Pembaruan Progres Proaktif · Level 2)",
+    "question": "Anda bertanggung jawab mengirimkan kompilasi data evaluasi kinerja dari delapan unit daerah paling lambat pukul 16.00 hari ini. Pada pukul 13.30, listrik di dua unit daerah padam sehingga pengiriman data mereka tertunda sekitar dua jam dari rencana semula. Tindakan komunikasi terbaik adalah...",
+    "options": [
+      "Segera mengabari penerima laporan mengenai kendala dua unit, mengirim enam data siap dulu, dan memberi estimasi susulan.",
+      "Menunggu hingga pukul 15.45 untuk memastikan apakah listrik dua unit daerah tersebut sudah menyala sebelum memberi kabar keterlambatan.",
+      "Mengirimkan pesan pemberitahuan singkat kepada atasan bahwa laporan kompilasi kemungkinan besar baru lengkap sekitar pukul 18.00 nanti.",
+      "Mengirimkan enam data siap tepat pukul 16.00 tanpa catatan lalu menyusulkan dua data lainnya besok pagi."
+    ],
+    "answer": 0,
+    "scores": [
+      4,
+      2,
+      3,
+      1
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Komunikasi proaktif saat kendala terjadi memberi kepastian bagi pihak yang menunggu data agar tetap bisa mulai bekerja.\n• Mengirim enam data yang sudah siap lebih dulu disertai kejelasan status dan estimasi jam masuk untuk dua unit tersisa menunjukkan tanggung jawab sekaligus ketanggapan.\n• Menunggu hingga mendekati tenggat membuat penerima laporan panik tanpa persiapan.",
+    "tip": "Ada kendala tak terduga? Jangan menunggu tenggat mepet: kabari lebih awal, kirim progres yang siap, dan beri estimasi jelas."
+  },
+  {
+    "id": "MSK-96",
+    "subtopic": "Orientasi pada Hasil (Percepatan Capaian SLA · Level 2–3)",
+    "question": "Pada evaluasi akhir semester I, capaian ketepatan waktu penyelesaian berkas (SLA) unit Anda baru menyentuh 74% dari target minimal 90%, sementara serapan kegiatan pendampingan lapangan masih rendah akibat penjadwalan yang belum sinkron. Langkah perbaikan paling tepat adalah...",
+    "options": [
+      "Meningkatkan jam lembur tim pada dua bulan awal semester II sekaligus mempercepat pengiriman surat undangan kegiatan pendampingan.",
+      "Menyusun nota penjelasan kepada pimpinan mengenai kendala operasional semester I agar target SLA tahunan dapat direvisi lebih realistis.",
+      "Tetap menjalankan pola kerja seperti semester I sambil berharap jumlah berkas masuk di semester II menurun sehingga SLA naik sendiri.",
+      "Memetakan titik hambat berkas, menyusun jadwal percepatan terukur, dan memantau capaian mingguan bersama tim."
+    ],
+    "answer": 3,
+    "scores": [
+      3,
+      2,
+      1,
+      4
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Target yang tertinggal tidak cukup diselesaikan dengan sekadar lembur tanpa tahu akar keterlambatannya.\n• Memetakan titik macet (bottleneck) pada alur berkas, menata ulang jadwal pendampingan agar sinkron, dan memasang pantauan mingguan mendorong capaian kembali ke jalur 90% secara terukur.\n• Meminta penurunan target sebelum berupaya memperbaiki proses bertentangan dengan orientasi hasil.",
+    "tip": "Capaian di bawah target? Cari dulu titik macetnya, buat rencana percepatan realistis, dan evaluasi rutin tiap pekan!"
+  },
+  {
+    "id": "MSK-97",
+    "subtopic": "Orientasi pada Hasil (Mitigasi Keterlambatan Mitra · Level 2–3)",
+    "question": "Lima hari sebelum peluncuran loket layanan mandiri di kantor pelayanan, vendor pemasok perangkat kios anjungan mengabarkan pengiriman tiga unit layar sentuh tertunda akibat kendala logistik antarpulau sehingga berisiko menggagalkan jadwal peluncuran. Langkah terbaik Anda adalah...",
+    "options": [
+      "Menyerahkan penyelesaian keterlambatan kepada PPK karena urusan logistik vendor bukan tugas operasional Anda.",
+      "Menyiapkan unit cadangan sementara agar peluncuran tetap berjalan, memantau pengiriman vendor, dan mencatat evaluasinya.",
+      "Menekan pihak vendor secara tertulis agar segera mengirim perangkat lewat jalur udara cepat sesuai sanksi keterlambatan kontrak.",
+      "Mengusulkan penundaan peluncuran loket mandiri sampai seluruh perangkat baru tiba dan selesai diuji lengkap."
+    ],
+    "answer": 1,
+    "scores": [
+      1,
+      4,
+      3,
+      2
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Orientasi pada Hasil menekankan pencarian jalan keluar agar manfaat layanan tetap terwujud sesuai jadwal tanpa mengabaikan akuntabilitas vendor.\n• Memanfaatkan perangkat cadangan sementara (misalnya komputer loket yang dikonfigurasi mode kios) menjaga peluncuran tetap sukses, sambil tetap memantau komitmen vendor dan mencatat evaluasi kontrak.\n• Pasrah menunda atau lepas tangan membuat masyarakat kehilangan jadwal layanan yang dijanjikan.",
+    "tip": "Mitra terlambat mengancam jadwal? Siapkan rencana cadangan agar target tetap jalan + kawal komitmen dan evaluasi kontraknya."
+  },
+  {
+    "id": "MSK-98",
+    "subtopic": "Orientasi pada Hasil (Ketelitian Saat Volume Tinggi · Level 2)",
+    "question": "Menjelang penutupan periode pendaftaran bantuan pemberdayaan masyarakat, jumlah berkas daring yang harus diverifikasi tim Anda melonjak tiga kali lipat selama tiga hari berturut-turut sehingga kelelahan petugas mulai memicu risiko salah input data. Langkah terbaik Anda adalah...",
+    "options": [
+      "Mengingatkan seluruh anggota tim agar tetap berhati-hati walaupun kecepatan verifikasi sedikit melambat.",
+      "Meneruskan verifikasi secepat mungkin demi mengejar antrean masuk, lalu menjadwalkan pemeriksaan ulang seluruh data setelah penutupan.",
+      "Menerapkan daftar cek cepat, membagi blok kerja bergantian, dan melakukan pengecekan acak berkas sebelum disahkan.",
+      "Meloloskan berkas yang tampak lengkap di halaman depan tanpa mengecek lampiran rinci agar seluruh pendaftar terproses hari itu juga."
+    ],
+    "answer": 2,
+    "scores": [
+      3,
+      2,
+      4,
+      1
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Saat beban input membludak, menjaga akurasi membutuhkan sistem pengaman kerja, bukan sekadar imbauan lisan.\n• Daftar cek ringkas, rotasi istirahat singkat untuk menjaga fokus, dan sampling pengecekan silang memastikan kecepatan serta kualitas data sama-sama terjaga.\n• Memeriksa ulang setelah penutupan berisiko meloloskan data keliru ke tahap penyaluran.",
+    "tip": "Beban input membludak? Pasang daftar cek + atur blok fokus bergantian + cek silang sampel agar cepat sekaligus akurat!"
+  },
+  {
+    "id": "MSK-99",
+    "subtopic": "Orientasi pada Hasil (Efisiensi Laporan Tanpa Biaya · Level 2–3)",
+    "question": "Setiap pekan staf di unit Anda harus menyalin ulang angka yang sama ke empat format laporan berbeda untuk pimpinan, sekretariat, dan papan informasi secara manual, padahal tidak ada anggaran untuk membeli aplikasi pelaporan baru. Inisiatif paling bernilai tambah adalah...",
+    "options": [
+      "Merancang satu lembar data induk gratis berbasis spreadsheet tertaut ke empat templat, mengujinya, lalu mengusulkan ke atasan.",
+      "Tetap menyalin data secara manual ke empat format tersebut karena belum ada anggaran pembelian aplikasi.",
+      "Mengusulkan ke sekretariat agar menyederhanakan tiga format laporan lain dan memakai satu templat saja.",
+      "Membuat rumus tautan antarsheet di berkas kerja pribadi agar laporan bagian Anda selesai lebih cepat."
+    ],
+    "answer": 0,
+    "scores": [
+      4,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Keterbatasan anggaran bukan halangan untuk berinovasi dalam meningkatkan efisiensi dan akurasi kerja.\n• Membangun satu sumber data induk di spreadsheet gratis yang otomatis terhubung ke empat templat menghilangkan pekerjaan ganda dan mencegah salah salin, lalu diuji sebelum diusulkan dipakai bersama unit.\n• Memakai inovasi hanya untuk diri sendiri tidak mengangkat produktivitas tim.",
+    "tip": "Efisiensi tanpa biaya: buat satu sumber data induk tertaut (single source of truth), uji akurasinya, lalu ajukan jadi standar unit!"
+  },
+  {
+    "id": "MSK-100",
+    "subtopic": "Orientasi pada Hasil (Menuntaskan Target Saat Alat Rusak · Level 2)",
+    "question": "Dua hari menjelang batas akhir digitalisasi dan validasi 600 berkas penetapan kinerja pegawai, dua pemindai dokumen utama di ruangan Anda rusak mendadak dan perbaikan dari teknisi baru bisa dilakukan pekan depan. Tindakan paling berorientasi pada hasil adalah...",
+    "options": [
+      "Melaporkan kerusakan alat kepada atasan lalu meminta perpanjangan batas waktu digitalisasi berkas selama satu minggu ke depan.",
+      "Meminjam pemindai unit lain lewat koordinasi resmi, membagi giliran kerja tim, dan mengawal target tuntas.",
+      "Menggunakan aplikasi pemindai di ponsel pribadi secara langsung untuk memindai seluruh berkas pegawai agar pekerjaan tidak berhenti.",
+      "Menunggu teknisi menyelesaikan perbaikan pemindai utama terlebih dahulu karena hasil pindaian alat lain dikhawatirkan kurang seragam."
+    ],
+    "answer": 1,
+    "scores": [
+      2,
+      4,
+      3,
+      1
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Kerusakan fasilitas tidak boleh langsung menghentikan target penting jika masih ada sumber daya alternatif di dalam instansi.\n• Berkoordinasi resmi meminjam pemindai unit lain yang sedang longgar serta mengatur giliran pemindaian menjaga kualitas dokumen, keamanan data pegawai, dan ketepatan waktu target.\n• Memindai dokumen kepegawaian memakai ponsel pribadi berisiko dari sisi kerahasiaan data.",
+    "tip": "Alat utama rusak jelang tenggat? Cari sumber daya cadangan resmi di instansi, atur giliran tim, dan jaga keamanan data!"
+  },
+  {
+    "id": "MSK-101",
+    "subtopic": "Pelayanan Publik (Kesalahan Data Sistem Layanan · Level 2)",
+    "question": "Seorang warga datang ke loket dengan nada tinggi karena nama dan tanggal lahir pada surat keterangan yang baru diterbitkan sistem instansi Anda tercetak keliru, padahal berkas aslinya benar dan dokumen itu harus segera dipakai mendaftar beasiswa anaknya. Sikap paling tepat adalah...",
+    "options": [
+      "Meminta maaf dengan tenang atas ketidaknyamanan tersebut dan langsung memproses pencetakan ulang sesuai prosedur perbaikan reguler.",
+      "Meminta warga menurunkan nada bicaranya terlebih dahulu dan kembali mengambil antrean perbaikan seperti pemohon lainnya.",
+      "Meminta maaf tulus, memverifikasi berkas asli, memprioritaskan cetak ulang perbaikan hari itu, lalu melaporkan bug sistem.",
+      "Menjelaskan bahwa kesalahan berasal dari galat sistem otomatis bukan petugas loket, lalu memintanya mengisi formulir revisi baru."
+    ],
+    "answer": 2,
+    "scores": [
+      3,
+      1,
+      4,
+      2
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Karena kesalahan berasal dari sistem instansi dan dokumen mendesak untuk beasiswa, warga berhak atas permintaan maaf yang tulus serta pemulihan layanan segera tanpa dibebani antrean ulang.\n• Setelah menuntaskan perbaikan hari itu juga, Anda melaporkan kendala sistem ke tim teknis agar warga lain tidak mengalami masalah serupa.\n• Melempar kesalahan ke sistem tidak menyelesaikan kegelisahan warga.",
+    "tip": "Jika kesalahan ada di pihak sistem instansi: minta maaf tulus + perbaiki cepat sebagai prioritas + laporkan akar error-nya!"
+  },
+  {
+    "id": "MSK-102",
+    "subtopic": "Pelayanan Publik (Lonjakan Antrean Jam Sibuk · Level 2–3)",
+    "question": "Pada Senin pagi pukul 09.30, jumlah pemohon di ruang pelayanan membludak dua kali lipat dari kapasitas kursi tunggu akibat beredarnya tenggat program daerah, sehingga antrean meluber hingga selasar dan sebagian warga mulai gelisah. Langkah pelayanan terbaik adalah...",
+    "options": [
+      "Tetap memproses antrean satu per satu seperti biasa tanpa mengubah alur agar aturan layanan tetap tertib.",
+      "Mengumumkan permohonan maaf lewat pengeras suara lalu meminta warga tetap bersabar menunggu antrean.",
+      "Membatasi pengambilan nomor antrean mulai pukul 10.30 agar seluruh berkas masuk rampung sebelum jam pulang.",
+      "Mengatur ulang alur tunggu, memilah berkas cepat di depan, menginformasikan estimasi waktu, dan mengusulkan loket tambahan."
+    ],
+    "answer": 3,
+    "scores": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Lonjakan antrean membutuhkan manajemen arus yang tanggap agar warga tetap merasa diperhatikan dan tertib.\n• Memilah keperluan cepat (seperti cek kelengkapan berkas) di depan mencegah antrean tersumbat, sementara informasi estimasi waktu dan usulan loket bantuan meredakan kegelisahan warga.\n• Menutup antrean sepihak di pagi hari mengecewakan warga yang sudah datang jauh.",
+    "tip": "Antrean membludak di jam sibuk? Kelola arus (pilah layanan cepat), beri estimasi jelas, dan ajukan dukungan loket tambahan."
+  },
+  {
+    "id": "MSK-103",
+    "subtopic": "Pelayanan Publik (Kebutuhan Kemanusiaan Mendesak · Level 2–3)",
+    "question": "Lima belas menit sebelum loket tutup pukul 16.00, seorang ibu dari desa terpencil datang memohon penerbitan surat keterangan pendukung rujukan pengobatan darurat anaknya yang berangkat subuh besok, namun satu fotokopi lampirannya tertinggal meski fotonya tersimpan jelas di ponsel. Tindakan terbaik Anda adalah...",
+    "options": [
+      "Membantu mencetak lampiran dari foto ponselnya sesuai syarat verifikasi dan menuntaskan surat rujukan dengan empati.",
+      "Menerima berkasnya hari ini sebagai titipan antrean prioritas pertama agar surat keterangannya bisa diambil keesokan pagi pukul 08.00.",
+      "Memeriksa berkas lain yang sudah lengkap terlebih dahulu, lalu mengarahkannya mencari tempat fotokopi terdekat sebelum jam tutup.",
+      "Menolak permohonan secara sopan karena syarat fotokopi fisik belum lengkap saat jam loket hampir tutup."
+    ],
+    "answer": 0,
+    "scores": [
+      4,
+      2,
+      3,
+      1
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Pelayanan publik berorientasi kemanusiaan berarti membantu mempermudah warga tanpa melanggar keabsahan syarat.\n• Selama foto dokumen di ponsel jelas dan dapat diverifikasi, membantu mencetaknya di kantor lalu menuntaskan suratnya menyelamatkan jadwal pengobatan darurat sang anak.\n• Menyuruhnya mengambil besok pagi tidak menolong karena ia harus berangkat subuh.",
+    "tip": "Kasus kemanusiaan mendesak masih di jam kerja: hadirkan solusi praktis tanpa melanggar aturan agar warga benar-benar terbantu!"
+  },
+  {
+    "id": "MSK-104",
+    "subtopic": "Pelayanan Publik (Kendala Bahasa & Literasi · Level 2)",
+    "question": "Seorang nelayan lanjut usia datang mengurus pembaruan kartu layanan, tetapi ia kesulitan memahami kalimat formal berbahasa Indonesia pada formulir cetak serta ragu membaca petunjuk alur di papan pengumuman karena lebih terbiasa berkomunikasi memakai bahasa daerah setempat. Sikap paling tepat adalah...",
+    "options": [
+      "Membacakan pertanyaan formulir secara perlahan dengan suara jelas lalu memintanya membubuhkan tanda tangan di kolom persetujuan.",
+      "Mendampinginya dengan sabar memakai bahasa sederhana atau bantuan rekan berbahasa daerah hingga proses tuntas.",
+      "Mengisi seluruh kolom formulir secara cepat berdasarkan data KTP miliknya tanpa menjelaskan ulang rincian isian agar antrean lancar.",
+      "Menyarankan pemohon pulang terlebih dahulu untuk meminta anak atau tetangganya yang fasih membaca membantu mengisi formulir di rumah."
+    ],
+    "answer": 1,
+    "scores": [
+      3,
+      4,
+      1,
+      2
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Setiap warga berhak mendapat layanan yang ramah dan bermartabat tanpa hambatan bahasa maupun tingkat literasi.\n• Mendampingi dengan bahasa yang mudah dipahami—atau melibatkan rekan petugas yang menguasai bahasa daerah setempat—serta memastikan setiap isian dipahami warga mencerminkan pelayanan inklusif.\n• Mengisi tanpa menjelaskan ulang melanggar hak informasi pemohon.",
+    "tip": "Pemohon kesulitan bahasa atau membaca? Dampingi sabar dengan bahasa sederhana atau rekan berbahasa daerah sampai tuntas!"
+  },
+  {
+    "id": "MSK-105",
+    "subtopic": "Pelayanan Publik (Tindak Lanjut Penurunan SKM · Level 2–3)",
+    "question": "Hasil Survei Kepuasan Masyarakat (SKM) semester ini di unit layanan Anda turun dari 88,4 menjadi 79,6, dengan catatan keluhan terbanyak pada kejelasan estimasi waktu penyelesaian dan kurang ramahnya petugas di meja informasi. Langkah tindak lanjut terbaik adalah...",
+    "options": [
+      "Meninjau ulang metode penyebaran kuesioner SKM karena penurunan skor tajam diduga berasal dari responden yang sedang kecewa.",
+      "Menambahkan imbauan sopan di dekat kotak survei agar warga bersedia memberikan penilaian positif demi menjaga citra unit.",
+      "Menyusun rapat evaluasi internal unit guna menegur petugas meja informasi yang dinilai kurang ramah selama semester berjalan.",
+      "Menganalisis akar keluhan, memasang papan estimasi waktu jelas, mengadakan penyegaran sikap layanan, dan memantau tren SKM."
+    ],
+    "answer": 3,
+    "scores": [
+      2,
+      1,
+      3,
+      4
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Penurunan nilai SKM adalah cermin berharga untuk memperbaiki mutu layanan secara nyata, bukan dicari-cari pembenarannya.\n• Memperbaiki dua titik lemah secara konkret—transparansi estimasi waktu dan pelatihan penyegaran sikap ramah petugas—lalu memantau dampaknya pada survei berikutnya menunjukkan perbaikan berkelanjutan.\n• Meminta responden memberi nilai bagus justru mencederai integritas survei.",
+    "tip": "Nilai SKM turun? Bedah keluhan utamanya, lakukan perbaikan nyata pada sistem & sikap petugas, lalu pantau hasil perbaikannya!"
+  },
+  {
+    "id": "MSK-106",
+    "subtopic": "Pengembangan Diri & Orang Lain (Belajar Cepat AI & Analitik · Level 2–3)",
+    "question": "Anda baru ditugaskan mengolah ribuan komentar terbuka hasil survei layanan publik dalam waktu dua minggu, sementara instansi baru menyediakan perangkat analitik teks berbantuan kecerdasan buatan (AI) yang belum pernah Anda gunakan sebelumnya. Langkah terbaik yang Anda lakukan adalah...",
+    "options": [
+      "Mempelajari panduan dan batas keamanan datanya, menguji sampel kecil, memvalidasi hasil manual, lalu berbagi catatan ke tim.",
+      "Menonton tutorial singkat lalu langsung memproses seluruh komentar survei agar target dua minggu tercapai.",
+      "Meminta penugasan pengolahan teks dialihkan ke rekan TI sementara Anda fokus menyusun grafik angka saja.",
+      "Tetap mengelompokkan ribuan komentar secara manual di lembar kerja karena belum biasa memakai alat AI."
+    ],
+    "answer": 0,
+    "scores": [
+      4,
+      3,
+      2,
+      1
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Menguasai alat analitik dan AI baru dengan cepat menuntut kombinasi inisiatif belajar mandiri, kehati-hatian keamanan data, serta validasi akurasi hasil.\n• Mencoba dulu pada sampel kecil dan mencocokkan hasilnya secara manual mencegah kesalahan interpretasi, sementara berbagi panduan ringkas mengangkat kompetensi seluruh tim.\n• Menolak mencoba alat baru membuat kemampuan kerja tertinggal.",
+    "tip": "Belajar alat analitik/AI baru: pahami panduan & privasi data + uji sampel kecil + validasi manual + bagikan tipsnya ke tim!"
+  },
+  {
+    "id": "MSK-107",
+    "subtopic": "Pengembangan Diri & Orang Lain (Mendampingi Pegawai Mutasi · Level 2)",
+    "question": "Seorang pegawai pindahan dari unit administrasi umum baru bergabung di tim operasional Anda selama sebulan, namun ia terlihat kewalahan mengejar ritme penyelesaian tiket harian dan segan bertanya karena merasa sudah cukup lama menjadi ASN. Sikap paling suportif dari Anda adalah...",
+    "options": [
+      "Membiarkannya menyesuaikan diri secara alami karena sebagai pegawai senior ia semestinya cepat membaca ritme kerja unit baru.",
+      "Menyerahkan kumpulan dokumen SOP operasional unit secara lengkap agar ia dapat mempelajarinya sendiri pada waktu senggang.",
+      "Menawarkan sesi pendampingan hangat secara setara, berbagi alur cepat kerja, dan membangun ruang aman bertanya.",
+      "Mengambil alih sebagian tiket harian miliknya setiap sore tanpa banyak bertanya supaya beban kerjanya tidak terlalu menekan."
+    ],
+    "answer": 2,
+    "scores": [
+      1,
+      3,
+      4,
+      2
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Pegawai mutasi yang sudah berpengalaman sering merasa sungkan bertanya jika pendekatannya terkesan menggurui.\n• Pendekatan pendampingan yang hangat dan setara (peer coaching) sambil berbagi tips praktis alur tiket membuatnya nyaman belajar dan segera mencapai ritme tim.\n• Mengambil alih pekerjaannya tanpa membimbing justru membuatnya bergantung.",
+    "tip": "Dampingi pegawai mutasi dengan sikap hangat dan setara: ciptakan ruang aman bertanya + ajarkan tips praktis alur kerja!"
+  },
+  {
+    "id": "MSK-108",
+    "subtopic": "Pengembangan Diri & Orang Lain (Menyikapi Evaluasi Kinerja · Level 2)",
+    "question": "Dalam sesi dialog kinerja triwulanan, atasan menilai kualitas analisis rekomendasi pada dua laporan terakhir Anda masih di bawah ekspektasi karena terlalu deskriptif dan kurang menyertakan alternatif solusi yang terukur. Respons paling matang dari Anda adalah...",
+    "options": [
+      "Menyetujui catatan evaluasi atasan dengan lapang dada lalu berjanji memperbaiki bagian rekomendasi pada laporan triwulan berikutnya.",
+      "Menerima catatan terbuka, meminta contoh laporan acuan, menyusun rencana latihan analisis, dan minta umpan balik ulang.",
+      "Merasa penilaian itu terlalu keras lalu mengurangi inisiatif mengusulkan ide baru agar tidak disalahkan lagi.",
+      "Menjelaskan secara rinci bahwa keterbatasan waktu pengumpulan data kemarin membuat analisis belum bisa disusun terlalu mendalam."
+    ],
+    "answer": 1,
+    "scores": [
+      3,
+      4,
+      1,
+      2
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Evaluasi kinerja yang kurang memuaskan adalah titik awal paling efektif untuk naik kelas jika disikapi tanpa defensif.\n• Meminta contoh standar laporan yang diharapkan, melatih teknik analisis solusi terukur, lalu meminta tinjauan ulang pada draf berikutnya menunjukkan pola pikir bertumbuh (growth mindset).\n• Sekadar berjanji tanpa langkah belajar konkret jarang menghasilkan perubahan nyata.",
+    "tip": "Dapat catatan evaluasi kinerja? Jangan defensif: terima terbuka, minta contoh standar, latih kekurangannya, dan minta cek ulang!"
+  },
+  {
+    "id": "MSK-109",
+    "subtopic": "Pengembangan Diri & Orang Lain (Dokumentasi Keahlian Senior · Level 2–3)",
+    "question": "Seorang pegawai senior di unit Anda yang selama 15 tahun menjadi satu-satunya rujukan penanganan verifikasi kasus khusus dan arsip lama akan memasuki masa purnabakti empat bulan lagi, sementara hampir seluruh ilmunya belum terdokumentasi tertulis. Langkah proaktif terbaik adalah...",
+    "options": [
+      "Menunggu penunjukan resmi pegawai pengganti dari kepegawaian sebelum mulai menyusun dokumentasi ilmunya.",
+      "Mewawancarai pegawai senior tersebut secara informal di sela waktu istirahat lalu menyimpan catatannya sebagai pegangan pribadi Anda.",
+      "Meyakini sistem baru akan menggantikan metode lama sehingga ilmu arsip lama tidak perlu didokumentasikan.",
+      "Mengusulkan jadwal transfer ilmu terstruktur, mendokumentasikan kasus ke panduan, dan melibatkan kader pengganti."
+    ],
+    "answer": 3,
+    "scores": [
+      2,
+      3,
+      1,
+      4
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Hilangnya pengetahuan tacit saat pegawai senior pensiun adalah risiko besar bagi keberlanjutan kualitas layanan.\n• Menginisiasi jadwal transfer ilmu terstruktur selama empat bulan tersisa, menuangkannya ke panduan tertulis beserta contoh kasus nyata, dan mengajak calon pengganti belajar bersama menjadikan ilmu senior aset organisasi.\n• Menyimpannya hanya sebagai catatan pribadi tidak melindungi unit.",
+    "tip": "Pegawai kunci segera pensiun? Segera jadwalkan transfer ilmu + dokumentasikan kasus nyatanya menjadi panduan bersama unit!"
+  },
+  {
+    "id": "MSK-110",
+    "subtopic": "Pengembangan Diri & Orang Lain (Inisiasi Sharing Session · Level 2–3)",
+    "question": "Anda menyadari tiap anggota di unit kerja memiliki keunggulan keterampilan berbeda—ada yang mahir olah data, tata naskah dinas, hingga desain infografis—namun ketika salah satu cuti, rekan lain sering kesulitan menggantikan karena pengetahuan tidak merata. Inisiatif terbaik Anda adalah...",
+    "options": [
+      "Mengusulkan sesi berbagi keterampilan singkat 30 menit tiap pekan secara bergiliran disertai bank catatan praktis tim.",
+      "Mempertahankan spesialisasi yang ada karena tiap pegawai lebih efisien fokus pada keahlian masing-masing.",
+      "Mengajukan usulan anggaran pelatihan eksternal kepada bagian kepegawaian agar seluruh staf mendapat sertifikasi keterampilan yang seragam.",
+      "Membuat grup obrolan khusus tempat rekan kerja bisa saling menanyakan tips teknis saat mengalami kesulitan dalam pekerjaan harian."
+    ],
+    "answer": 0,
+    "scores": [
+      4,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Sesi belajar singkat mingguan (micro-learning) selama 30 menit tidak mengganggu jam layanan, bebas biaya, dan menumbuhkan budaya saling belajar antarpersonel.\n• Dilengkapi bank catatan praktis membuat ilmu tetap mudah diakses saat rekan sedang cuti atau ada pegawai baru masuk.\n• Ketergantungan pada satu individu membuat unit rapuh saat terjadi cuti mendadak.",
+    "tip": "Keahlian tim tidak merata? Inisiasi sesi berbagi singkat rutin bergiliran + simpan panduan praktisnya agar tim saling siap menggantikan."
+  },
+  {
+    "id": "MSK-111",
+    "subtopic": "Mengelola Perubahan (Penyesuaian Regulasi Pusat · Level 2–3)",
+    "question": "Kementerian pusat menerbitkan peraturan baru yang menyederhanakan syarat verifikasi layanan sekaligus mengubah masa berlaku dokumen mulai awal bulan depan, sehingga seluruh formulir, panduan loket, dan alur pemeriksaan di unit Anda harus segera disesuaikan. Langkah paling adaptif adalah...",
+    "options": [
+      "Membagikan salinan PDF peraturan baru ke grup unit agar tiap petugas loket menyesuaikan kerjanya sendiri.",
+      "Menunggu terbitnya petunjuk teknis daerah sebelum mulai menyentuh formulir dan alur layanan yang berjalan.",
+      "Memetakan pasal yang berubah, memperbarui draf formulir dan panduan loket, lalu menyelaraskannya bersama tim sebelum berlaku.",
+      "Tetap memakai formulir lama pada bulan pertama dengan menambahkan coretan koreksi manual di meja berkas."
+    ],
+    "answer": 2,
+    "scores": [
+      3,
+      2,
+      4,
+      1
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Perubahan regulasi pusat menuntut kesiapan transisi yang rapi sebelum tanggal berlaku tiba agar warga tidak menjadi korban kebingungan.\n• Memetakan poin perubahan, menyiapkan pembaruan formulir dan panduan loket, serta menyamakan pemahaman seluruh petugas memastikan implementasi berjalan seragam sejak hari pertama.\n• Membiarkan tiap petugas menafsirkan PDF sendiri memicu perbedaan standar layanan.",
+    "tip": "Regulasi pusat berubah cepat? Segera petakan dampaknya, perbarui perangkat kerja, dan samakan pemahaman tim sebelum tanggal berlaku."
+  },
+  {
+    "id": "MSK-112",
+    "subtopic": "Mengelola Perubahan (Transisi Aplikasi Baru Error Ringan · Level 2)",
+    "question": "Sejak minggu ini instansi beralih ke aplikasi kepegawaian terpadu versi baru, tetapi sistem masih sering mengalami galat ringan saat mencetak rekap sehingga beberapa staf mulai meminta kembali memakai sistem lama secara permanen. Sikap paling tepat Anda adalah...",
+    "options": [
+      "Ikut menandatangani usulan penundaan aplikasi baru sampai pengembang menjamin tidak ada lagi galat ringan.",
+      "Mencatat detail galat untuk tim pengembang, membagikan langkah sementara yang aman, dan menjaga komitmen transisi.",
+      "Menjelaskan kepada rekan bahwa sistem baru merupakan kebijakan resmi pimpinan sehingga kendala cetak rekap harus diterima dahulu.",
+      "Menggunakan kembali aplikasi lama secara diam-diam khusus untuk mencetak rekap bulanan supaya pekerjaan tidak tersendat galat."
+    ],
+    "answer": 1,
+    "scores": [
+      1,
+      4,
+      3,
+      2
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Masa transisi sistem baru hampir selalu disertai penyesuaian teknis ringan yang cepat tuntas jika dilaporkan secara rinci.\n• Mengumpulkan bukti galat untuk tim pengembang sambil membagikan solusi kerja sementara (workaround) yang tetap patuh prosedur membantu rekan melewati masa adaptasi tanpa mundur ke sistem lama.\n• Kembali ke aplikasi lama secara diam-diam menciptakan ketidaksinkronan data.",
+    "tip": "Aplikasi baru masih ada error ringan? Jangan mundur ke sistem lama: laporkan detail bug-nya + bagikan langkah aman sementara."
+  },
+  {
+    "id": "MSK-113",
+    "subtopic": "Mengelola Perubahan (Menghadapi Sikap Sinis Reformasi · Level 2–3)",
+    "question": "Saat unit Anda mulai membangun program Zona Integritas menuju Wilayah Bebas dari Korupsi (WBK), beberapa rekan kerja melontarkan komentar sinis bahwa program reformasi birokrasi hanya menambah tumpukan dokumen seremonial tanpa mengubah budaya kerja nyata. Sikap konstruktif Anda adalah...",
+    "options": [
+      "Memilih fokus menuntaskan target dokumen bagian Anda sendiri tanpa menanggapi komentar sinis agar suasana ruangan tetap tenang.",
+      "Menegur keras rekan yang bersikap sinis di depan tim karena komentar negatif mereka dinilai menghambat semangat perubahan unit.",
+      "Menjelaskan indikator penilaian Zona Integritas secara lengkap di rapat agar rekan memahami manfaat strategis predikat WBK bagi instansi.",
+      "Mendengarkan keluhan mereka, mengajak mulai dari perbaikan kecil yang meringankan kerja, dan memberi teladan."
+    ],
+    "answer": 3,
+    "scores": [
+      2,
+      1,
+      3,
+      4
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Sinisme terhadap reformasi birokrasi sering muncul karena pegawai baru melihat sisi administrasinya, belum merasakan manfaat nyatanya.\n• Mendengarkan kekhawatiran mereka, mengajak melakukan satu perbaikan konkret yang langsung memudahkan kerja atau layanan, serta memberi teladan sehari-hari adalah cara paling efektif mengubah skeptisisme menjadi dukungan.\n• Menegur keras di depan umum justru memperkuat penolakan.",
+    "tip": "Hadapi rekan sinis terhadap perubahan: dengarkan keluhannya + mulai dari perbaikan nyata yang langsung terasa manfaatnya + beri teladan."
+  },
+  {
+    "id": "MSK-114",
+    "subtopic": "Mengelola Perubahan (Adaptasi Pola Kerja Hybrid · Level 2–3)",
+    "question": "Instansi mulai menerapkan skema kerja fleksibel dua hari bekerja dari lokasi lain (WFA) per pekan, namun pada dua minggu pertama muncul keluhan respons lambat di grup kerja dan bentrok pembagian tugas antara pegawai yang hadir di kantor dan yang bekerja jarak jauh. Langkah perbaikan Anda adalah...",
+    "options": [
+      "Mengusulkan kesepakatan jam respons daring, papan tugas bersama, dan rapat singkat pagi agar koordinasi hybrid rapi.",
+      "Mengingatkan seluruh anggota tim agar selalu mengaktifkan notifikasi ponsel selama jam kerja ketika mendapat giliran kerja jarak jauh.",
+      "Mengusulkan penghentian sementara skema kerja fleksibel sebulan hingga pegawai terbiasa disiplin mandiri.",
+      "Membagi seluruh tugas mendesak hanya bagi pegawai di kantor agar tidak bergantung pada rekan yang WFA."
+    ],
+    "answer": 0,
+    "scores": [
+      4,
+      3,
+      2,
+      1
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Pola kerja fleksibel/hybrid hanya berhasil bila ditopang aturan main komunikasi dan transparansi tugas yang disepakati bersama.\n• Menetapkan jam respons jelas, memakai papan pemantau tugas yang bisa dilihat semua anggota, dan menggelar koordinasi singkat 10 menit di pagi hari menjaga kinerja tetap solid tanpa mencabut fleksibilitas.\n• Menumpuk tugas mendesak hanya pada pegawai di kantor memicu ketimpangan beban.",
+    "tip": "Agar kerja hybrid tetap solid: sepakati jam respons + pakai papan tugas transparan + rutin koordinasi singkat harian."
+  },
+  {
+    "id": "MSK-115",
+    "subtopic": "Mengelola Perubahan (Evaluasi & Revisi SOP Uji Coba · Level 2–3)",
+    "question": "SOP baru alur disposisi dan persetujuan surat keluar yang baru diuji coba selama sepekan di unit Anda ternyata menimbulkan antrean berkas di tahap pengecekan format sehingga waktu penyelesaian justru melambat setengah hari dari target. Respons paling adaptif adalah...",
+    "options": [
+      "Membiarkan SOP baru berjalan terus hingga akhir triwulan agar perubahan aturan tidak dinilai plin-plan.",
+      "Langsung membatalkan uji coba SOP baru dan kembali ke alur persetujuan surat lama karena lebih lambat.",
+      "Menghimpun data waktu antrean dan masukan pelaksana, menyederhanakan tahap cek format, lalu mengajukan revisi SOP terukur.",
+      "Meminta petugas cek format menambah jam kerja sementara agar uji coba SOP baru memenuhi target harian."
+    ],
+    "answer": 2,
+    "scores": [
+      1,
+      2,
+      4,
+      3
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Tujuan utama masa uji coba (piloting) memang untuk menemukan titik lemah secara dini sebelum SOP dibakukan permanen.\n• Menggunakan data nyata waktu tunggu serta umpan balik pelaksana untuk menyederhanakan tahap pengecekan format (misalnya memakai templat baku) menjadikan perubahan makin efektif.\n• Mempertahankan alur yang menghambat atau langsung membatalkan inovasi sama-sama kurang matang.",
+    "tip": "SOP uji coba belum mulus? Jadikan bahan perbaikan berbasis data: evaluasi titik macetnya, sederhanakan, lalu revisi resmi!"
+  },
+  {
+    "id": "MSK-116",
+    "subtopic": "Pengambilan Keputusan (Kecepatan vs Kepatuhan Prosedur · Level 2–3)",
+    "question": "Pascabanjir di dua kecamatan, panitia penyaluran bantuan darurat meminta unit Anda segera menerbitkan surat rekomendasi pencairan hari ini juga, namun data 15 dari 200 calon penerima belum dilengkapi nomor induk kependudukan yang menjadi syarat wajib audit. Keputusan paling bijak adalah...",
+    "options": [
+      "Menerbitkan rekomendasi bagi seluruh 200 nama hari ini disertai surat pernyataan lisan panitia untuk menyusulkan data minggu depan.",
+      "Menerbitkan rekomendasi bagi 185 data valid hari ini dan memproses 15 data susulan segera setelah lengkap.",
+      "Menunda penerbitan seluruh rekomendasi 200 penerima sampai kecamatan melengkapi 15 data nomor induk yang belum masuk tersebut.",
+      "Meloloskan seluruh 200 calon penerima tanpa catatan apa pun karena kondisi darurat bencana lebih penting daripada syarat administrasi."
+    ],
+    "answer": 1,
+    "scores": [
+      2,
+      4,
+      3,
+      1
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Memisahkan data yang sudah sahih (185 penerima) agar bantuan segera cair hari ini menjawab urgensi kemanusiaan secara cepat.\n• Pada saat yang sama, menahan 15 data yang belum lengkap untuk segera diproses sebagai tahap susulan begitu NIK terverifikasi menjaga kepatuhan audit dan akuntabilitas dana publik.\n• Menunda semuanya merugikan 185 korban yang datanya sudah benar, sedangkan meloloskan data cacat berisiko hukum.",
+    "tip": "Dilema cepat vs patuh aturan? Pisahkan yang sudah valid agar segera jalan, lalu kawal cepat pelengkapan sisanya!"
+  },
+  {
+    "id": "MSK-117",
+    "subtopic": "Pengambilan Keputusan (Prioritas Tiga Permintaan Mendadak · Level 2)",
+    "question": "Pukul 10.00 pagi Anda menerima tiga permintaan mendadak bersamaan: (1) klarifikasi data temuan audit inspektorat dengan tenggat pukul 14.00 hari ini, (2) bahan profil unit untuk sambutan pimpinan besok pagi, dan (3) revisi daftar inventaris ruangan untuk laporan akhir bulan. Keputusan prioritas paling tepat adalah...",
+    "options": [
+      "Menyelesaikan klarifikasi data audit inspektorat hingga pukul 14.00, lalu baru memikirkan sisa dua tugas lainnya setelah jam istirahat.",
+      "Meminta bantuan rekan lain mengambil alih permintaan sambutan dan inventaris tanpa mengatur urutan jadwal.",
+      "Mengerjakan revisi daftar inventaris lebih dulu karena paling cepat beres, baru menyusun bahan sambutan dan klarifikasi data audit.",
+      "Menuntaskan data audit dulu, lanjut bahan sambutan pimpinan sore hari, dan menjadwalkan inventaris sambil berkabar."
+    ],
+    "answer": 3,
+    "scores": [
+      3,
+      1,
+      2,
+      4
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Pengambilan keputusan prioritas memakai matriks urgensi dan dampak: temuan audit bertenggat pukul 14.00 paling mendesak dan berdampak tinggi, disusul bahan sambutan pimpinan besok pagi, lalu inventaris akhir bulan.\n• Mengomunikasikan perkiraan jadwal pengerjaan ke masing-masing peminta menjaga ekspektasi tetap tenang dan terkendali.\n• Mengerjakan tugas termudah lebih dulu justru membahayakan tenggat paling kritis.",
+    "tip": "Tiga permintaan mendadak sekaligus? Urutkan berdasarkan urgensi & dampak (hari ini → besok → akhir bulan) + kabari estimasinya!"
+  },
+  {
+    "id": "MSK-118",
+    "subtopic": "Pengambilan Keputusan (Darurat Saat Atasan Tak Dihubungi · Level 2–3)",
+    "question": "Saat atasan langsung sedang mengikuti rapat luar kota dan ponselnya tidak dapat dihubungi, terjadi kebocoran pipa pendingin di ruang arsip aktif yang mengancam ratusan dokumen fisik penting, sementara jadwal teknisi gedung baru tersedia besok pagi. Keputusan paling tepat Anda adalah...",
+    "options": [
+      "Mengamankan arsip ke tempat kering bersama rekan, memanggil teknisi darurat gedung, mendokumentasikan, dan melapor ke atasan.",
+      "Meletakkan ember penampung di bawah titik bocor saja lalu menunggu teknisi gedung datang besok pagi.",
+      "Mengirim pesan berulang kepada atasan sambil memindahkan sendiri beberapa kotak arsip teratas yang paling dekat dengan tetesan air.",
+      "Menunggu arahan tertulis kepala bagian umum sebelum memindahkan arsip agar tata letak penyimpanan tidak berubah."
+    ],
+    "answer": 0,
+    "scores": [
+      4,
+      1,
+      3,
+      2
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Dalam kondisi darurat yang mengancam aset negara, pegawai perlu berani mengambil langkah penyelamatan segera sesuai batas kewenangan tanpa menunggu birokrasi berlarut.\n• Mengamankan dokumen bersama rekan, meminta penanganan darurat pengelola gedung, mencatat kondisi pemindahan agar arsip tetap tertib, dan segera meninggalkan laporan kronologi kepada atasan adalah keputusan yang cepat sekaligus akuntabel.",
+    "tip": "Darurat saat atasan sulit dihubungi: selamatkan aset/layanan sesuai batas aman + dokumentasikan langkahnya + segera lapor atasan!"
+  },
+  {
+    "id": "MSK-119",
+    "subtopic": "Pengambilan Keputusan (Solusi Teknis Anggaran Terbatas · Level 2–3)",
+    "question": "Unit Anda perlu memperbarui sarana pemanggilan antrean di ruang layanan agar lebih tertib, namun pagu anggaran tersisa hanya cukup untuk membeli satu papan tampilan baru tanpa suara atau memperbaiki sistem audio lama sambil memanfaatkan layar televisi cadangan milik kantor yang masih layak pakai. Keputusan terbaik adalah...",
+    "options": [
+      "Menunda seluruh pembaruan sarana antrean hingga tahun depan supaya unit bisa membeli paket perangkat lengkap.",
+      "Mengusulkan pemotongan dana kebersihan ruang tunggu demi mencukupi pembelian paket papan antrean dan audio.",
+      "Membandingkan biaya-manfaat keduanya lalu memilih perbaikan audio plus layar cadangan agar visual dan suara lengkap.",
+      "Langsung membeli papan tampilan digital baru yang modern agar ruang layanan terlihat lebih rapi bagi warga."
+    ],
+    "answer": 2,
+    "scores": [
+      2,
+      1,
+      4,
+      3
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Keputusan pengadaan dengan dana terbatas harus berbasis asas nilai guna terbaik (value for money) dan optimalisasi aset yang sudah ada.\n• Memperbaiki sistem audio sekaligus memanfaatkan televisi cadangan kantor yang masih layak menghasilkan informasi visual dan suara secara utuh (termasuk ramah lansia dan penyandang disabilitas netra) tanpa melampaui pagu.\n• Menunda setahun membuat ketidaktertiban antrean berlarut.",
+    "tip": "Anggaran sangat terbatas? Optimalkan aset layak pakai yang sudah ada berdasarkan analisis biaya-manfaat untuk dampak layanan maksimal!"
+  },
+  {
+    "id": "MSK-120",
+    "subtopic": "Pengambilan Keputusan (Dua Laporan Lapangan Bertentangan · Level 2–3)",
+    "question": "Anda diminta menyusun rekomendasi kelayakan penyaluran program pembinaan bagi sebuah desa, tetapi laporan tim survei kecamatan menyatakan sarana desa sudah memenuhi syarat, sedangkan laporan pengaduan pendamping lokal menyebut fasilitas inti belum berfungsi sebagaimana mestinya. Langkah keputusan objektif Anda adalah...",
+    "options": [
+      "Mengundang tim survei kecamatan serta pendamping lokal dalam rapat klarifikasi daring guna mendengar penjelasan masing-masing pihak.",
+      "Mengacu penuh pada laporan resmi tim survei kecamatan karena mereka memiliki surat tugas formal dari pemerintah daerah setempat.",
+      "Langsung mencoret desa tersebut dari daftar penerima pembinaan demi menghindari risiko temuan masalah nanti.",
+      "Memverifikasi silang bukti foto, dokumen uji, dan cek cepat lapangan sebelum menetapkan rekomendasi berbasis fakta."
+    ],
+    "answer": 3,
+    "scores": [
+      3,
+      2,
+      1,
+      4
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Ketika dua laporan lapangan saling bertentangan, keputusan tidak boleh diambil atas dasar asumsi atau sekadar siapa yang lebih formal.\n• Melakukan verifikasi silang terhadap bukti objektif (foto bertanggal, berita acara uji fungsi, serta pengecekan lapangan cepat bila memungkinkan) menjamin rekomendasi akurat, adil, dan dapat dipertanggungjawabkan.\n• Mencoret sepihak berisiko merugikan warga desa yang sebenarnya berhak.",
+    "tip": "Dua laporan saling bertentangan? Jangan menebak atau memihak: lakukan verifikasi silang bukti objektif sebelum memutuskan!"
+  },
+  {
+    "id": "MSK-121",
+    "subtopic": "Sosial Kultural — Perekat Bangsa (Netralitas di Komunitas · Level 2–3)",
+    "question": "Dalam pertemuan warga di lingkungan tempat tinggal Anda, pengurus paguyuban mengajak seluruh warga—termasuk Anda yang dikenal sebagai ASN—untuk menandatangani spanduk deklarasi dukungan kepada salah satu bakal calon legislatif putra daerah. Sikap paling tepat Anda adalah...",
+    "options": [
+      "Menolak halus dengan menjelaskan aturan netralitas ASN, sambil tetap aktif mendukung kegiatan sosial warga.",
+      "Ikut menandatangani spanduk memakai nama panggilan tanpa mencantumkan status ASN supaya tetap menjaga kerukunan dengan tetangga.",
+      "Memilih pulang lebih awal dari pertemuan warga tanpa pamit agar tidak perlu ikut menandatangani spanduk dukungan politik itu.",
+      "Menegur pengurus paguyuban secara keras di depan forum karena melibatkan warga dalam kegiatan dukungan politik praktis."
+    ],
+    "answer": 0,
+    "scores": [
+      4,
+      2,
+      3,
+      1
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Netralitas ASN berlaku di kantor maupun di lingkungan masyarakat, termasuk tidak ikut deklarasi dukungan politik praktis.\n• Menolak dengan ramah sambil menjelaskan ketentuan netralitas ASN—dan tetap hangat dalam kegiatan sosial kemasyarakatan—menjaga marwah profesi sekaligus mempertahankan kerukunan bertetangga.\n• Menandatangani dengan nama samaran tetap melanggar asas netralitas.",
+    "tip": "Diajak dukung tokoh politik di lingkungan warga? Tolak santun dengan alasan netralitas ASN, tetap jaga silaturahmi sosial!"
+  },
+  {
+    "id": "MSK-122",
+    "subtopic": "Sosial Kultural — Perekat Bangsa (Meredam Stereotip Suku/Agama · Level 2)",
+    "question": "Saat jam istirahat di ruang kerja, seorang rekan melontarkan candaan yang mengaitkan sifat malas atau pelit dengan asal suku tertentu sambil tertawa, sementara seorang pegawai baru yang berasal dari daerah tersebut tampak terdiam tidak nyaman. Tindakan paling tepat sebagai Perekat Bangsa adalah...",
+    "options": [
+      "Langsung menyampaikan di meja istirahat bahwa candaan tentang asal suku tidak pantas diucapkan di lingkungan kantor pemerintahan.",
+      "Mengalihkan obrolan dengan hangat, menyapa pegawai baru agar nyaman, lalu mengingatkan rekan secara pribadi soal etika inklusif.",
+      "Ikut tertawa kecil demi menjaga keakraban dengan rekan lama sambil menganggap ucapan tersebut hanya candaan biasa.",
+      "Tetap diam menikmati makan siang agar suasana santai tidak berubah kaku, lalu menghibur pegawai baru itu di lain kesempatan."
+    ],
+    "answer": 1,
+    "scores": [
+      3,
+      4,
+      1,
+      2
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Candaan bernuansa stereotip suku dapat melukai martabat rekan kerja dan merusak rasa aman psikologis di kantor.\n• Mengalihkan suasana dengan hangat sekaligus merangkul pegawai baru langsung menghentikan ketidaknyamanan, sementara mengingatkan rekan pengucap secara pribadi dan sopan mengoreksi perilaku tanpa mempermalukannya di depan umum.\n• Diam atau ikut tertawa justru menormalisasi stereotip.",
+    "tip": "Ada candaan stereotip SARA di kantor? Alihkan suasana + lindungi yang tersudut + ingatkan pelakunya secara pribadi dan santun."
+  },
+  {
+    "id": "MSK-123",
+    "subtopic": "Sosial Kultural — Perekat Bangsa (Menghormati Tradisi Adat · Level 2)",
+    "question": "Tim Anda dijadwalkan melakukan pendataan lapangan di sebuah wilayah desa adat, namun setibanya di lokasi Anda mendapati masyarakat sedang melaksanakan ritual adat tahunan yang membatasi aktivitas warga hingga siang hari sesuai kesepakatan tetua kampung. Sikap paling bijak adalah...",
+    "options": [
+      "Tetap masuk mendata rumah warga di pinggir kampung dengan alasan tim membawa surat tugas resmi dan jadwal dinas terbatas.",
+      "Membatalkan agenda pendataan di desa hari ini dan kembali ke kantor untuk menjadwalkan ulang bulan depan.",
+      "Menunggu di luar batas desa hingga sore hari lalu mulai mendatangi rumah warga satu per satu tanpa mengganggu prosesi adat.",
+      "Menghormati jalannya ritual, menemui tokoh adat seusai upacara, dan menyesuaikan jadwal pendataan mulai siang hari bersama warga."
+    ],
+    "answer": 3,
+    "scores": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Menghargai kearifan lokal dan ritual adat menunjukkan kepekaan sosial kultural ASN sekaligus membangun kepercayaan masyarakat.\n• Berkoordinasi santun dengan tokoh adat setelah upacara selesai lalu menggeser pelaksanaan pendataan ke siang hari membuat target kerja tetap tercapai dengan dukungan penuh warga.\n• Memaksakan pendataan saat ritual berlangsung memicu penolakan sosial.",
+    "tip": "Tugas lapangan bertepatan ritual adat? Hormati tradisinya, kulonuwun ke tokoh adat, lalu sesuaikan jadwal kerja secara luwes."
+  },
+  {
+    "id": "MSK-124",
+    "subtopic": "Sosial Kultural — Perekat Bangsa (Layanan Adil Tanpa Pilih Kasih · Level 2)",
+    "question": "Di ruang pelayanan, seorang pengusaha lokal berpakaian rapi yang kerap menjadi mitra acara daerah datang bersamaan dengan seorang buruh harian berpakaian sederhana; pengusaha tersebut menyapa akrab dan berharap berkasnya dilayani lebih dulu meski nomor antreannya berada di belakang. Sikap Anda adalah...",
+    "options": [
+      "Meminta bantuan rekan petugas di loket lain agar segera melayani pengusaha tersebut di ruangan terpisah demi menjaga hubungan baik.",
+      "Mempersilakan buruh harian duduk di depan loket sambil meminta pengusaha menunggu dengan penjelasan singkat soal aturan antrean.",
+      "Menyapa ramah keduanya, melayani buruh harian lebih dulu sesuai urutan nomor antrean, dan tetap profesional ke semua.",
+      "Mendahulukan pemeriksaan berkas pengusaha lokal karena keperluannya singkat dan ia mitra pemerintah daerah."
+    ],
+    "answer": 2,
+    "scores": [
+      2,
+      3,
+      4,
+      1
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Asas kesetaraan dan keadilan sosial mewajibkan ASN melayani setiap warga secara setara tanpa memandang status ekonomi, pakaian, maupun kedekatan sosial.\n• Menyapa keduanya dengan hormat yang sama lalu memproses sesuai nomor antrean menjaga wibawa aturan tanpa menyinggung siapa pun.\n• Membuka jalur khusus demi relasi merusak kepercayaan masyarakat.",
+    "tip": "Pelayanan Perekat Bangsa: perlakukan semua latar belakang sosial setara—ramah ke semua, disiplin pada nomor antrean!"
+  },
+  {
+    "id": "MSK-125",
+    "subtopic": "Sosial Kultural — Perekat Bangsa (Narasi Persatuan di Grup Warga · Level 2–3)",
+    "question": "Grup pesan singkat warga di perumahan Anda mendadak memanas karena seorang anggota meneruskan potongan video belum terverifikasi yang memicu saling tuding antarumat beragama terkait rencana pembangunan fasilitas umum di sekitar wilayah kecamatan. Sikap paling tepat Anda adalah...",
+    "options": [
+      "Menghubungi pengurus RT secara pribadi agar segera menghapus potongan video tersebut dan mengunci sementara obrolan grup warga.",
+      "Menyampaikan pesan sejuk agar menahan diri, mengajak menunggu informasi resmi kecamatan, dan menjaga kerukunan antarwarga.",
+      "Ikut mengomentari video dengan argumen panjang membela kelompok yang menurut Anda paling dirugikan di kasus itu.",
+      "Memilih keluar sementara dari grup warga agar tidak ikut terseret perdebatan isu sensitif antarumat beragama."
+    ],
+    "answer": 1,
+    "scores": [
+      3,
+      4,
+      1,
+      2
+    ],
+    "explanation": "Kenapa pilihan ini Skor 4:\n• Sebagai ASN Perekat Bangsa, kehadiran Anda di ruang komunikasi masyarakat semestinya meneduhkan dan meredam potensi perpecahan.\n• Mengajak tetangga menahan diri dari prasangka, menunggu klarifikasi resmi pihak berwenang, serta menekankan semangat kerukunan menghentikan eskalasi tanpa memicu debat baru.\n• Memihak salah satu kubu berdasarkan video tak terverifikasi justru menyulut konflik sosial.",
+    "tip": "Grup warga memanas oleh isu sensitif SARA? Hadirkan narasi sejuk, ajak verifikasi ke sumber resmi, dan utamakan persatuan!"
   }
 ];

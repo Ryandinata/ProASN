@@ -1119,5 +1119,635 @@ window.PROASN_DATA.literasi = [
     "answer": 3,
     "explanation": "Akun resmi instansi adalah aset publik: harus terikat pada email resmi instansi (agar mudah diserahterimakan saat rotasi admin), dilindungi MFA, bebas kepentingan pribadi/politik, dan menerima masukan warga secara konstruktif.",
     "tip": "Akun resmi instansi = milik lembaga (pakai email dinas + MFA + terdokumentasi), pisahkan tegas dari kepentingan pribadi/politik!"
+  },
+  {
+    "id": "DIG-81",
+    "subtopic": "Digital Skills — Integritas Rumus Spreadsheet Besar",
+    "question": "Saat menyusun rekap realisasi anggaran 4.000 baris di spreadsheet, Anda mengalikan volume setiap kegiatan dengan sel tarif acuan di sel B2. Namun saat rumus ditarik ke bawah, sebagian besar baris memunculkan error #VALUE! dan #DIV/0!. Penyebab dan perbaikan paling tepat adalah...",
+    "options": [
+      "Format angka berubah saat penyalinan sehingga semua sel wajib diketik ulang menjadi teks sebelum dihitung.",
+      "Kapasitas baris spreadsheet melebihi batas sehingga tabel harus dipecah manual menjadi puluhan berkas terpisah.",
+      "Referensi sel acuan bergeser relatif sehingga perlu dikunci absolut ($B$2) dan dibungkus fungsi IFERROR.",
+      "Mode kalkulasi otomatis spreadsheet perlu dimatikan dan rumus cukup disalin menggunakan opsi Paste Values saja."
+    ],
+    "answer": 2,
+    "explanation": "Kesalahan klasik saat menyalin rumus ke ribuan baris adalah referensi relatif yang ikut bergeser:\n• Saat rumus =C5*B2 ditarik ke baris 6, acuan B2 bergeser ke B3, B4, dst. yang bisa berisi teks atau kosong sehingga muncul #VALUE! atau #DIV/0!.\n• Solusinya: kunci sel acuan memakai tanda dolar ($B$2 / tekan F4) atau gunakan Named Range, serta pakai IFERROR agar pengecualian tertangani rapi tanpa merusak penjumlahan total.",
+    "tip": "Sel acuan tetap di spreadsheet wajib dikunci absolut ($B$2) supaya tidak bergeser saat rumus ditarik ke ribuan baris."
+  },
+  {
+    "id": "DIG-82",
+    "subtopic": "Digital Skills — Hak Akses & Riwayat Versi Cloud",
+    "question": "Lima bidang menyusun draf SOP layanan terpadu secara kolaboratif di dokumen cloud instansi. Agar masukan tiap bidang tetap terekam rapi, naskah inti tidak tertimpa tanpa sengaja, dan versi final sebelum revisi dapat dipulihkan kapan saja, pengaturan terbaik adalah...",
+    "options": [
+      "Menetapkan peran Commenter atau Suggesting bagi peninjau serta menamai titik simpan di fitur Version History.",
+      "Memberikan hak Editor terbuka bagi seluruh pegawai instansi agar setiap perubahan langsung tersimpan otomatis.",
+      "Meminta setiap bidang mengunduh salinan lokal terpisah lalu mengirim ulang dokumen revisi lewat grup pesan.",
+      "Mengubah berkas kerja menjadi gambar statis tiap sore supaya tidak ada anggota tim yang dapat mengubah kalimat."
+    ],
+    "answer": 0,
+    "explanation": "Kolaborasi lintas bidang di cloud membutuhkan kontrol peran sekaligus jejak audit versi:\n• Peran Commenter atau mode Suggesting membuat setiap usulan perubahan tercatat beserta nama pengusul dan dapat disetujui atau ditolak koordinator.\n• Fitur Version History (riwayat versi) dengan penamaan milestone memudahkan pelacakan siapa mengubah apa serta pemulihan instan jika terjadi penghapusan tak sengaja.",
+    "tip": "Kolaborasi cloud lintas bidang: pakai peran Commenter/Suggesting + beri nama versi di Version History agar aman dari timpaan tak sengaja."
+  },
+  {
+    "id": "DIG-83",
+    "subtopic": "Digital Skills — Pembersihan Komentar, Hidden Sheet & Metadata",
+    "question": "Sebelum mengekspor buku kerja laporan evaluasi proyek ke format PDF untuk diunggah ke situs web publik instansi, ditemukan adanya sheet tersembunyi berisi catatan evaluasi internal, komentar peninjau, dan riwayat revisi. Langkah sanitasi dokumen yang paling tepat adalah...",
+    "options": [
+      "Mengecilkan ukuran huruf catatan internal serta mengubah warna teks menjadi putih agar menyatu dengan latar halaman.",
+      "Mengganti nama berkas hasil ekspor menjadi kata Final tanpa memeriksa ulang isi tab maupun properti berkas sumber.",
+      "Membiarkan sheet tersembunyi tetap berada dalam file sumber karena dianggap otomatis tidak pernah terbaca ulang.",
+      "Menghapus hidden sheet, komentar review, track changes, serta metadata sensitif lewat Document Inspector sebelum ekspor."
+    ],
+    "answer": 3,
+    "explanation": "Dokumen dinas sering bocor secara tidak sengaja lewat elemen tersembunyi yang lupa dibersihkan:\n• Menyamarkan teks dengan warna putih atau sekadar mengganti nama file tidak menghapus data—teks tetap bisa disalin dan dicari.\n• Sebelum publikasi, hapus seluruh hidden sheet, terima/hapus track changes, bersihkan komentar internal, dan jalankan Document Inspector untuk membersihkan metadata sensitif sebelum menyimpan ke PDF publik.",
+    "tip": "Checklist wajib sebelum ekspor PDF publik: hapus hidden sheet + bersihkan komentar & track changes + hapus metadata via Document Inspector."
+  },
+  {
+    "id": "DIG-84",
+    "subtopic": "Digital Skills — Format & Kompresi Dokumen Dinas",
+    "question": "Lampiran naskah dinas berisi tabel anggaran dan foto dokumentasi berukuran 38 MB, sedangkan batas unggah aplikasi SRIKANDI hanya 5 MB. Cara mengecilkan ukuran berkas agar tabel tetap tajam, teks dapat dicari, dan lampiran mudah dibaca adalah...",
+    "options": [
+      "Memotret layar monitor halaman dokumen memakai kamera ponsel lalu menggabungkan seluruh foto ke dalam satu berkas.",
+      "Mengekspor dokumen langsung ke PDF vektor dan mengompresi gambar terukur di kisaran 150 dpi tanpa merasterisasi teks.",
+      "Menyimpan ulang seluruh halaman tabel menjadi berkas gambar resolusi sangat rendah agar ukuran turun drastis di bawah 1 MB.",
+      "Memecah satu surat keputusan resmi menjadi sepuluh file terpisah tanpa penomoran halaman dan mengirim lewat email pribadi."
+    ],
+    "answer": 1,
+    "explanation": "Ukuran PDF membengkak hampir selalu disebabkan gambar beresolusi mentah, bukan teks:\n• Mengekspor langsung dari pengolah kata/spreadsheet mempertahankan teks sebagai vektor tajam (bisa diblok dan dicari/searchable), sementara gambar cukup di-downsample terukur ke sekitar 150 dpi agar tetap jelas sekaligus ringan.\n• Memotret layar atau menurunkan resolusi seluruh halaman menjadi gambar buram membuat angka tabel sulit diverifikasi dan tidak ramah pembaca layar.",
+    "tip": "Kompres PDF dinas yang cerdas: pertahankan teks tetap vektor/searchable, kompres hanya elemen gambarnya ke sekitar 150 dpi."
+  },
+  {
+    "id": "DIG-85",
+    "subtopic": "Digital Skills — Penelusuran Regulasi Primer Resmi",
+    "question": "Saat menyusun telaahan staf terkait tarif layanan daerah, Anda menemukan beberapa artikel blog yang mengutip pasal peraturan menteri berbeda-beda. Teknik penelusuran paling akurat untuk memastikan dasar hukum yang masih berlaku adalah...",
+    "options": [
+      "Mengambil kutipan pasal dari artikel blog yang muncul di urutan pertama mesin pencari karena paling sering dibaca.",
+      "Menyalin ringkasan peraturan yang beredar di grup pesan kerja tanpa menelusuri dokumen asli dari instansi penerbit.",
+      "Menggunakan rumus tahun terbaru saja pada judul pencarian tanpa memeriksa apakah aturan terkait sudah dicabut sebagian.",
+      "Menelusuri portal JDIH memakai operator site:.go.id lalu memeriksa tanggal penetapan dan status keberlakuan aturan."
+    ],
+    "answer": 3,
+    "explanation": "Telaahan staf ASN tidak boleh bersandar pada kutipan blog atau pesan berantai yang rentan kedaluwarsa:\n• Operator site:.go.id (atau site:jdih.*.go.id dan filetype:pdf) menyaring hasil hanya dari portal pemerintah/JDIH resmi.\n• Setelah menemukan naskah primer, wajib cek tanggal penetapan serta status keberlakuannya (masih berlaku, diubah, atau dicabut oleh peraturan lebih baru).",
+    "tip": "Cari regulasi resmi pakai operator site:.go.id (JDIH), lalu wajib cek tanggal penetapan dan status masih berlaku atau sudah dicabut."
+  },
+  {
+    "id": "DIG-86",
+    "subtopic": "Digital Safety — Deteksi Typosquatting Portal MyASN",
+    "question": "Sebuah pesan berantai menyebarkan tautan 'https://myasn-bkn.go-id.net/verifikasi-pangkat' berikon gembok HTTPS untuk pemutakhiran data pegawai. Cara paling tepat menganalisis keaslian tautan tersebut adalah...",
+    "options": [
+      "Tautan aman diakses karena sudah memiliki protokol HTTPS dan ikon gembok yang membuktikan kepemilikan instansi.",
+      "Tautan adalah phishing typosquatting karena domain utamanya go-id.net bukan domain resmi instansi bkn.go.id.",
+      "Tautan sah digunakan untuk login sementara asal kata sandi SSO segera diganti kembali setelah formulir terkirim.",
+      "Tautan merupakan subdomain cadangan resmi BKN yang memakai tanda hubung agar beban trafik server tetap seimbang."
+    ],
+    "answer": 1,
+    "explanation": "Banyak pengguna terkecoh ikon gembok HTTPS dan kemiripan nama domain:\n• Ikon gembok HTTPS hanya menandakan koneksi terenkripsi, BUKAN jaminan situs itu resmi—pelaku phishing mudah memasang sertifikat SSL gratis.\n• Perhatikan domain utama tepat di kiri akhiran .net: pada myasn-bkn.go-id.net, domain sebenarnya adalah go-id.net, bukan bkn.go.id. Ini teknik klasik typosquatting untuk mencuri kredensial ASN.",
+    "tip": "Gembok HTTPS bukan jaminan situs resmi! Selalu baca domain utama di sebelah kiri akhiran (.go.id) sebelum login."
+  },
+  {
+    "id": "DIG-87",
+    "subtopic": "Digital Safety — Isolasi Cepat Insiden Ransomware",
+    "question": "Tiba-tiba layar laptop dinas Anda menampilkan pesan tebusan kripto dan ratusan dokumen kerja di folder lokal berubah ekstensi secara massal. Langkah isolasi darurat pertama yang paling tepat dilakukan adalah...",
+    "options": [
+      "Mencoba mentransfer sebagian tebusan terlebih dahulu guna menguji apakah pelaku bersedia mengirim kunci dekripsi.",
+      "Menyalin sisa berkas yang masih terbuka ke flashdisk pribadi dan drive jaringan kantor agar tidak ikut terkunci.",
+      "Menjalankan pemindaian antivirus daring sambil tetap terhubung ke LAN kantor dan menunggu proses selesai sendiri.",
+      "Segera memutus koneksi Wi-Fi, kabel LAN, dan Bluetooth lalu melapor ke tim CSIRT tanpa memformat perangkat sendiri."
+    ],
+    "answer": 3,
+    "explanation": "Kecepatan isolasi menentukan apakah ransomware berhenti di satu laptop atau melumpuhkan seluruh jaringan kantor:\n• Putus segera semua jalur jaringan (cabut kabel LAN, matikan Wi-Fi/Bluetooth) agar malware tidak menyebar ke shared folder/NAS dan komputer lain.\n• Jangan mencolokkan flashdisk baru, jangan membayar tebusan (tidak menjamin data kembali), dan jangan langsung memformat perangkat agar tim CSIRT dapat melakukan forensik serta pemulihan dari backup bersih.",
+    "tip": "Indikasi ransomware di laptop kantor: PUTUS jaringan (LAN/Wi-Fi) seketika -> JANGAN colok USB atau bayar tebusan -> lapor CSIRT."
+  },
+  {
+    "id": "DIG-88",
+    "subtopic": "Digital Safety — Keunggulan Passkey & TOTP vs OTP SMS",
+    "question": "Untuk melindungi akun pejabat penandatangan anggaran dari pengambilalihan akun, tim keamanan merekomendasikan peralihan dari OTP SMS ke Passkey (FIDO2) atau aplikasi autentikator (TOTP). Keunggulan utama mekanisme tersebut adalah...",
+    "options": [
+      "Kebal terhadap pembajakan SIM (SIM swapping), serta Passkey terikat kriptografis pada domain resmi anti-phishing.",
+      "Menghapus kebutuhan enkripsi basis data server instansi karena kode login tidak lagi disimpan di jaringan kantor.",
+      "Memungkinkan beberapa staf berbagi satu akun pejabat secara bersamaan tanpa perlu pencatatan log akses harian.",
+      "Mempercepat proses login dengan mematikan verifikasi perangkat setiap kali pegawai mengakses sistem dari jaringan luar."
+    ],
+    "answer": 0,
+    "explanation": "OTP via SMS adalah bentuk autentikasi dua faktor yang paling lemah saat ini:\n• SMS rentan dibajak lewat SIM swapping (pengambilalihan nomor HP di gerai operator) maupun penyadapan jaringan seluler.\n• Aplikasi autentikator (TOTP) menghasilkan kode lokal di perangkat tanpa lewat jaringan SMS, sedangkan Passkey (FIDO2) lebih unggul lagi karena memakai kriptografi kunci publik yang terikat pada domain situs asli—tidak akan bekerja di situs phishing palsu.",
+    "tip": "Passkey / TOTP jauh lebih aman daripada OTP SMS karena kebal SIM swapping, dan Passkey secara teknis menolak situs phishing."
+  },
+  {
+    "id": "DIG-89",
+    "subtopic": "Digital Safety — Risiko Shadow IT Situs Konversi Daring",
+    "question": "Karena ingin cepat menggabungkan berkas daftar gaji dan NIK pegawai menjadi satu PDF, seorang staf mengunggah dokumen tersebut ke situs konversi PDF gratis tak dikenal tanpa persetujuan unit TI. Risiko utama praktik Shadow IT ini adalah...",
+    "options": [
+      "Ukuran file PDF hasil penggabungan biasanya menjadi lebih besar sehingga cepat menghabiskan kuota penyimpanan laptop.",
+      "Tata letak kolom tabel sering sedikit bergeser sehingga staf harus merapikan margin sebelum mencetak dokumen.",
+      "Data pribadi sensitif tersimpan di server pihak ketiga tak terkontrol sehingga rawan bocor dan melanggar UU PDP.",
+      "Penggunaan layanan web gratis dapat memperlambat kecepatan browser kantor saat membuka aplikasi persuratan resmi."
+    ],
+    "answer": 2,
+    "explanation": "Menggunakan layanan web atau aplikasi tak disetujui instansi untuk data kerja disebut Shadow IT:\n• Ketika dokumen berisi NIK, rekening, atau nota dinas diunggah ke situs konversi PDF publik tak dikenal, instansi kehilangan kendali atas salinan dokumen di server pihak ketiga.\n• Gunakan fitur Print to PDF bawaan sistem operasi atau aplikasi resmi yang disetujui unit TI agar data dinas tetap diproses secara lokal dan aman.",
+    "tip": "Hindari Shadow IT: jangan pernah unggah dokumen dinas/data NIK ke situs konversi atau kompresi PDF gratis tak resmi!"
+  },
+  {
+    "id": "DIG-90",
+    "subtopic": "Digital Safety — VPN & Keamanan Wi-Fi Dinas Luar",
+    "question": "Saat melaksanakan audit lapangan dan menginap di hotel, tim pemeriksa harus mengakses aplikasi intranet instansi melalui laptop dinas. Praktik koneksi jaringan paling aman selama bekerja jarak jauh tersebut adalah...",
+    "options": [
+      "Mengaktifkan koneksi otomatis ke jaringan Wi-Fi gratis hotel dan melewati peringatan sertifikat keamanan peramban.",
+      "Memakai tethering seluler pribadi atau VPN resmi instansi, mematikan auto-connect Wi-Fi, dan menolak sertifikat tidak valid.",
+      "Menggunakan aplikasi VPN gratis dari toko ekstensi peramban agar akses intranet terasa cepat tanpa perlu login SSO.",
+      "Menyambung ke hotspot terbuka milik ruangan sebelah lalu menonaktifkan firewall lokal sementara agar unggahan lancar."
+    ],
+    "answer": 1,
+    "explanation": "Perjalanan dinas adalah momen rawan serangan jaringan seperti Evil Twin (hotspot tiruan) dan Man-in-the-Middle:\n• Prioritaskan tethering seluler pribadi atau aktifkan VPN resmi instansi yang mengenkripsi seluruh jalur data ke server kantor.\n• Matikan fitur auto-connect Wi-Fi publik, hindari VPN gratis tak terverifikasi (berisiko mencatat trafik Anda), dan jangan pernah mengabaikan peringatan sertifikat SSL/TLS yang tidak valid.",
+    "tip": "Dinas luar aman: pakai tethering pribadi atau VPN resmi instansi, matikan auto-connect Wi-Fi, dan jangan lewati peringatan sertifikat!"
+  },
+  {
+    "id": "DIG-91",
+    "subtopic": "Digital Safety — Respons Awal Akun Email/SSO Diretas",
+    "question": "Pagi hari Anda menerima peringatan login akun email dinas dari luar negeri dan menemukan puluhan pesan terkirim yang tidak pernah Anda tulis di folder Sent. Tindakan tanggap darurat pertama yang paling tepat adalah...",
+    "options": [
+      "Mengganti sandi dari perangkat bersih, mencabut semua sesi aktif, mengecek aturan forwarding, lalu melapor CSIRT.",
+      "Menghapus seluruh pesan di folder Sent agar kotak keluar kembali bersih sambil mengamati aktivitas selama sepekan.",
+      "Mengirim balasan massal ke seluruh kontak untuk meminta maaf tanpa mengubah kredensial login maupun pengaturan akun.",
+      "Menunggu jadwal pergantian kata sandi berkala dari admin TI bulan depan agar tidak mengganggu sinkronisasi ponsel."
+    ],
+    "answer": 0,
+    "explanation": "Ketika akun email atau SSO terindikasi diambil alih, penyerang sering menanam akses bertahan (persistence):\n• Segera ganti kata sandi kuat dari perangkat yang dipastikan bersih, lakukan revoke/sign out all sessions, dan aktifkan atau reset MFA.\n• Periksa pengaturan auto-forwarding atau filter email tersembunyi (penyerang kerap menyadap email masuk diam-diam), lalu laporkan segera ke tim CSIRT/admin TI untuk audit log.",
+    "tip": "Akun dinas diretas: ganti sandi dari perangkat bersih + cabut semua sesi aktif + cek rule auto-forwarding + lapor CSIRT."
+  },
+  {
+    "id": "DIG-92",
+    "subtopic": "Digital Safety — Enkripsi Disk Penuh (BitLocker/FileVault)",
+    "question": "Laptop dinas yang menyimpan salinan laporan evaluasi dan data layanan masyarakat hilang dicuri saat perjalanan dinas. Mengapa aktivasi enkripsi disk penuh (BitLocker/FileVault) sejak awal sangat krusial melindungi data di perangkat tersebut?",
+    "options": [
+      "Mengunci otomatis sistem operasi dan menghapus partisi lokal jarak jauh seketika laptop dibuka tanpa akses internet.",
+      "Melacak lokasi GPS pencuri secara langsung hingga akurat di dalam gedung meski perangkat tidak terhubung internet.",
+      "Mencegah isi penyimpanan dibaca pihak lain meski SSD dilepas dan dipindah ke komputer lain tanpa kunci dekripsi.",
+      "Memblokir pemasangan ulang sistem operasi baru sehingga perangkat keras laptop menjadi rusak permanen saat dicuri."
+    ],
+    "answer": 2,
+    "explanation": "Kata sandi login Windows/macOS saja TIDAK cukup melindungi data jika laptop dicuri secara fisik:\n• Tanpa enkripsi disk, pencuri cukup melepas SSD/harddisk lalu memasangnya ke komputer lain untuk membaca seluruh file secara utuh.\n• Dengan Full Disk Encryption (BitLocker pada Windows / FileVault pada macOS), seluruh data di disk tersandi sehingga mustahil dibaca tanpa kata sandi atau recovery key yang sah.",
+    "tip": "Full Disk Encryption (BitLocker/FileVault) melindungi data di laptop hilang bahkan jika SSD dilepas dan dipindah ke komputer lain."
+  },
+  {
+    "id": "DIG-93",
+    "subtopic": "Digital Safety — Penghapusan Aman (Secure Wipe) Aset TI",
+    "question": "Komputer meja bagian keuangan yang pernah menyimpan arsip pajak dan daftar rekening pegawai akan dimutasi ke ruang layanan umum. Mengapa sekadar menghapus file ke Recycle Bin atau melakukan Quick Format tidak memadai sebelum serah terima?",
+    "options": [
+      "Proses Quick Format memerlukan lisensi perangkat lunak tambahan sehingga menambah beban biaya operasional rutin unit.",
+      "Data lama masih tersisa pada sektor disk dan mudah dipulihkan sehingga wajib dilakukan secure wipe atau cryptographic erase.",
+      "Penghapusan melalui Recycle Bin secara otomatis mengunggah cadangan seluruh berkas lama ke portal publik instansi.",
+      "Sistem operasi baru tidak dapat dipasang pada komputer mutasi apabila partisi harddisk pernah melalui proses Quick Format."
+    ],
+    "answer": 1,
+    "explanation": "Menghapus file biasa atau menjalankan Quick Format hanya menghapus penunjuk daftar isi (pointer) sistem berkas:\n• Isi biner dokumen sensitif masih menempel di sektor penyimpanan dan dapat dikembalikan dengan mudah menggunakan aplikasi data recovery gratis.\n• Sebelum aset TI dimutasi, dikembalikan, atau dihapuskan (BMN), lakukan secure wipe (penimpaan blok data) atau cryptographic erasure sesuai standar keamanan TI instansi.",
+    "tip": "Sebelum mutasi/lelang PC dinas: Recycle Bin & Quick Format tidak aman—wajib lakukan secure wipe atau cryptographic erasure!"
+  },
+  {
+    "id": "DIG-94",
+    "subtopic": "Digital Safety — Evaluasi Izin Akses Aplikasi (App Permissions)",
+    "question": "Anda memasang aplikasi pemindai dokumen gratis di ponsel kerja yang juga terhubung ke email dinas. Saat dibuka, aplikasi meminta izin permanen mengakses daftar Kontak, SMS, Mikrofon, serta Lokasi latar belakang. Sikap paling tepat adalah...",
+    "options": [
+      "Menyetujui seluruh permintaan izin terlebih dahulu supaya semua fitur pemindaian dapat berjalan optimal tanpa hambatan.",
+      "Memberikan izin akses SMS dan Kontak saja karena keduanya dianggap tidak memengaruhi keamanan email dinas.",
+      "Mematikan koneksi internet setiap kali membuka aplikasi sambil tetap membiarkan seluruh izin sensitif aktif selamanya.",
+      "Menolak izin yang tak relevan dengan fungsi utama, meninjau kredibilitas pengembang, lalu mencari alternatif resmi."
+    ],
+    "answer": 3,
+    "explanation": "Izin aplikasi (app permissions) yang berlebihan adalah celah umum pencurian data dan spyware di ponsel kerja:\n• Aplikasi pemindai dokumen secara wajar hanya memerlukan izin Kamera dan akses berkas terpilih—tidak ada alasan teknis meminta SMS (yang bisa berisi OTP!), Kontak, Mikrofon, atau Lokasi latar belakang.\n• Terapkan prinsip hak akses minimal: tolak izin tak relevan, hapus aplikasi mencurigakan, dan pilih aplikasi resmi tepercaya yang disetujui instansi.",
+    "tip": "Evaluasi app permissions dengan prinsip minimal: tolak izin yang tak nyambung dengan fungsi utama aplikasi (apalagi SMS & Kontak)."
+  },
+  {
+    "id": "DIG-95",
+    "subtopic": "Digital Safety — Uji Pemulihan Berkala (Restore Test)",
+    "question": "Unit TI instansi telah menjalankan pencadangan otomatis berpola 3-2-1 setiap malam selama setahun, tetapi tidak pernah melakukan simulasi pemulihan data. Mengapa uji pemulihan berkala (restore test) tetap wajib dijadwalkan?",
+    "options": [
+      "Memperbesar kapasitas kosong server penyimpanan utama secara otomatis dengan menghapus arsip lama yang sudah terkompresi.",
+      "Menggantikan kewajiban pembaruan keamanan sistem operasi karena cadangan data otomatis menutup seluruh celah kerentanan.",
+      "Memastikan berkas cadangan tidak korup, kunci dekripsi berfungsi, serta waktu pemulihan memenuhi target RTO dan RPO.",
+      "Menghilangkan kebutuhan salinan cadangan di luar lokasi (offsite) karena satu kali uji lokal sudah menjamin keamanan penuh."
+    ],
+    "answer": 2,
+    "explanation": "Backup yang tidak pernah diuji pemulihannya hanyalah asumsi, bukan jaminan keberlanjutan layanan:\n• Banyak instansi baru sadar arsip backup mereka korup, tidak lengkap, atau kunci enkripsinya hilang justru saat server lumpuh terkena serangan.\n• Restore test berkala memverifikasi keutuhan data cadangan sekaligus mengukur apakah kecepatan pemulihan benar-benar memenuhi target RTO (Recovery Time Objective) dan RPO (Recovery Point Objective).",
+    "tip": "Backup 3-2-1 tanpa restore test belum teruji! Uji pemulihan berkala memastikan data tak korup dan memenuhi target RTO/RPO."
+  },
+  {
+    "id": "DIG-96",
+    "subtopic": "Digital Culture — Identifikasi Malinformasi Kebijakan",
+    "question": "Seorang oknum sengaja menyebarkan potongan foto draf nota dinas internal asli yang belum disahkan beserta nomor ponsel pribadi pejabat terkait untuk memicu kemarahan publik terhadap kebijakan daerah. Dalam literasi informasi, fenomena ini tergolong...",
+    "options": [
+      "Misinformasi, karena dokumen draf tersebut bersifat rekayasa total yang disebarkan tanpa disengaja oleh warganet.",
+      "Disinformasi, karena seluruh isi dokumen dibuat palsu dari nol dengan tujuan humor sekaligus hiburan semata.",
+      "Satire kebijakan, karena penyebaran kontak pribadi pejabat bertujuan menghidupkan kritik kreatif di ruang publik.",
+      "Malinformasi, karena menggunakan fakta atau dokumen asli yang dibocorkan secara sengaja untuk merugikan pihak tertentu."
+    ],
+    "answer": 3,
+    "explanation": "Pahami perbedaan 3 jenis gangguan informasi (information disorder) menurut fakta dan niatnya:\n• Misinformasi: informasi SALAH, disebarkan TANPA niat menipu (keliru paham).\n• Disinformasi: informasi SALAH, dibuat/disebarkan SENGAJA untuk menipu.\n• Malinformasi: informasi berbasis FAKTA/dokumen asli (seperti bocoran draf privat atau data pribadi), tetapi disebarkan SENGAJA di luar konteks untuk merugikan atau menyakiti seseorang/lembaga.",
+    "tip": "Fakta/dokumen asli tapi dibocorkan sengaja untuk merugikan = Malinformasi (beda dari Misinformasi & Disinformasi yang isinya salah)."
+  },
+  {
+    "id": "DIG-97",
+    "subtopic": "Digital Culture — Standar Aksesibilitas Konten Publik",
+    "question": "Tim humas dinas akan merilis infografis dan video tutorial pendaftaran bantuan pendidikan di situs resmi. Agar konten tersebut inklusif dan dapat diakses penyandang disabilitas netra, tuli, maupun low-vision sesuai prinsip aksesibilitas digital, langkah wajibnya adalah...",
+    "options": [
+      "Menggunakan kombinasi warna pastel lembut pada teks kecil serta musik latar kencang agar tampilan visual terkesan modern.",
+      "Menyediakan kontras teks memadai, alt-text bagi pembaca layar, serta takarir (subtitle) akurat pada video.",
+      "Mengunggah seluruh informasi pendaftaran hanya dalam bentuk poster gambar tanpa teks pendukung agar tata letak rapi.",
+      "Menyajikan panduan dalam istilah hukum teknis penuh singkatan supaya durasi video informasi menjadi sesingkat mungkin."
+    ],
+    "answer": 1,
+    "explanation": "Pelayanan informasi publik wajib inklusif bagi seluruh warga, termasuk penyandang disabilitas (prinsip WCAG):\n• Kontras warna teks yang kuat memudahkan pembaca low-vision dan lansia.\n• Alt-text (teks alternatif) memungkinkan aplikasi pembaca layar (screen reader) membacakan isi gambar/infografis bagi penyandang disabilitas netra.\n• Takarir (closed captions/subtitle) yang akurat memastikan penyandang disabilitas tuli/sulit mendengar tetap memahami seluruh pesan video.",
+    "tip": "Tiga pilar konten digital inklusif instansi: kontras teks kuat + alt-text gambar + subtitle/takarir akurat pada video."
+  },
+  {
+    "id": "DIG-98",
+    "subtopic": "Digital Culture — Keamanan QRIS Dinamis vs Statis",
+    "question": "Saat membina loket retribusi daerah dan bazar UMKM, muncul kasus oknum menimpa stiker QRIS statis dengan kode QR rekening palsu. Edukasi pencegahan paling efektif yang perlu diterapkan pengelola loket dan masyarakat adalah...",
+    "options": [
+      "Mengecek nama merchant resmi sebelum memasukkan PIN, memeriksa fisik stiker rutin, dan memprioritaskan QRIS dinamis.",
+      "Meminta warga memindai kode QR secepat mungkin tanpa membaca layar konfirmasi agar antrean pembayaran tidak menumpuk.",
+      "Menempelkan stiker QRIS statis di area luar loket tanpa pengawasan serta mencocokkan pembayaran cukup dari tangkapan layar.",
+      "Mengimbau masyarakat menghindari seluruh pembayaran nontunai QRIS dan kembali ke transaksi uang tunai di semua loket."
+    ],
+    "answer": 0,
+    "explanation": "Manipulasi stiker (QR tampering) menyerang kelemahan stiker QRIS statis yang dibiarkan tanpa pengawasan:\n• Pembeli wajib selalu memverifikasi nama merchant/instansi penerima yang tampil di layar aplikasi sebelum menekan bayar/PIN.\n• Pengelola loket perlu memeriksa kondisi fisik stiker secara berkala, memverifikasi dana masuk langsung dari notifikasi resmi/mutasi (bukan sekadar screenshot pembeli), serta mengutamakan QRIS dinamis yang dihasilkan per transaksi di perangkat kasir.",
+    "tip": "Cegah QRIS palsu: cek nama merchant di layar sebelum PIN + inspeksi fisik stiker rutin + utamakan QRIS dinamis per transaksi."
+  },
+  {
+    "id": "DIG-99",
+    "subtopic": "Digital Culture — Ruang Digital Inklusif Berbasis Pancasila",
+    "question": "Kolom diskusi konsultasi publik daring rancangan peraturan daerah mulai dipenuhi komentar yang merendahkan adat wilayah tertentu dan memicu provokasi antarkelompok. Sikap moderator instansi yang mencerminkan nilai Pancasila di ruang digital adalah...",
+    "options": [
+      "Menutup seluruh akses komentar masyarakat secara permanen untuk semua topik kebijakan agar tidak ada kritik masuk.",
+      "Membiarkan debat bernada ujaran kebencian terus berlangsung bebas supaya tingkat keterlibatan (engagement) akun meningkat.",
+      "Memoderasi konten ujaran kebencian secara adil sesuai tata tertib, menjaga dialog setara, dan merangkul keberagaman.",
+      "Membalas komentar provokatif dengan sindiran tajam terhadap kelompok pengkritik agar warganet lain merasa segan."
+    ],
+    "answer": 2,
+    "explanation": "Budaya Digital berlandaskan Pancasila (khususnya sila ke-2 dan ke-3) menuntut ruang publik digital yang beradab dan inklusif:\n• Membungkam seluruh partisipasi warga melanggar semangat keterbukaan, sedangkan membiarkan ujaran kebencian merusak kohesi sosial.\n• Moderator instansi harus menegakkan pedoman komunitas secara adil dan objektif: menindak ujaran kebencian/SARA sekaligus tetap membuka ruang kritik kebijakan yang santun dan setara bagi semua daerah.",
+    "tip": "Moderasi ruang digital publik berlandaskan Pancasila: tegas hapus ujaran kebencian/SARA secara adil, tetap buka kritik kebijakan yang santun."
+  },
+  {
+    "id": "DIG-100",
+    "subtopic": "Digital Culture — Algoritma Rekomendasi & Filter Bubble",
+    "question": "Seorang analis kebijakan memantau respons warga terhadap program angkutan umum hanya dari linimasa media sosial pribadinya lalu menyimpulkan hampir semua warga puas. Kelemahan metodologis utama dari cara pemantauan ini adalah...",
+    "options": [
+      "Algoritma rekomendasi membentuk filter bubble sesuai minat akun pribadi sehingga perlu diimbangi kanal aduan dan survei.",
+      "Media sosial pemerintah secara otomatis menyembunyikan seluruh komentar positif warga pada jam kerja demi efisiensi server.",
+      "Penggunaan akun pribadi membuat semua unggahan kritik warga berubah menjadi pesan terenkripsi di peramban.",
+      "Algoritma platform daring selalu menampilkan komposisi pro dan kontra secara seimbang sehingga tidak memerlukan data lapangan."
+    ],
+    "answer": 0,
+    "explanation": "Linimasa media sosial bukanlah cerminan objektif opini publik:\n• Algoritma rekomendasi dirancang menampilkan konten yang mirip dengan riwayat interaksi kita sehingga menciptakan filter bubble (gelembung informasi) dan bias konfirmasi.\n• Dalam merumuskan atau mengevaluasi kebijakan, ASN harus memadukan pemantauan lintas sudut pandang dengan data primer yang representatif seperti kanal aduan resmi (SP4N-LAPOR!), survei kepuasan, dan temuan lapangan.",
+    "tip": "Waspadai filter bubble algoritma! Jangan simpulkan opini publik hanya dari linimasa pribadi—gunakan kanal aduan resmi & data survei."
+  },
+  {
+    "id": "DIG-101",
+    "subtopic": "Digital Ethics — Privasi Tangkapan Layar Rapat & Chat Internal",
+    "question": "Untuk menunjukkan progres kerja cepat di media sosial pribadinya, seorang pegawai mengunggah tangkapan layar grup WhatsApp internal dan layar rapat daring yang memperlihatkan nama pelapor, nomor telepon, serta catatan evaluasi rekan. Penilaian etis yang tepat adalah...",
+    "options": [
+      "Wajar dilakukan sebagai wujud transparansi kinerja ASN selama nama instansi tercantum jelas pada keterangan unggahan.",
+      "Boleh dibagikan ke status kontak terbatas karena seluruh daftar kontak di ponsel pribadi pegawai merupakan kenalan dekat.",
+      "Melanggar etika privasi dan kerahasiaan internal karena percakapan dinas serta identitas pelapor tidak boleh diumbar publik.",
+      "Dapat dibenarkan apabila pegawai tersebut menyertakan pernyataan singkat bahwa isi tangkapan layar adalah pendapat pribadi."
+    ],
+    "answer": 2,
+    "explanation": "Kebiasaan memamerkan tangkapan layar kerja di status atau media sosial sering menjadi sumber kebocoran data:\n• Percakapan rapat dan grup internal berisi informasi jabatan serta identitas pelapor/rekan kerja yang wajib dijaga kerahasiaannya.\n• Meskipun niatnya positif (menunjukkan progres kerja), mengunggah tangkapan layar internal tanpa izin dan tanpa penyensoran menyeluruh melanggar Etika Digital ASN serta prinsip pelindungan data pribadi.",
+    "tip": "Jangan pernah unggah tangkapan layar chat internal atau layar rapat daring ke medsos—risiko bocorkan data pelapor & rahasia kerja!"
+  },
+  {
+    "id": "DIG-102",
+    "subtopic": "Digital Ethics — Memahami Lisensi Creative Commons",
+    "question": "Tim publikasi menemukan foto arsitektur kota berlisensi Creative Commons 'CC BY-NC 4.0' di repositori terbuka dan berencana memakainya untuk suvenir berbayar serta buku panduan berjual-beli. Ketentuan hukum yang wajib dipatuhi dari lisensi tersebut adalah...",
+    "options": [
+      "Foto bebas dipakai untuk tujuan penjualan apa pun tanpa mencantumkan nama pencipta karena sudah berlabel terbuka.",
+      "Foto hanya boleh digunakan oleh instansi pemerintah daerah dan otomatis tidak memerlukan kredit fotografer pada sampul.",
+      "Foto bebas dijual secara komersial asal warnanya diubah sedikit sehingga dianggap sebagai karya desain orisinal baru.",
+      "Wajib mencantumkan atribusi pencipta (BY) dan dilarang dipakai untuk tujuan komersial (NC) tanpa izin khusus pencipta."
+    ],
+    "answer": 3,
+    "explanation": "Memahami empat kode dasar lisensi Creative Commons (CC) menghindarkan instansi dari pelanggaran HAKI:\n• BY (Attribution): wajib menyebutkan nama pencipta, sumber, dan lisensinya.\n• NC (Non-Commercial): dilarang dimanfaatkan untuk tujuan komersial/berbayar tanpa izin terpisah dari pemegang hak cipta.\n• (Tambahan: SA = turunan wajib memakai lisensi sama; ND = dilarang mengedit/membuat karya turunan).",
+    "tip": "Kode Creative Commons wajib hafal: BY = wajib kredit pencipta, NC = dilarang komersial, SA = lisensi turunan sama, ND = dilarang ubah."
+  },
+  {
+    "id": "DIG-103",
+    "subtopic": "Digital Ethics — Pencegahan Doxing & Perundungan Siber Layanan",
+    "question": "Seorang pemohon layanan keliru mengisi formulir daring lalu mengeluh di akun resmi instansi sehingga mulai dicemooh banyak warganet. Seorang petugas hendak membalas komentar dengan membeberkan riwayat permohonan dan NIK pemohon agar publik tahu kesalahan pemohon. Tindakan yang tepat adalah...",
+    "options": [
+      "Mengizinkan petugas memublikasikan ringkasan NIK dan catatan kesalahan pemohon demi menjaga nama baik loket layanan.",
+      "Mencegah doxing, memoderasi komentar perundungan di kanal resmi, lalu membantu pemohon secara privat lewat nomor tiket.",
+      "Membiarkan warganet terus menyudutkan pemohon di kolom komentar agar masyarakat belajar membaca petunjuk lebih teliti.",
+      "Menyematkan tangkapan layar berkas salah isi milik pemohon di puncak komentar sebagai contoh edukasi bagi pendaftar lain."
+    ],
+    "answer": 1,
+    "explanation": "Pengelola kanal resmi instansi memiliki kewajiban etis dan hukum melindungi martabat serta data setiap pemohon:\n• Membuka NIK, riwayat berkas, atau data pribadi pemohon di ruang publik termasuk tindakan doxing yang memicu perundungan siber (cyberbullying) dan melanggar UU PDP.\n• Sikap profesional: hentikan rencana pembukaan data, moderasi komentar merundung di kanal resmi, dan tanggapi keluhan secara santun serta privat melalui nomor tiket layanan.",
+    "tip": "Warga salah isi atau komplain di kanal resmi: JANGAN doxing atau permalukan di publik—moderasi bully dan bantu privat lewat tiket!"
+  },
+  {
+    "id": "DIG-104",
+    "subtopic": "Digital Ethics — Penggunaan BCC vs CC pada Email Massal",
+    "question": "Panitia sosialisasi layanan publik hendak mengirim undangan elektronik serentak kepada 400 warga peserta melalui satu pengiriman email. Praktik etika dan privasi digital yang benar saat mengisi kolom alamat penerima adalah...",
+    "options": [
+      "Menempatkan seluruh alamat peserta pada kolom BCC agar alamat email pribadi antarwarga tetap terlindungi dan aman.",
+      "Memasukkan semua alamat peserta pada kolom CC supaya tiap warga dapat melihat daftar lengkap peserta undangan lainnya.",
+      "Meletakkan seluruh alamat email di kolom To agar sistem pengiriman otomatis mengonfirmasi pesan telah dibaca tiap penerima.",
+      "Melampirkan tabel Excel berisi daftar 400 email dan nomor telepon warga agar peserta dapat saling berkoordinasi sendiri."
+    ],
+    "answer": 0,
+    "explanation": "Kesalahan menaruh ratusan alamat email warga di kolom To atau CC adalah kebocoran data pribadi yang sering terjadi:\n• Semua penerima bisa melihat dan memanen alamat email pribadi ratusan orang lain, serta rawan memicu kekacauan balasan massal (reply-all storm).\n• Solusinya: masukkan alamat email resmi panitia di kolom To, lalu letakkan seluruh alamat email peserta pada kolom BCC (Blind Carbon Copy) atau gunakan layanan distribusi mail merge resmi.",
+    "tip": "Kirim email massal ke warga/peserta: selalu taruh daftar email di kolom BCC (bukan To atau CC) agar alamat email pribadi tidak bocor!"
+  },
+  {
+    "id": "DIG-105",
+    "subtopic": "Digital Ethics — Batas Akun Instansi vs Opini Pribadi ASN",
+    "question": "Seorang ASN aktif mengomentari isu politik praktis dan kebijakan kontroversial lewat akun pribadinya sambil memasang logo instansi di foto profil, mencantumkan jabatan resmi di bio, dan sesekali membalas warganet memakai akun dinas. Prinsip etika yang dilanggar adalah...",
+    "options": [
+      "Kewajiban ASN menggunakan minimal tiga platform media sosial berbeda agar informasi program pemerintah cepat tersebar.",
+      "Larangan mutlak bagi seluruh pegawai negeri memiliki akun media sosial pribadi maupun mengikuti berita nasional daring.",
+      "Aturan jam unggah konten media sosial yang hanya memperbolehkan pegawai menulis tanggapan di luar hari kerja resmi.",
+      "Batas tegas pemisahan akun resmi instansi dari opini pribadi serta kewajiban menjaga netralitas dan marwah ASN."
+    ],
+    "answer": 3,
+    "explanation": "ASN berhak bermedia sosial secara pribadi, tetapi tetap terikat kode etik, netralitas, dan pemisahan peran kelembagaan:\n• Memakai akun dinas untuk opini pribadi atau menempelkan identitas/logo instansi saat berdebat politik mengaburkan sikap resmi pemerintah dan melanggar asas netralitas ASN.\n• Pisahkan tegas pengelolaan akun resmi instansi (hanya untuk informasi kelembagaan yang terverifikasi) dari akun pribadi, serta jaga sikap netral dan santun di ruang digital.",
+    "tip": "Pisahkan tegas akun dinas vs opini pribadi ASN: jangan bawa logo/akun instansi untuk opini pribadi dan selalu jaga netralitas!"
+  },
+  {
+    "id": "DIG-106",
+    "subtopic": "SPBE — Tujuan Evaluasi Indeks SPBE",
+    "question": "Setiap tahun instansi pusat dan daerah mengikuti Pemantauan dan Evaluasi SPBE yang menilai empat domain utama: Kebijakan Internal, Tata Kelola, Manajemen, dan Layanan SPBE. Tujuan strategis utama dari pengukuran Indeks SPBE tersebut adalah...",
+    "options": [
+      "Menghitung jumlah total aplikasi baru yang berhasil dibuat tiap unit kerja sebagai penentu utama besaran tunjangan.",
+      "Mengukur tingkat kematangan SPBE secara objektif guna memetakan kesenjangan dan mendorong perbaikan layanan terpadu.",
+      "Menentukan perangkat daerah mana yang berhak membeli server fisik mandiri secara terpisah di luar standar nasional.",
+      "Menggantikan seluruh proses audit laporan keuangan tahunan instansi dengan hasil survei kepuasan publik di media sosial."
+    ],
+    "answer": 1,
+    "explanation": "Indeks SPBE bukan sekadar lomba angka atau adu banyaknya jumlah aplikasi:\n• Evaluasi SPBE mengukur tingkat kematangan (maturity level) pada 4 domain—Kebijakan Internal, Tata Kelola, Manajemen, dan Layanan SPBE—secara terukur dan objektif.\n• Hasil evaluasi dan rekomendasinya digunakan untuk memetakan celah kelemahan serta mengarahkan perbaikan transformasi digital pemerintahan agar makin terpadu dan berdampak bagi masyarakat.",
+    "tip": "Indeks SPBE (4 domain: Kebijakan, Tata Kelola, Manajemen, Layanan) bertujuan mengukur kematangan & memetakan perbaikan terpadu."
+  },
+  {
+    "id": "DIG-107",
+    "subtopic": "SPBE — Berbagi Pakai Aplikasi Umum Nasional",
+    "question": "Sebuah dinas mengusulkan anggaran pembangunan aplikasi persuratan baru dan sistem pengaduan masyarakat mandiri karena ingin menyesuaikan tampilan lokal. Dalam proses kliring SPBE, usulan tersebut ditolak dengan dasar pertimbangan utama...",
+    "options": [
+      "Prinsip berbagi pakai Aplikasi Umum Nasional seperti SRIKANDI, SP4N-LAPOR!, dan e-Kinerja untuk mencegah duplikasi anggaran.",
+      "Larangan total bagi pemerintah daerah mengembangkan layanan digital apa pun karena seluruh sistem terpusat di BKN.",
+      "Kewajiban setiap perangkat daerah membeli aplikasi persuratan komersial dari vendor swasta agar tidak membebani APBN.",
+      "Aturan bahwa aplikasi pemerintah hanya boleh dibangun apabila seluruh fitur tampilannya dirancang berbeda antarinstansi."
+    ],
+    "answer": 0,
+    "explanation": "Salah satu pemborosan terbesar birokrasi digital di masa lalu adalah ribuan aplikasi sejenis yang tumpang tindih:\n• Kebijakan SPBE mewajibkan instansi memprioritaskan berbagi pakai Aplikasi Umum Nasional—seperti SRIKANDI (kearsipan/persuratan), SP4N-LAPOR! (pengaduan publik), dan e-Kinerja (pengelolaan kinerja ASN).\n• Dengan kliring belanja TIK, pembangunan aplikasi duplikatif dicegah sehingga anggaran lebih efisien dan data antarinstansi seragam.",
+    "tip": "Cegah duplikasi aplikasi & anggaran: prioritaskan berbagi pakai Aplikasi Umum Nasional (SRIKANDI, SP4N-LAPOR!, e-Kinerja)."
+  },
+  {
+    "id": "DIG-108",
+    "subtopic": "SPBE — Fungsi SPLP & API untuk Prinsip Once-Only",
+    "question": "Dua belas layanan digital di sebuah pemerintah provinsi saling membutuhkan verifikasi data kependudukan, pajak daerah, dan data penerima bantuan. Mengapa pertukaran data sebaiknya melalui SPLP berbasis API terstandar daripada koneksi langsung antaraplikasi satu per satu?",
+    "options": [
+      "Menghapus kewajiban enkripsi dan kendali hak akses karena seluruh data otomatis bersifat terbuka bagi semua dinas.",
+      "Memungkinkan setiap dinas menyalin penuh basis data kependudukan ke komputer lokal agar bisa dibuka tanpa internet.",
+      "Menyediakan hub interoperabilitas terkelola, standar keamanan seragam, dan prinsip sekali isi (once-only) bagi warga.",
+      "Mengubah seluruh layanan publik berbasis daring kembali menjadi verifikasi berkas fotokopi fisik di satu loket utama dinas."
+    ],
+    "answer": 2,
+    "explanation": "Koneksi manual satu per satu (point-to-point) antar puluhan aplikasi sangat rapuh, sulit diaudit, dan rawan celah keamanan:\n• SPLP (Sistem Penghubung Layanan Pemerintah) berperan sebagai gerbang penghubung (interoperability hub) berbasis API yang terstandar dan terpantau.\n• Melalui SPLP, instansi cukup terintegrasi satu kali ke hub secara aman sehingga warga tidak perlu berulang kali mengunggah dokumen yang sama (once-only principle).",
+    "tip": "SPLP + API terstandar = hub integrasi aman anti-ruwet (hindari koneksi point-to-point) demi layanan sekali isi (once-only)."
+  },
+  {
+    "id": "DIG-109",
+    "subtopic": "SPBE — Manajemen Risiko SPBE & Audit TIK Berkala",
+    "question": "Sebelum meluncurkan portal perizinan terintegrasi berskala besar, tim SPBE menyusun register Manajemen Risiko SPBE dan menjadwalkan Audit TIK berkala atas infrastruktur, aplikasi, serta keamanan. Manfaat utama kedua instrumen tata kelola ini adalah...",
+    "options": [
+      "Menunda jadwal peluncuran layanan publik selama bertahun-tahun hingga seluruh perangkat keras diganti generasi terbaru.",
+      "Mengalihkan seluruh tanggung jawab hukum atas gangguan layanan dari instansi pemilik aplikasi kepada auditor eksternal.",
+      "Menghapus kebutuhan pemantauan keamanan harian karena hasil audit tahunan menjamin sistem kebal dari serangan baru.",
+      "Mendeteksi potensi gangguan dan celah pengendalian sejak dini, memastikan kepatuhan standar, dan menyiapkan mitigasi."
+    ],
+    "answer": 3,
+    "explanation": "Tata kelola SPBE modern bersifat preventif, bukan sekadar reaktif setelah sistem diretas atau lumpuh:\n• Manajemen Risiko SPBE membantu mengidentifikasi, menganalisis, dan memitigasi risiko strategis maupun operasional sebelum menimbulkan dampak luas.\n• Audit TIK berkala (meliputi Audit Infrastruktur, Audit Aplikasi, dan Audit Keamanan SPBE) menguji kepatuhan standar teknis serta efektivitas kendali keamanan secara objektif untuk perbaikan berkelanjutan.",
+    "tip": "Manajemen Risiko SPBE + Audit TIK (Infrastruktur, Aplikasi, Keamanan) = deteksi dini kelemahan, jamin kepatuhan standar & mitigasi."
+  },
+  {
+    "id": "DIG-110",
+    "subtopic": "SPBE — Dokumentasi Arsitektur & BCP/DRP Layanan Digital",
+    "question": "Sebuah layanan perizinan daring daerah terhenti selama empat hari akibat ruang server terendam banjir, sementara staf pembuat aplikasi lama sudah mutasi tanpa meninggalkan catatan sistem. Langkah tata kelola SPBE yang seharusnya disiapkan untuk mencegah krisis ini adalah...",
+    "options": [
+      "Menyerahkan pengelolaan kode sumber sepenuhnya pada satu pegawai senior agar rahasia sistem tidak menyebar ke tim lain.",
+      "Menyusun dokumentasi arsitektur sistem mutakhir serta Business Continuity Plan (BCP) dan Disaster Recovery Plan (DRP) teruji.",
+      "Menyimpan seluruh salinan cadangan data pada harddisk eksternal di ruang server yang sama agar cepat diambil saat banjir.",
+      "Menghentikan layanan daring sementara tanpa batas waktu lalu mengalihkan seluruh permohonan ke formulir kertas manual."
+    ],
+    "answer": 1,
+    "explanation": "Ketergantungan pada satu individu (single point of failure) dan ketiadaan rencana darurat melumpuhkan layanan publik saat bencana:\n• Dokumentasi arsitektur & teknis yang mutakhir memastikan pengelolaan aplikasi tetap berlanjut meski terjadi rotasi atau mutasi pegawai.\n• BCP (Business Continuity Plan) dan DRP (Disaster Recovery Plan)—termasuk cadangan di lokasi terpisah serta simulasi pemulihan—menjamin layanan digital dapat segera pulih saat bencana fisik atau insiden siber.",
+    "tip": "Cegah layanan lumpuh saat bencana/mutasi staf: siapkan dokumentasi arsitektur mutakhir + BCP & DRP yang rutin diuji!"
+  },
+  {
+    "id": "DIG-111",
+    "subtopic": "Satu Data Indonesia — Diagnostik Empat Prinsip SDI",
+    "question": "Dua dinas gagal menggabungkan data pelaku UMKM karena definisi skala usaha berbeda, tidak ada catatan metode pendataan, format berkas tidak bisa diproses mesin, dan penamaan kecamatan tak seragam. Keempat kendala tersebut mencerminkan belum terpenuhinya prinsip SDI yaitu...",
+    "options": [
+      "Standar Data, Metadata, Interoperabilitas Data, serta Kode Referensi dan/atau Data Induk sesuai Perpres 39/2019.",
+      "Kerahasiaan Data, Sentralisasi Server, Monopoli Aplikasi Khusus, serta Pembatasan Publikasi Statistik Tahunan.",
+      "Kecepatan Unggah, Estetika Infografis, Eksklusivitas Format Cetak, serta Penamaan Wilayah Bebas Tiap Bidang.",
+      "Privatisasi Aset Data, Penghapusan Riwayat Data Lama, Kompresi Gambar Tinggi, serta Pengembangan Aplikasi Mandiri."
+    ],
+    "answer": 0,
+    "explanation": "Keempat masalah dalam kasus tersebut berpasangan tepat dengan 4 Prinsip Utama Satu Data Indonesia (Perpres No. 39/2019):\n• Definisi skala usaha beda -> butuh Standar Data (konsep, definisi, klasifikasi, ukuran, satuan).\n• Tanpa catatan metode/tahun -> butuh Metadata yang baku.\n• Format tak terbaca mesin -> butuh Interoperabilitas Data.\n• Penamaan kecamatan tak seragam -> butuh Kode Referensi dan/atau Data Induk.",
+    "tip": "4 Prinsip SDI (Perpres 39/2019): Standar Data (definisi sama) + Metadata (info data) + Interoperabilitas + Kode Referensi."
+  },
+  {
+    "id": "DIG-112",
+    "subtopic": "Satu Data Indonesia — Peran Produsen, Walidata & Pembina Data",
+    "question": "Dalam tata kelola Satu Data Daerah, Dinas Pertanian menghimpun data luas panen, Dinas Kominfo memeriksa kesesuaian standar serta menyebarluaskannya di portal data, sedangkan BPS menetapkan standar dan metadata statistik. Pemetaan peran yang tepat secara berurutan adalah...",
+    "options": [
+      "Walidata (Dinas Pertanian), Pembina Data (Dinas Kominfo), dan Produsen Data (BPS) sesuai pembagian kewenangan.",
+      "Pembina Data (Dinas Pertanian), Produsen Data (Dinas Kominfo), dan Walidata (BPS) untuk seluruh data sektoral.",
+      "Produsen Data (BPS), Walidata (Dinas Pertanian), dan Pembina Data (Dinas Kominfo) dalam forum data daerah.",
+      "Produsen Data (Dinas Pertanian), Walidata (Dinas Kominfo), dan Pembina Data (BPS) sesuai Perpres SDI."
+    ],
+    "answer": 3,
+    "explanation": "Perpres No. 39 Tahun 2019 membagi tugas ekosistem Satu Data Indonesia secara tegas agar kualitas data terjaga:\n• Produsen Data (misal Dinas Pertanian): unit/OPD yang menghasilkan data sesuai kewenangannya.\n• Walidata (biasanya Dinas Kominfo/unit pengelola data): mengumpulkan, memeriksa kesesuaian prinsip SDI, mengelola, dan menyebarluaskan data.\n• Pembina Data (misal BPS untuk data statistik, BIG untuk data geospasial, Kemenkeu untuk keuangan negara): menetapkan standar data, metadata, dan membina penyelenggaraan data.",
+    "tip": "Hafal cepat 3 peran SDI: Produsen = penghasil data (OPD), Walidata = pemeriksa & penyebar data (Kominfo), Pembina = penetap standar (BPS/BIG)."
+  },
+  {
+    "id": "DIG-113",
+    "subtopic": "Satu Data Indonesia — Format Machine-Readable vs PDF Scan",
+    "question": "Sistem dasbor pemantau harga pangan daerah gagal menarik data bulanan otomatis dari sebuah dinas karena dataset diunggah dalam bentuk PDF hasil pemindaian tabel cetak. Mengapa format terbuka machine-readable seperti CSV atau JSON jauh lebih interoperabel?",
+    "options": [
+      "Berkas CSV dan JSON otomatis mengunci angka tabel secara permanen sehingga tidak dapat diolah ulang oleh instansi lain.",
+      "Format CSV dan JSON menampilkan warna grafik serta kop surat resmi jauh lebih menarik dibanding dokumen PDF cetak.",
+      "Struktur datanya dapat dibaca, diproses, dan diintegrasikan otomatis lewat perangkat lunak atau API tanpa ketik ulang.",
+      "Penggunaan format CSV dan JSON membebaskan instansi dari kewajiban menyertakan metadata serta penjelasan satuan data."
+    ],
+    "answer": 2,
+    "explanation": "PDF hasil scan sejatinya hanyalah kumpulan gambar piksel sehingga komputer tidak mengenali baris dan kolom angkanya:\n• Format terbuka machine-readable seperti CSV atau JSON menyimpan data secara terstruktur sehingga dapat langsung dibaca, digabungkan, dan dianalisis otomatis melalui skrip maupun API.\n• Hasilnya: proses integrasi lintas instansi jauh lebih cepat, akurat, dan bebas kesalahan manusia akibat pengetikan ulang manual.",
+    "tip": "Prinsip interoperabilitas SDI: unggah dataset dalam format terstruktur machine-readable (CSV/JSON), bukan PDF hasil scan!"
+  },
+  {
+    "id": "DIG-114",
+    "subtopic": "Satu Data Indonesia — Kode Referensi Baku Antardinas",
+    "question": "Saat menggabungkan data stunting dari Dinas Kesehatan dan data bantuan pangan dari Dinas Sosial, ditemukan penulisan beragam seperti 'Kec. Sukamaju', 'Suka Maju', dan 'Sk. Maju' sehingga pencocokan otomatis gagal. Solusi sesuai prinsip SDI adalah...",
+    "options": [
+      "Meminta staf kedua dinas menyamakan ejaan nama kecamatan secara manual di spreadsheet setiap akhir bulan pelaporan.",
+      "Menerapkan Kode Referensi baku nasional seperti kode wilayah Kemendagri/BPS sebagai kunci relasi tunggal antarsistem.",
+      "Menghapus kolom nama kecamatan pada kedua tabel lalu menyajikan total angka tingkat kabupaten tanpa rincian wilayah.",
+      "Membuat daftar singkatan wilayah versi internal baru di tiap aplikasi agar panjang karakter tabel menjadi lebih singkat."
+    ],
+    "answer": 1,
+    "explanation": "Menggabungkan data lintas dinas hanya bermodal teks nama wilayah sangat rawan gagal karena variasi singkatan, spasi, dan salah ketik:\n• Sesuai prinsip Kode Referensi dalam Satu Data Indonesia, seluruh sistem pemerintah wajib menggunakan kode referensi baku nasional (misalnya kode wilayah administrasi Kemendagri/BPS atau kode jabatan baku BKN).\n• Dengan kode kunci tunggal yang seragam, penggabungan data antaraplikasi berjalan akurat dan konsisten dari waktu ke waktu.",
+    "tip": "Integrasi data antardinas wajib memakai Kode Referensi baku (kode wilayah/jabatan), bukan mencocokkan teks nama manual yang rawan beda ejaan."
+  },
+  {
+    "id": "DIG-115",
+    "subtopic": "Satu Data Indonesia — Verifikasi Kualitas & Pemutakhiran Data",
+    "question": "Sebelum dataset capaian sanitasi daerah ditayangkan ke Portal Satu Data, Walidata menemukan beberapa baris duplikat, sel kosong tanpa penjelasan, dan tidak ada jadwal pembaruan rutin. Prosedur tata kelola data yang benar adalah...",
+    "options": [
+      "Langsung menayangkan dataset apa adanya ke portal publik agar target jumlah unggahan bulanan instansi cepat terpenuhi.",
+      "Mengisi otomatis seluruh sel kosong dengan angka nol oleh Walidata tanpa berkoordinasi dengan dinas penghasil data.",
+      "Mengembalikan temuan ke Produsen Data untuk pembersihan dan verifikasi metadata, lalu menetapkan siklus pemutakhiran.",
+      "Menunda publikasi data publik tanpa batas waktu hingga seluruh perangkat daerah mengganti aplikasi pendataan baru."
+    ],
+    "answer": 2,
+    "explanation": "Walidata berperan sebagai penjaga mutu (quality gatekeeper), bukan pembuat data sembarangan:\n• Walidata memeriksa kesesuaian standar data, kelengkapan metadata, serta anomali (duplikasi/nilai kosong), lalu berkoordinasi dengan Produsen Data untuk memperbaiki dan memvalidasinya—bukan menebak atau mengisi angka sendiri.\n• Selain itu, setiap dataset perlu memiliki jadwal pemutakhiran berkala (bulanan/triwulanan/tahunan) agar data di Portal Satu Data tetap aktual dan dapat dipercaya.",
+    "tip": "Sebelum tayang di Portal Satu Data: Walidata periksa kualitas & metadata -> Produsen Data perbaiki valid -> tetapkan jadwal pemutakhiran rutin."
+  },
+  {
+    "id": "DIG-116",
+    "subtopic": "UU PDP — Dasar Hukum Sah Pemrosesan Data Pribadi",
+    "question": "Sebuah dinas memproses data kependudukan warga untuk penyaluran subsidi pendidikan berdasarkan mandat peraturan daerah dan kewenangan pelayanan publik. Menurut Pasal 20 UU PDP (UU No. 27/2022), dasar hukum pemrosesan data tersebut adalah...",
+    "options": [
+      "Tidak sah sama sekali karena UU PDP mewajibkan persetujuan tertulis individual untuk seluruh layanan pemerintahan.",
+      "Hanya sah apabila warga membayar biaya administrasi verifikasi dan menandatangani perjanjian komersial dengan dinas.",
+      "Dianggap pengecualian permanen sehingga instansi tidak perlu lagi menjaga keamanan maupun akurasi data penerima.",
+      "Sah atas dasar pemenuhan kewajiban hukum atau pelaksanaan tugas pelayanan publik dan kewenangan pengendali."
+    ],
+    "answer": 3,
+    "explanation": "Kesalahpahaman umum tentang UU PDP adalah mengira persetujuan (consent) merupakan satu-satunya dasar sah pemrosesan data:\n• Pasal 20 UU PDP No. 27/2022 menetapkan beberapa dasar sah pemrosesan data pribadi, antara lain: persetujuan eksplisit, pemenuhan perjanjian, pemenuhan kewajiban hukum, kepentingan vital subjek data, serta pelaksanaan tugas kepentingan umum/pelayanan publik/kewenangan Pengendali Data Pribadi sesuai peraturan.\n• Meski dasar hukumnya sah tanpa consent tambahan, instansi tetap wajib menjaga keamanan, proporsionalitas, dan kerahasiaan data tersebut.",
+    "tip": "Pasal 20 UU PDP: dasar sah pemrosesan bukan cuma persetujuan—mencakup kewajiban hukum & tugas pelayanan publik sesuai regulasi."
+  },
+  {
+    "id": "DIG-117",
+    "subtopic": "UU PDP — Pembedaan Data Pribadi Umum vs Spesifik",
+    "question": "Formulir digital layanan bantuan disabilitas mencatat: (1) nama lengkap, (2) jenis kelamin, (3) riwayat rekam medis, (4) pemindaian biometrik sidik jari, dan (5) catatan rekening keuangan pribadi. Manakah kelompok yang wajib diberi pelindungan ekstra ketat sebagai Data Pribadi Spesifik menurut UU PDP?",
+    "options": [
+      "Nama lengkap dan jenis kelamin karena kedua atribut tersebut paling sering dicantumkan pada halaman depan dokumen.",
+      "Seluruh kolom formulir berstatus Data Pribadi Umum selama formulir diisi secara sukarela melalui portal pemerintah.",
+      "Riwayat rekam medis, data biometrik sidik jari, serta catatan keuangan pribadi karena berdampak risiko tinggi jika bocor.",
+      "Hanya nama lengkap dan nomor rekening saja, sedangkan rekam medis serta sidik jari termasuk data administratif biasa."
+    ],
+    "answer": 2,
+    "explanation": "UU PDP No. 27/2022 (Pasal 4) memisahkan data pribadi ke dalam dua kategori dengan tingkat risiko berbeda:\n• Data Pribadi Umum: nama lengkap, jenis kelamin, kewarganegaraan, agama, status perkawinan, dan data gabungan untuk mengidentifikasi seseorang.\n• Data Pribadi Spesifik: data/informasi kesehatan (rekam medis), data biometrik, genetika, catatan kejahatan, data anak, data keuangan pribadi, dan data lain sesuai ketentuan—karena kebocorannya berdampak kerugian besar sehingga menuntut kontrol akses lebih ketat serta Penilaian Dampak Pelindungan Data Pribadi (DPIA).",
+    "tip": "Data Pribadi Spesifik UU PDP (risiko tinggi): kesehatan/medis, biometrik, genetika, kejahatan, anak, dan keuangan pribadi."
+  },
+  {
+    "id": "DIG-118",
+    "subtopic": "UU PDP — Kewajiban Notifikasi 3x24 Jam Kebocoran Data",
+    "question": "Pada Sabtu pagi diketahui basis data pendaftar pelatihan kerja di server instansi diakses pihak tak berwenang. Seorang pejabat menyarankan menunda pemberitahuan selama dua pekan hingga audit forensik selesai total. Berdasarkan Pasal 46 UU PDP, ketentuan yang wajib dipatuhi adalah...",
+    "options": [
+      "Wajib mengirim pemberitahuan tertulis maksimal 3x24 jam ke Subjek Data dan Lembaga PDP beserta detail insiden.",
+      "Boleh menunda pemberitahuan hingga audit forensik rampung penuh agar laporan akhir tidak mengalami perubahan angka data.",
+      "Cukup melaporkan insiden secara internal kepada atasan langsung tanpa perlu memberi tahu warga terdampak kebocoran.",
+      "Hanya wajib mengumumkan kebocoran apabila data warga yang terdampak melebihi seratus ribu akun aktif."
+    ],
+    "answer": 0,
+    "explanation": "Penundaan pemberitahuan kebocoran data melanggar hukum dan memperbesar kerugian warga (misalnya terkena penipuan lanjutan):\n• Pasal 46 UU PDP No. 27/2022 mewajibkan Pengendali Data Pribadi menyampaikan pemberitahuan tertulis paling lambat 3×24 jam sejak diketahui terjadi kegagalan pelindungan data.\n• Pemberitahuan ditujukan kepada Subjek Data Pribadi dan Lembaga PDP, minimal memuat: data pribadi yang terungkap, kapan dan bagaimana terungkap, serta upaya penanganan dan pemulihan.",
+    "tip": "Pasal 46 UU PDP: kebocoran data wajib dinotifikasi tertulis maksimal 3x24 jam ke Subjek Data & Lembaga PDP (isi: data, kronologi, penanganan)."
+  },
+  {
+    "id": "DIG-119",
+    "subtopic": "UU PDP — Hak Akses, Rektifikasi & Penarikan Persetujuan",
+    "question": "Seorang warga yang sebelumnya mendaftar sukarela pada buletin digital pelatihan daerah mengajukan permintaan menarik persetujuan dan menghapus nomor kontak serta emailnya dari daftar distribusi. Kewajiban Pengendali Data Pribadi menurut UU PDP adalah...",
+    "options": [
+      "Menolak permintaan karena persetujuan yang pernah diberikan warga melalui formulir daring bersifat permanen selamanya.",
+      "Menghormati hak subjek data dengan menghentikan pemrosesan dan menindaklanjuti penghapusan sesuai batas waktu UU PDP.",
+      "Mengenakan tarif administrasi khusus bagi warga setiap kali mengajukan perbaikan data maupun penarikan persetujuan.",
+      "Tetap menyimpan dan memakai kontak warga untuk pengiriman promosi lain selama tidak dibagikan kepada pihak ketiga."
+    ],
+    "answer": 1,
+    "explanation": "UU PDP No. 27/2022 menjamin kendali warga atas data pribadinya melalui rangkaian Hak Subjek Data Pribadi:\n• Hak mendapatkan akses/salinan data, hak memperbaiki kesalahan/ketidakakuratan (rektifikasi), hak mengakhiri pemrosesan dan menghapus data, serta hak menarik kembali persetujuan.\n• Kecuali terdapat dasar hukum pengecualian (misalnya kewajiban retensi arsip hukum), Pengendali Data Pribadi wajib menghentikan pemrosesan paling lambat 3×24 jam setelah menerima permintaan penarikan persetujuan.",
+    "tip": "Hak Subjek Data UU PDP: akses, perbaiki (rektifikasi), hapus, dan tarik persetujuan—pengendali wajib tindak lanjuti maksimal 3x24 jam."
+  },
+  {
+    "id": "DIG-120",
+    "subtopic": "UU KIP & UU PDP — Anonimisasi & Agregasi Statistik PPID",
+    "question": "PPID menerima permohonan data publik sebaran penerima bantuan penyakit langka per kecamatan. Petugas telah menghapus kolom Nama dan NIK, tetapi masih menyertakan tanggal lahir tepat, RT/RW, dan jenis diagnosis yang hanya dialami satu warga. Langkah paling tepat sebelum publikasi adalah...",
+    "options": [
+      "Langsung memublikasikan tabel tersebut karena penghapusan kolom Nama dan NIK sudah menjamin privasi secara penuh.",
+      "Menolak total permohonan data statistik tersebut dengan alasan seluruh angka bantuan sosial termasuk rahasia negara.",
+      "Mengganti kolom Nama menjadi inisial huruf depan saja sambil tetap menampilkan tanggal lahir lengkap dan alamat RT/RW.",
+      "Menerapkan agregasi dan anonimisasi seperti pengelompokan kecamatan atau rentang usia agar individu tak teridentifikasi."
+    ],
+    "answer": 3,
+    "explanation": "Menghapus Nama dan NIK saja sering belum cukup karena kombinasi atribut unik (quasi-identifiers) tetap dapat mengungkap identitas asli warga:\n• Tanggal lahir tepat + RT/RW + diagnosis penyakit langka dengan jumlah hanya 1 orang mudah sekali dilacak kembali ke individu (re-identification).\n• Untuk menyeimbangkan keterbukaan informasi (UU KIP) dan privasi (UU PDP), publikasikan data statistik agregat yang benar-benar teranonimisasi (misalnya rekap per kecamatan/kelompok usia dan penyamaran sel berjumlah sangat kecil).",
+    "tip": "Publikasi statistik ke PPID: hapus Nama/NIK saja belum cukup! Lakukan anonimisasi & agregasi agar warga tak bisa direidentifikasi."
+  },
+  {
+    "id": "DIG-121",
+    "subtopic": "AI Generatif — Sanitasi Prompt & Data Sensitif",
+    "question": "Anda ingin memakai chatbot AI generatif publik untuk membantu merapikan struktur kalimat naskah laporan evaluasi kinerja pegawai. Cara paling aman menyusun prompt agar terhindar dari kebocoran data dinas adalah...",
+    "options": [
+      "Mengunggah langsung berkas PDF penilaian asli berisi NIP dan skor pegawai lalu meminta AI menghapus riwayatnya nanti.",
+      "Menyusun prompt memakai kerangka umum atau data sintetis tanpa memasukkan identitas pribadi maupun rahasia dinas.",
+      "Menempelkan data asli pegawai dengan mengganti nama depan saja sambil tetap menyertakan NIK serta rincian pelanggaran.",
+      "Menggunakan mode penyamaran (incognito) di peramban agar teks rahasia yang dikirim tidak terekam server."
+    ],
+    "answer": 1,
+    "explanation": "Mode incognito browser hanya mencegah riwayat tersimpan di laptop lokal—teks prompt tetap terkirim ke server penyedia AI:\n• Sebelum memakai AI generatif publik untuk menyusun draf, lakukan sanitasi prompt: gunakan kerangka umum atau data sintetis/placeholder (misal 'Pegawai X', 'Unit Kerja X') tanpa menyertakan nama asli, NIP, NIK, angka rahasia, atau naskah berklasifikasi.\n• Manfaatkan juga pengaturan privasi (mematikan chat history/model training) atau kanal AI korporat yang disetujui instansi.",
+    "tip": "Aturan emas pakai AI generatif publik: JANGAN input data pribadi/rahasia dinas—pakai kerangka umum atau placeholder sintetis!"
+  },
+  {
+    "id": "DIG-122",
+    "subtopic": "AI Generatif — Halusinasi AI & Human-in-the-Loop",
+    "question": "Saat membantu menyusun draf kajian kebijakan, aplikasi AI generatif menampilkan nomor Peraturan Menteri serta angka persentase pertumbuhan ekonomi yang tersusun sangat meyakinkan, tetapi ternyata tidak pernah ada. Fenomena ini serta prinsip pengendaliannya disebut...",
+    "options": [
+      "Halusinasi AI, sehingga ASN wajib menerapkan verifikasi human-in-the-loop ke sumber primer resmi sebelum disahkan.",
+      "Enkripsi otomatis AI, sehingga nomor regulasi fiktif tersebut perlu dikonversi ulang melalui tabel indeks sistem.",
+      "Pembaruan hukum real-time AI, sehingga sitasi yang dihasilkan sistem dapat langsung dicantumkan ke naskah dinas.",
+      "Kompresi ringkasan AI, sehingga cukup dicek kecocokan ejaan bahasanya tanpa perlu menelusuri dokumen peraturan aslinya."
+    ],
+    "answer": 0,
+    "explanation": "AI generatif bekerja memprediksi rangkaian kata yang tampak paling mungkin, bukan memverifikasi kebenaran faktual hukum:\n• Fenomena ketika AI mengarang nomor peraturan, pasal, putusan, atau angka statistik secara meyakinkan disebut halusinasi AI (AI hallucination).\n• ASN tetap memegang tanggung jawab akuntabilitas penuh melalui prinsip human-in-the-loop: verifikasi ulang setiap nomor regulasi ke JDIH resmi dan angka statistik ke BPS/Satu Data sebelum naskah digunakan.",
+    "tip": "AI bisa berhalusinasi mengarang nomor peraturan & angka! Wajib terapkan human-in-the-loop: cek ulang semua sitasi ke sumber primer."
+  },
+  {
+    "id": "DIG-123",
+    "subtopic": "TTE BSrE — Pembuktian Hukum & Deteksi Manipulasi",
+    "question": "Dalam pemeriksaan keabsahan SK elektronik, seorang auditor mencoba mengubah satu angka nominal pada berkas PDF yang dibubuhi TTE tersertifikasi BSrE BSSN, lalu tanda tangan langsung berstatus tidak valid. Kemampuan tersebut menunjukkan tiga jaminan hukum TTE tersertifikasi yaitu...",
+    "options": [
+      "Kerahasiaan isi mutlak, penghapusan otomatis file lama, serta tampilan visual tanda tangan identik dengan tinta basah.",
+      "Kompresi ukuran berkas otomatis, penyimpanan awan gratis permanen, serta kebebasan pengeditan isi oleh penerima surat.",
+      "Otomatisasi penomoran surat keluar, pencetakan massal bebas kesalahan, serta perlindungan berkas dari virus lokal.",
+      "Autentikasi identitas penanda tangan, integritas keutuhan isi dokumen, serta sifat nirsangkal berkekuatan pembuktian sah."
+    ],
+    "answer": 3,
+    "explanation": "Berbeda jauh dari gambar tanda tangan hasil scan yang mudah ditempel dan diubah isinya, TTE tersertifikasi BSrE BSSN berbasis kriptografi asimetris dan sertifikat elektronik:\n• Autentikasi: memverifikasi secara sah siapa penanda tangan sebenarnya.\n• Integritas: perubahan 1 karakter atau 1 angka saja setelah ditandatangani langsung merusak nilai hash sehingga status validasi menjadi tidak sah.\n• Nirsangkal (non-repudiation): penanda tangan tidak dapat menyangkal telah menandatangani dokumen tersebut.",
+    "tip": "3 jaminan hukum TTE tersertifikasi BSrE BSSN: Autentikasi (identitas sah) + Integritas (isi utuh/anti-ubah) + Nirsangkal."
+  },
+  {
+    "id": "DIG-124",
+    "subtopic": "Cloud & PDN — Model Tanggung Jawab Bersama (Shared Responsibility)",
+    "question": "Setelah aplikasi perizinan daerah dimigrasikan ke Pusat Data Nasional (PDN) berbasis cloud, tim instansi menghentikan pembaruan celah aplikasi dan membiarkan sandi admin bawaan karena mengira seluruh keamanan ditanggung pengelola PDN. Kekeliruan ini diluruskan oleh prinsip...",
+    "options": [
+      "Total Offloading Cloud, di mana pengelola pusat data memikul seluruh keamanan kode aplikasi hingga perilaku pengguna.",
+      "Single Tenant Isolation, di mana aplikasi pemerintah yang sudah di cloud kebal dari peretasan kata sandi maupun SQL injection.",
+      "Shared Responsibility Model: pengelola PDN menjaga infrastruktur dasar, sedangkan instansi mengamankan aplikasi dan data.",
+      "Zero Maintenance Policy, yakni migrasi ke cloud menghapus kebutuhan pengujian keamanan aplikasi dan audit hak akses berkala."
+    ],
+    "answer": 2,
+    "explanation": "Migrasi ke PDN atau layanan cloud pemerintah tidak otomatis membuat aplikasi Anda aman dengan sendirinya:\n• Dalam Shared Responsibility Model (Model Tanggung Jawab Bersama), pengelola PDN/cloud bertanggung jawab atas keamanan of the cloud (gedung fisik, listrik, jaringan dasar, server fisik, virtualisasi).\n• Sementara instansi pemilik aplikasi tetap bertanggung jawab penuh atas keamanan in the cloud: pembaruan/patching kode aplikasi, konfigurasi firewall aplikasi, manajemen akun/MFA, dan pelindungan data pengguna.",
+    "tip": "Shared Responsibility PDN/Cloud: pengelola PDN jaga infrastruktur fisik/dasar, instansi tetap wajib jaga kode aplikasi, akses & datanya!"
+  },
+  {
+    "id": "DIG-125",
+    "subtopic": "AI Generatif — Verifikasi Lintas Kanal Serangan Voice Cloning",
+    "question": "Bendahara unit menerima telepon dari nomor tak dikenal bersuara persis seperti Kepala Dinas yang sedang tugas luar negeri, mendesak pengiriman dana talangan proyek mendadak di luar prosedur SP2D. Langkah verifikasi paling aman menghadapi risiko serangan voice cloning ini adalah...",
+    "options": [
+      "Menolak eksekusi sepihak, memverifikasi lintas kanal ke nomor resmi pimpinan atau sekretaris, serta patuh prosedur.",
+      "Mentransfer sebagian kecil dana dahulu sambil meminta penelepon menyebutkan nama ruangan kantor sebagai bukti keaslian.",
+      "Meminta penelepon mengirim pesan teks dari nomor baru yang sama untuk mengonfirmasi ulang rincian nomor rekening tujuan.",
+      "Memproses permintaan segera demi kelancaran dinas lalu melengkapi dokumen pertanggungjawaban akhir bulan."
+    ],
+    "answer": 0,
+    "explanation": "Teknologi AI voice cloning dan deepfake video kini mampu meniru suara maupun wajah pejabat hanya dari rekaman rapat atau video publik beberapa detik:\n• Jangan pernah memverifikasi keaslian hanya melalui kanal atau nomor baru yang digunakan pelaku.\n• Lakukan verifikasi lintas kanal (out-of-band verification): tutup panggilan, hubungi langsung nomor dinas resmi pimpinan yang sudah tersimpan atau konfirmasi lewat sekretaris/ajudan, serta tegakkan prinsip tidak pernah mencairkan dana di luar prosedur administrasi resmi (SP2D).",
+    "tip": "Curiga voice cloning/deepfake pimpinan minta dana/data darurat: hentikan -> verifikasi lintas kanal (nomor resmi/sekretaris) -> patuhi SOP!"
   }
 ];
